@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git:*)",
+      "Bash(grep -rn \"TODO\\\\|FIXME\\\\|placeholder\\\\|pass$\\\\|stub\" \"C:/Users/vidha/OneDrive - University of Toronto/Documents/JobScraper/backend/\" --include=\"*.py\")"
+    ]
+  }
+}

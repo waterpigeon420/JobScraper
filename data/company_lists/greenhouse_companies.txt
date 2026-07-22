@@ -1,0 +1,38 @@
+# Greenhouse company slugs — one per line
+# Format: just the slug (e.g. "airbnb" for boards.greenhouse.io/airbnb)
+
+# Well-known tech
+airbnb
+coinbase
+lyft
+doordash
+robinhood
+datadog
+gitlab
+mongodb
+elastic
+confluent
+databricks
+benchling
+brex
+deel
+rippling
+lattice
+mixpanel
+amplitude
+retool
+airbyte
+prefect
+temporal
+
+# AI/ML focused
+scale-ai
+cohere
+huggingface
+
+# Canadian / YC
+dbt-labs
+pilot
+mercury
+ramp
+carta

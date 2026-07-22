@@ -1,0 +1,91 @@
+{
+  "created_at": "2026-07-20T13:03:24.183717",
+  "source": "DeepSeek analysis of configured candidate materials",
+  "profile_summary": "Recent electrical engineering graduate (June 2025) from University of Toronto with strong backend and ML engineering experience. Built production services in Node.js, Python, and Golang; deployed on Azure with Docker/Kubernetes; authored ICML workshop paper on grid-based ANN search. Proficient in PyTorch, SQL, observability tools, and CI/CD. Seeking early-career roles in software engineering, data science, or ML engineering in Toronto or remote Canada.",
+  "roles": {
+    "primary": [
+      "software engineer",
+      "data analyst",
+      "backend engineer",
+      "machine learning engineer"
+    ],
+    "secondary": [
+      "platform engineer",
+      "data engineer",
+      "ML engineer",
+      "research engineer",
+      "Python developer",
+      "Golang developer"
+    ],
+    "reach": [
+      "applied scientist",
+      "AI engineer",
+      "research scientist",
+      "machine learning researcher"
+    ]
+  },
+  "keywords": {
+    "positive": [
+      "python",
+      "golang",
+      "pytorch",
+      "sql",
+      "rest api",
+      "docker",
+      "kubernetes",
+      "azure",
+      "fastapi",
+      "postgresql",
+      "prometheus",
+      "grafana",
+      "gitlab",
+      "ci/cd",
+      "linux",
+      "machine learning",
+      "deep learning",
+      "data engineering",
+      "observability",
+      "openid",
+      "kubernetes service account",
+      "just-in-time",
+      "numpy",
+      "scipy",
+      "scikit-learn",
+      "cuda",
+      "backend",
+      "api",
+      "microservices",
+      "cloud"
+    ]
+  },
+  "technology_slugs": [
+    "python",
+    "golang",
+    "pytorch",
+    "sql",
+    "docker",
+    "kubernetes",
+    "azure",
+    "fastapi",
+    "postgresql",
+    "prometheus",
+    "grafana",
+    "gitlab",
+    "linux",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "cuda"
+  ],
+  "evidence": [
+    "Backend development in Node.js, Python, and Golang with REST APIs and cloud deployment",
+    "PEY platform engineer at PocketHealth: Go service, SQL, Docker, K8s, OpenID, Prometheus, Grafana",
+    "ML projects: PyTorch LSTM-CNN-Attention for soil nitrogen prediction, grid-based ANN search for faster attention",
+    "Capstone: real-time sensor pipeline with Java, EC2, S3, PyTorch inference, React frontend",
+    "User requested roles: software engineer and data analyst"
+  ],
+  "user_added_roles": [
+    "software engineer",
+    "data analyst"
+  ]
+}

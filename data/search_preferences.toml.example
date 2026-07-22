@@ -1,0 +1,108 @@
+# Copy this file to data/search_preferences.toml and tune it as your search changes.
+
+freshness_window_hours = 24
+backup_window_hours = 48
+max_results = 10
+min_results_before_backup = 10
+reach_results = 2
+exclude_previously_shown = true
+
+[materials]
+# Relative paths are resolved from the repo root.
+resume_paths = [
+  "data/materials/backend_resume.pdf",
+  "data/materials/ml_resume.pdf",
+]
+context_paths = [
+  "data/materials/experience_notes.md",
+  "data/materials/Transcript.pdf",
+]
+
+[search_overrides]
+additional_roles = [
+  # "developer tools engineer",
+  "software engineer",
+]
+
+[experience]
+exclude = [
+  "senior",
+  "staff",
+  "principal",
+  "manager",
+  "5+ years",
+  "7+ years",
+  "10+ years",
+]
+max_reach_years = 4
+hard_max_years = 4
+
+[locations]
+preferred = [
+  "Toronto",
+  "Greater Toronto Area",
+  "Mississauga",
+  "Remote Canada",
+  "Remote",
+  "Canada",
+]
+exclude = [
+  "US citizens only",
+  "requires security clearance",
+  "active clearance",
+]
+
+[exclusions]
+phrases = [
+  "commission only",
+  "unpaid",
+  "sales development",
+  "cold calling",
+  "door to door",
+  "requires clearance",
+  "recruiting agency",
+]
+
+[embeddings]
+# Optional. Runtime stays fast because embeddings are cached and only applied
+# after freshness/keyword filters have narrowed the candidate set.
+enabled = false
+model = "sentence-transformers/all-MiniLM-L6-v2"
+candidate_limit = 40
+score_weight = 12
+
+[claude]
+# Claude plans TheirStack searches. It does not rerank job results.
+model = "claude-sonnet-4-20250514"
+
+[theirstack]
+run_credit_budget = 50
+posted_at_max_age_days = 7
+country_codes = ["CA", "US"]
+location_patterns = []
+technology_keywords = []
+technology_slugs = []
+property_exists_and = ["final_url"]
+job_description_pattern_not = [
+  "\\b(?:7|8|10)\\+?\\s*(?:years|yrs)\\b",
+  "\\b(?:7|8|10)\\s*(?:or|\\+)\\s*more\\s*(?:years|yrs)\\b",
+  "\\b(?:seven|eight|ten)\\+?\\s*(?:years|yrs)\\b",
+]
+blocked_domains = [
+  "bebee.com",
+  "jooble.org",
+  "jobrapido.com",
+  "talent.com",
+]
+blocked_title_terms = [
+  "senior",
+  "staff",
+  "principal",
+  "lead",
+  "manager",
+  "architect",
+  "director",
+]
+
+[theirstack.planner]
+max_queries = 3

@@ -1,0 +1,42 @@
+# Lever company slugs — one per line
+# Add your target companies here. Format: just the slug (e.g. "stripe" for jobs.lever.co/stripe)
+
+# Tech giants / well-funded
+stripe
+figma
+notion
+linear
+vercel
+supabase
+anthropic
+openai
+cohere
+
+# Canadian tech
+shopify
+wealthsimple
+clearco
+hootsuite
+freshbooks
+1password
+ritual
+ecobee
+coveo
+vidyard
+benevity
+nuvei
+assent
+tulip
+snapcommerce
+
+# Series A/B startups
+replit
+railway
+planetscale
+loom
+pitch
+whimsical
+coda
+hex
+baseten
+modal

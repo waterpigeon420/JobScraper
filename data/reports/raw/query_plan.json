@@ -1,0 +1,410 @@
+{
+  "created_at": "2026-07-20T13:03:24.183717",
+  "total_credit_ceiling": 150,
+  "generated_strategy": {
+    "profile_summary": "Recent electrical engineering graduate (June 2025) from University of Toronto with strong backend and ML engineering experience. Built production services in Node.js, Python, and Golang; deployed on Azure with Docker/Kubernetes; authored ICML workshop paper on grid-based ANN search. Proficient in PyTorch, SQL, observability tools, and CI/CD. Seeking early-career roles in software engineering, data science, or ML engineering in Toronto or remote Canada.",
+    "roles": {
+      "primary": [
+        "software engineer",
+        "data analyst",
+        "backend engineer",
+        "machine learning engineer"
+      ],
+      "secondary": [
+        "platform engineer",
+        "data engineer",
+        "ML engineer",
+        "research engineer",
+        "Python developer",
+        "Golang developer"
+      ],
+      "reach": [
+        "applied scientist",
+        "AI engineer",
+        "research scientist",
+        "machine learning researcher"
+      ]
+    },
+    "keywords": {
+      "positive": [
+        "python",
+        "golang",
+        "pytorch",
+        "sql",
+        "rest api",
+        "docker",
+        "kubernetes",
+        "azure",
+        "fastapi",
+        "postgresql",
+        "prometheus",
+        "grafana",
+        "gitlab",
+        "ci/cd",
+        "linux",
+        "machine learning",
+        "deep learning",
+        "data engineering",
+        "observability",
+        "openid",
+        "kubernetes service account",
+        "just-in-time",
+        "numpy",
+        "scipy",
+        "scikit-learn",
+        "cuda",
+        "backend",
+        "api",
+        "microservices",
+        "cloud"
+      ]
+    },
+    "technology_slugs": [
+      "python",
+      "golang",
+      "pytorch",
+      "sql",
+      "docker",
+      "kubernetes",
+      "azure",
+      "fastapi",
+      "postgresql",
+      "prometheus",
+      "grafana",
+      "gitlab",
+      "linux",
+      "numpy",
+      "scipy",
+      "scikit-learn",
+      "cuda"
+    ],
+    "evidence": [
+      "Backend development in Node.js, Python, and Golang with REST APIs and cloud deployment",
+      "PEY platform engineer at PocketHealth: Go service, SQL, Docker, K8s, OpenID, Prometheus, Grafana",
+      "ML projects: PyTorch LSTM-CNN-Attention for soil nitrogen prediction, grid-based ANN search for faster attention",
+      "Capstone: real-time sensor pipeline with Java, EC2, S3, PyTorch inference, React frontend",
+      "User requested roles: software engineer and data analyst"
+    ],
+    "user_added_roles": [
+      "software engineer",
+      "data analyst"
+    ]
+  },
+  "queries": [
+    {
+      "name": "Software Engineer - Python/Backend",
+      "rationale": "Targets primary software engineering roles with Python and backend focus, common entry-level titles.",
+      "payload": {
+        "remote": false,
+        "job_description_contains_or": [
+          "python",
+          "rest api",
+          "docker"
+        ],
+        "job_technology_slug_or": [
+          "python",
+          "docker"
+        ],
+        "job_location_pattern_or": [
+          "Toronto"
+        ],
+        "job_country_code_or": [
+          "CA"
+        ],
+        "job_title_or": [
+          "software engineer",
+          "data analyst",
+          "software developer",
+          "back end developer",
+          "backend engineer",
+          "python developer"
+        ],
+        "limit": 30,
+        "posted_at_max_age_days": 3,
+        "job_title_not": [
+          "sr",
+          "sr.",
+          "senior",
+          "staff",
+          "principal",
+          "lead",
+          "manager",
+          "architect",
+          "director"
+        ],
+        "job_description_pattern_not": [
+          "\\b(?:7|8|10)\\+?\\s*(?:years|yrs)\\b",
+          "\\b(?:7|8|10)\\s*(?:or|\\+)\\s*more\\s*(?:years|yrs)\\b",
+          "\\b(?:seven|eight|ten)\\+?\\s*(?:years|yrs)\\b"
+        ],
+        "url_domain_not": [
+          "bebee.com",
+          "jooble.org",
+          "jobrapido.com",
+          "talent.com"
+        ],
+        "property_exists_and": [
+          "final_url"
+        ],
+        "include_total_results": false,
+        "order_by": [
+          {
+            "desc": true,
+            "field": "date_posted"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Backend Engineer - Golang/Cloud",
+      "rationale": "Leverages Golang and cloud experience from PEY role.",
+      "payload": {
+        "remote": false,
+        "job_description_contains_or": [
+          "golang",
+          "kubernetes",
+          "azure"
+        ],
+        "job_technology_slug_or": [
+          "golang",
+          "kubernetes",
+          "azure"
+        ],
+        "job_location_pattern_or": [
+          "Toronto"
+        ],
+        "job_country_code_or": [
+          "CA"
+        ],
+        "job_title_or": [
+          "backend engineer",
+          "platform engineer",
+          "software engineer",
+          "golang developer"
+        ],
+        "limit": 30,
+        "posted_at_max_age_days": 3,
+        "job_title_not": [
+          "sr",
+          "sr.",
+          "senior",
+          "staff",
+          "principal",
+          "lead",
+          "manager",
+          "architect",
+          "director"
+        ],
+        "job_description_pattern_not": [
+          "\\b(?:7|8|10)\\+?\\s*(?:years|yrs)\\b",
+          "\\b(?:7|8|10)\\s*(?:or|\\+)\\s*more\\s*(?:years|yrs)\\b",
+          "\\b(?:seven|eight|ten)\\+?\\s*(?:years|yrs)\\b"
+        ],
+        "url_domain_not": [
+          "bebee.com",
+          "jooble.org",
+          "jobrapido.com",
+          "talent.com"
+        ],
+        "property_exists_and": [
+          "final_url"
+        ],
+        "include_total_results": false,
+        "order_by": [
+          {
+            "desc": true,
+            "field": "date_posted"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ML Engineer - PyTorch/Deep Learning",
+      "rationale": "Targets ML engineering roles matching PyTorch and deep learning project experience.",
+      "payload": {
+        "remote": false,
+        "job_description_contains_or": [
+          "pytorch",
+          "deep learning",
+          "python"
+        ],
+        "job_technology_slug_or": [
+          "pytorch",
+          "python"
+        ],
+        "job_location_pattern_or": [
+          "Toronto"
+        ],
+        "job_country_code_or": [
+          "CA"
+        ],
+        "job_title_or": [
+          "machine learning engineer",
+          "deep learning engineer",
+          "ml engineer",
+          "ai engineer"
+        ],
+        "limit": 30,
+        "posted_at_max_age_days": 3,
+        "job_title_not": [
+          "sr",
+          "sr.",
+          "senior",
+          "staff",
+          "principal",
+          "lead",
+          "manager",
+          "architect",
+          "director"
+        ],
+        "job_description_pattern_not": [
+          "\\b(?:7|8|10)\\+?\\s*(?:years|yrs)\\b",
+          "\\b(?:7|8|10)\\s*(?:or|\\+)\\s*more\\s*(?:years|yrs)\\b",
+          "\\b(?:seven|eight|ten)\\+?\\s*(?:years|yrs)\\b"
+        ],
+        "url_domain_not": [
+          "bebee.com",
+          "jooble.org",
+          "jobrapido.com",
+          "talent.com"
+        ],
+        "property_exists_and": [
+          "final_url"
+        ],
+        "include_total_results": false,
+        "order_by": [
+          {
+            "desc": true,
+            "field": "date_posted"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Data Analyst - SQL/Python",
+      "rationale": "Addresses user-requested data analyst role with SQL and Python skills.",
+      "payload": {
+        "remote": false,
+        "job_description_contains_or": [
+          "sql",
+          "python",
+          "analytics"
+        ],
+        "job_technology_slug_or": [
+          "sql",
+          "python"
+        ],
+        "job_location_pattern_or": [
+          "Toronto"
+        ],
+        "job_country_code_or": [
+          "CA"
+        ],
+        "job_title_or": [
+          "data analyst",
+          "business analyst",
+          "data engineer"
+        ],
+        "limit": 30,
+        "posted_at_max_age_days": 3,
+        "job_title_not": [
+          "sr",
+          "sr.",
+          "senior",
+          "staff",
+          "principal",
+          "lead",
+          "manager",
+          "architect",
+          "director"
+        ],
+        "job_description_pattern_not": [
+          "\\b(?:7|8|10)\\+?\\s*(?:years|yrs)\\b",
+          "\\b(?:7|8|10)\\s*(?:or|\\+)\\s*more\\s*(?:years|yrs)\\b",
+          "\\b(?:seven|eight|ten)\\+?\\s*(?:years|yrs)\\b"
+        ],
+        "url_domain_not": [
+          "bebee.com",
+          "jooble.org",
+          "jobrapido.com",
+          "talent.com"
+        ],
+        "property_exists_and": [
+          "final_url"
+        ],
+        "include_total_results": false,
+        "order_by": [
+          {
+            "desc": true,
+            "field": "date_posted"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Platform Engineer - DevOps/Infrastructure",
+      "rationale": "Matches platform engineering and DevOps experience from PEY role.",
+      "payload": {
+        "remote": false,
+        "job_description_contains_or": [
+          "kubernetes",
+          "docker",
+          "azure",
+          "prometheus"
+        ],
+        "job_technology_slug_or": [
+          "kubernetes",
+          "docker",
+          "azure",
+          "prometheus"
+        ],
+        "job_location_pattern_or": [
+          "Toronto"
+        ],
+        "job_country_code_or": [
+          "CA"
+        ],
+        "job_title_or": [
+          "platform engineer",
+          "devops engineer",
+          "site reliability engineer",
+          "infrastructure engineer"
+        ],
+        "limit": 30,
+        "posted_at_max_age_days": 3,
+        "job_title_not": [
+          "sr",
+          "sr.",
+          "senior",
+          "staff",
+          "principal",
+          "lead",
+          "manager",
+          "architect",
+          "director"
+        ],
+        "job_description_pattern_not": [
+          "\\b(?:7|8|10)\\+?\\s*(?:years|yrs)\\b",
+          "\\b(?:7|8|10)\\s*(?:or|\\+)\\s*more\\s*(?:years|yrs)\\b",
+          "\\b(?:seven|eight|ten)\\+?\\s*(?:years|yrs)\\b"
+        ],
+        "url_domain_not": [
+          "bebee.com",
+          "jooble.org",
+          "jobrapido.com",
+          "talent.com"
+        ],
+        "property_exists_and": [
+          "final_url"
+        ],
+        "include_total_results": false,
+        "order_by": [
+          {
+            "desc": true,
+            "field": "date_posted"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3003 @@
+{
+  "items": {
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:c642dab9bead917434ee9d9b74f494b238253c7f7b0636e51dffbead814e1dc5": {
+      "created_at": "2026-06-17T19:14:13.465690",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://job-boards.greenhouse.io/tailscale/jobs/4706938005",
+      "title": "Software Engineer, Networking (Features)",
+      "company": "Tailscale",
+      "evaluation": {
+        "fit_score": 3,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Professional Go experience and distributed systems skills (Kubernetes, observability) align with Tailscale's stack.",
+          "Strong backend engineering background with SQL and concurrency understanding."
+        ],
+        "watchouts": [
+          "No explicit experience with networking features (proxies, routing, packet filtering) as required.",
+          "Deep OS-level networking internals (socket programming, routing tables) not demonstrated in candidate materials."
+        ],
+        "missing_evidence": [
+          "Proven implementation of application-layer networking concepts like proxies or overlay routing."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:e1e7528ceccc278503cf32614fe39fffabce46c1739b80940a3b7d8e0bfd8116": {
+      "created_at": "2026-06-17T19:14:27.770753",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://pantheon.io/about/careers/detail?gh_jid=8008258",
+      "title": "Software Engineer - Customer Insights",
+      "company": "Pantheon Systems, Inc",
+      "evaluation": {
+        "fit_score": 7,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong Golang experience from PEY Platform Engineer role building services and observability stack (Prometheus/Grafana) aligns with core Go and observability requirements.",
+          "Backend development experience with Node.js, Python, SQL, REST APIs, and Kubernetes matches listed technologies.",
+          "Candidate has relevant project experience with React, Docker, and containerized pipelines."
+        ],
+        "watchouts": [
+          "No explicit experience with GCP, Terraform, TypeScript, or GraphQL mentioned in resume.",
+          "Candidate is still a student (graduating June 2025) which may impact perception of 3+ years production experience.",
+          "Observability experience is with Prometheus/Grafana, but job also mentions New Relic and Cloudflare (not listed)."
+        ],
+        "missing_evidence": [
+          "GCP infrastructure primitives (BigQuery, GCP services) not mentioned.",
+          "Terraform experience not listed.",
+          "TypeScript and GraphQL experience not evident.",
+          "BigQuery/SQL specifically not called out, though SQL is present."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:da6c76949a0cd12fa00bbacff9c93d0b9d09df8a6795481744d2934fe7ee1cbd": {
+      "created_at": "2026-06-17T19:14:37.707272",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.workable.com/view/2FzJNLQks4VYULoaSuL8WN/remote-software-engineer,-full-stack-in-toronto-at-basetwo",
+      "title": "Software Engineer, Full Stack",
+      "company": "Basetwo",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Job requires 5+ years of full-stack experience; candidate has ~3 years of professional experience, below hard constraint max of 4 years reach."
+        ],
+        "watchouts": [
+          "Experience requirement of 5+ years is explicitly excluded by candidate's hard constraints."
+        ],
+        "missing_evidence": [],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:72fd386f936c87d1e30a069de1db65a7bde7bec824b2f0c8608646fd942e8f2a": {
+      "created_at": "2026-06-17T19:14:49.998123",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://masv.bamboohr.com/careers/83?postedDate=2026-06-12&source=indeed&src=indeed",
+      "title": "Frontend Software Engineer",
+      "company": "Masv",
+      "evaluation": {
+        "fit_score": 60,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong backend engineering skills (Golang, Python, distributed systems, Kubernetes, Docker) match core requirements",
+          "Experience with CI/CD, observability (Prometheus/Grafana), and security aligns with job responsibilities",
+          "Located in Canada, meeting location requirement",
+          "Some frontend exposure with React in prior roles",
+          "Nice-to-have Go experience is present"
+        ],
+        "watchouts": [
+          "Job prefers frontend skills (VueJS); candidate's frontend experience is limited to React and not deep",
+          "Primary cloud experience is Azure, while job prefers AWS (candidate has minor AWS exposure)",
+          "No evidence of design principles, A/B testing, or UX optimization mentioned in nice-to-haves"
+        ],
+        "missing_evidence": [
+          "Proficiency in VueJS or similar frontend framework",
+          "Deep AWS cloud architecture experience",
+          "Experience with A/B testing or tracking events",
+          "Knowledge of design principles and user experience optimization"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:93010ff85a54088399eb47e44efe1297b1bd2e1cd707fad771a5666a23180ff1": {
+      "created_at": "2026-06-17T19:15:04.260127",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://masv.bamboohr.com/careers/83?postedDate=2026-06-11&source=indeed&src=indeed",
+      "title": "Software Engineer",
+      "company": "Masv",
+      "evaluation": {
+        "fit_score": 70,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong backend experience in Go and Python matches required languages.",
+          "Experience with Docker, Kubernetes, CI/CD aligns with infrastructure requirements.",
+          "Familiarity with SQL databases (PostgreSQL, MySQL) and data modeling.",
+          "Previous work with cloud platforms (Azure, some AWS) shows cloud competency."
+        ],
+        "watchouts": [
+          "Job prefers frontend skills (VueJS) for this hire; candidate's frontend experience is limited to React in projects, not professional.",
+          "No explicit experience with AWS preferred; candidate's cloud experience is primarily Azure.",
+          "No mention of automated testing frameworks or A/B testing/tracking events."
+        ],
+        "missing_evidence": [
+          "Proficiency in modern frontend frameworks like VueJS.",
+          "Experience with designing and maintaining CI/CD pipelines (candidate has GitLab CI but not detailed).",
+          "AWS certifications or deep AWS architecture knowledge.",
+          "Exposure to multi-threaded programming or fault-tolerant distributed systems."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:cd53b90b3be5dc0ce5a27ef603e35a04b4667bdeb07bc7e62d81f3c9eb1589c2": {
+      "created_at": "2026-06-18T13:08:37.206459",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://soweloconsulting.applytojob.com/apply/1jkMSuWfzO/Platform-Engineer-Hybrid-Work",
+      "title": "Platform Engineer - Hybrid Work",
+      "company": "Sowelo Consulting sp. z o.o.",
+      "evaluation": {
+        "fit_score": 75,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "1 year of PEY Platform Engineer experience at PocketHealth with Go, Docker, Kubernetes, CI/CD, and observability (Prometheus/Grafana) directly matching core job requirements.",
+          "2 years of backend development in Python and Node.js, building REST APIs and deploying on Azure via Kubernetes, demonstrating strong software engineering background.",
+          "Experience with AI coding tools (LLMs as thinking partner) and ML projects (ICML paper, soil nitrogen prediction) indicating ability to integrate AI into workflows, relevant to AI agent infrastructure and coding assistants.",
+          "Located in Toronto, meeting location requirement for hybrid work."
+        ],
+        "watchouts": [
+          "Job requires AWS (EC2, RDS, DynamoDB, etc.) but candidate's experience is primarily on Azure; no direct AWS experience shown.",
+          "AI agent infrastructure (LangChain, AutoGen, MCP Servers) not evident in candidate materials; only general LLM usage mentioned.",
+          "Salary range $83k-$102k USD for Toronto may be below market for experienced platform engineers, but not a dealbreaker for early-career candidate."
+        ],
+        "missing_evidence": [
+          "Hands-on experience with AWS services (EC2, RDS, DynamoDB, Route53, IAM, CloudFormation).",
+          "Deployment or management of AI agents using frameworks like LangChain or AutoGen.",
+          "Experience with Infrastructure-as-Code tools like Terraform or CloudFormation."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:e2a6d671e3a2a59789e73160d6463f3cb75af89a402fea680e559baa9205f61f": {
+      "created_at": "2026-06-18T13:08:54.877375",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://canadacareers-amd.icims.com/jobs/87288/automation-software-system-design-engineer/job?in_iframe=1",
+      "title": "Automation Software System Design Engineer",
+      "company": "UNAVAILABLE",
+      "evaluation": {
+        "fit_score": 60,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong Python skills from backend and platform engineering roles",
+          "System-level debugging experience from PEY at PocketHealth (Golang service, data pipeline, observability)",
+          "Experience with Docker, Kubernetes, CI/CD, and cloud (Azure) relevant for automation",
+          "Located in Toronto area and eligible to work in Canada without visa sponsorship",
+          "Bachelors in Electrical Engineering from University of Toronto matches academic credential",
+          "Demonstrated use of AI-assisted development in workflows (from experience notes)"
+        ],
+        "watchouts": [
+          "No explicit automation framework development experience (e.g., test automation, CI/CD for hardware)",
+          "Limited experience with CPU/GPU architectures and post-silicon validation (preferred but not required)",
+          "Candidate is a recent graduate; role targets 'experienced' engineer, may require ramp-up time"
+        ],
+        "missing_evidence": [
+          "Experience designing automation frameworks for hardware/software systems",
+          "Knowledge of CPU/GPU architecture, memory, interconnects",
+          "Experience with post-silicon validation or system bring-up",
+          "Exposure to agent-based coding workflows or AI-enhanced debugging tools"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:df4696eb115236abb58a4e853599a7425da786cb57c540c200f5613c91a55dc2": {
+      "created_at": "2026-06-18T13:09:01.354301",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://careers.netapp.com/job/vancouver/software-engineer-performance-dev-storagegrid/27600/96544440000",
+      "title": "Software Engineer -Performance Dev (StorageGRID)",
+      "company": "NetApp",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "The job requires 8\u201313 years of experience; the candidate has at most ~4 years of combined work experience and is a recent graduate (June 2025).",
+          "The human hard constraints exclude roles requiring 5+ years of experience; this role requires 8+ years, which exceeds the hard_max_years of 4."
+        ],
+        "watchouts": [
+          "Experience requirement of 8\u201313 years is a hard constraint; candidate's background is early-career.",
+          "Role is in Vancouver, BC (acceptable location), but experience mismatch is definitive."
+        ],
+        "missing_evidence": [],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:3fb6de5494fb15714cc5bc5e3d63722e65f1eacdbadc246d2277cce8e559c523": {
+      "created_at": "2026-06-18T13:09:11.924550",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Markham-Ontario-Canada/Fall-Co-op--Embedded-Software-Test-Developer---Propulsion-and-Thermal-Management_JR-202613388",
+      "title": "Fall Co-op- Embedded Software Test Developer \u2013 Propulsion and Thermal Management",
+      "company": "General Motors (GM)",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate's graduation (Jun 2025) is before job start (Sep 2026), making him ineligible for co-op enrollment requirement.",
+          "No embedded software or automotive experience evident; candidate's background is backend and ML."
+        ],
+        "watchouts": [
+          "Role requires current enrollment in a co-op/internship program; candidate will have graduated.",
+          "No evidence of sponsorship status; though candidate may not need it, job explicitly requires no future sponsorship.",
+          "Preferred qualifications (Embedded C, MATLAB/Simulink, CAN, etc.) not addressed in resumes."
+        ],
+        "missing_evidence": [
+          "Evidence of embedded C or MATLAB/Simulink experience.",
+          "Automotive or hardware-adjacent project experience.",
+          "Confirmation of legal work status without sponsorship."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:db6d51af15e8660b73652732b5f008ff0e54977714b8f82ec15a17e223ba4d88": {
+      "created_at": "2026-06-18T13:09:26.708090",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.workable.com/view/77JnQbopif4NqhsRB3ysv7/software-engineer-in-hamilton-at-providius",
+      "title": "Software Engineer",
+      "company": "Providius",
+      "evaluation": {
+        "fit_score": 75,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has ~3 years of professional backend development experience (Backend Developer at Priden Paathshaala and PEY Platform Engineer at PocketHealth), fitting the 2\u20135 year requirement.",
+          "Strong fundamentals in software engineering and end-to-end feature development, as demonstrated by shipping production systems and collaborating across teams.",
+          "Proficiency in Python, SQL (PostgreSQL), Linux, Docker, and Kubernetes aligns with the job's tech stack.",
+          "Experience with testing (unit/integration), observability (Prometheus/Grafana), and CI/CD reflects the job's emphasis on reliable, well-engineered solutions."
+        ],
+        "watchouts": [
+          "No experience with Java/Spring Boot or Angular/TypeScript, which are core parts of the tech stack.",
+          "No professional experience with microservices or high-availability systems in production."
+        ],
+        "missing_evidence": [
+          "Java and Spring Boot experience",
+          "Angular or TypeScript experience",
+          "Experience with TimescaleDB or networking concepts (nice-to-have)"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:1923b0a234860f87d2d601ad12e659e0b54346aba66e1dfd087453cd9e1e6106": {
+      "created_at": "2026-06-18T13:09:33.008842",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/23300",
+      "title": "Embedded Software Developer",
+      "company": "Fortinet",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [
+          "Job requires 5+ years of C/C++ experience, candidate is a new graduate (graduating June 2025) with no professional C/C++ experience beyond academic projects.",
+          "Location is Burnaby, BC, not in preferred locations (Toronto, GTA, Remote Canada).",
+          "No embedded or networking/firewall experience evident."
+        ],
+        "missing_evidence": [
+          "Embedded systems experience",
+          "Low-level networking or firewall development",
+          "5+ years of C/C++ professional experience"
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:a3c0f8aa122a30150e22e3008a996ff6a6113508f22e3c229913cda63812ceff": {
+      "created_at": "2026-06-18T13:09:46.297052",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://evertz.applytojob.com/apply/V6oIEfXOpt/Security-Software-Developer",
+      "title": "Security Software Developer",
+      "company": "Evertz Microsystems Limited",
+      "evaluation": {
+        "fit_score": 78,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "1+ years of C/C++ experience indicated in skills and academic projects",
+          "Strong Python and Bash scripting skills from multiple projects and work experience",
+          "Experience with security-adjacent work: HIPAA/PIPEDA compliance, zero-trust authentication, and secure service design at PocketHealth",
+          "Located in Toronto, easily commutable to Markham, ON",
+          "Degree in Electrical Engineering from University of Toronto aligns with required education"
+        ],
+        "watchouts": [
+          "No explicit experience with Common Criteria, NDcPP, or security certification frameworks mentioned",
+          "CI/CD experience is with GitLab, not Jenkins as preferred; no mention of Jenkins in materials",
+          "Salary range in USD ($60k-$85k) may be lower than expected for Toronto area; not a dealbreaker"
+        ],
+        "missing_evidence": [
+          "Evidence of experience with security standards like TLS, x.509 certificates, or network protocol hardening",
+          "Experience with Jenkins CI or similar CI/CD tools",
+          "Familiarity with embedded Linux build systems (Buildroot, Yocto) or Linux security hardening"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:4eee968c773190f2355fa170940ede5e1de2b048942d0761670bc285a952deed": {
+      "created_at": "2026-06-18T13:10:00.668893",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://gastronomous-technologies-inc.breezy.hr/p/85ac5afe8db4-co-op-embedded-software-engineer",
+      "title": "Co-Op Embedded Software Engineer",
+      "company": "Gastronomous Technologies Inc.",
+      "evaluation": {
+        "fit_score": 4,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Candidate has an electrical engineering background and a capstone project involving sensor data pipelines (accelerometer), showing some hardware awareness.",
+          "Strong programming skills in Python and C++ as required.",
+          "Experience with Linux-based development (PEY Platform Engineer).",
+          "Good fit for general software development but lacks direct embedded systems experience."
+        ],
+        "watchouts": [
+          "Job requires proven embedded systems design with RTOS, microcontrollers, and device drivers; candidate has no explicit evidence of this.",
+          "Co-op position typically for current students; candidate graduated June 2025, making eligibility unclear for a 2026 posting.",
+          "Preferred skills in robotics, sensor fusion, motion planning are not demonstrated."
+        ],
+        "missing_evidence": [
+          "Experience with real-time operating systems (RTOS) or bare-metal microcontroller programming.",
+          "Familiarity with firmware development, device drivers, or hardware interfaces.",
+          "Sensor fusion, motion planning, or navigation algorithms for robotics."
+        ],
+        "dealbreaker": false,
+        "confidence": "low"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:62dd0e876fb4e11e5910ac1eaa9b6a22a3c4bb5ebf6d0b9aeb181f1e52d4283f": {
+      "created_at": "2026-06-18T13:10:12.334819",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://kitco.betterteam.com/software-developer-ai-focus-(level-1)-d%C3%A9veloppeur-logiciel-ai-(niveau-1)-1?utm_campaign=indeed_organic&utm_medium=web_xmlfeed&utm_source=indeed",
+      "title": "Software Developer- AI Focus (Level 1)/D\u00e9veloppeur Logiciel AI (Niveau 1)",
+      "company": "Kitco Metals Inc.",
+      "evaluation": {
+        "fit_score": 85,
+        "tier": "strong_fit",
+        "recommended_action": "apply",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Candidate is a recent graduate (June 2025) from a top university (University of Toronto), matching the ideal profile for this entry-level AI-focused role.",
+          "Demonstrates strong AI/ML expertise through ICML workshop paper submission, hybrid deep learning project, and capstone involving real-time inference.",
+          "Explicitly describes using AI-powered development tools as a thinking partner, directly aligning with the job's emphasis on leveraging AI assistants.",
+          "Proficient in key programming languages (Python, Golang, C++) and has practical experience with Git, APIs, databases, and cloud platforms (Azure, Docker, Kubernetes).",
+          "Experience as PEY Platform Engineer and Back End Developer shows ability to build and maintain software systems, meeting core responsibilities."
+        ],
+        "watchouts": [
+          "Job is based in Montreal; candidate is in Toronto (though Eastern time zone and occasional travel may be acceptable).",
+          "French language is an asset; candidate's materials do not mention French proficiency."
+        ],
+        "missing_evidence": [
+          "No evidence of French language skills.",
+          "No explicit mention of using specific AI code assistants (e.g., GitHub Copilot) though general AI tool usage is described."
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:d190e0b606b75e2526b0e9553f1a1b3be2425637a31b3d09c65fdf0310180cc9": {
+      "created_at": "2026-06-18T13:10:25.036968",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/AI-Engineer---Generative---Agentic-AI_JR5256",
+      "title": "AI Engineer - Generative & Agentic AI",
+      "company": "Bdo",
+      "evaluation": {
+        "fit_score": 45,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Strong software engineering background with cloud (Azure, Kubernetes, CI/CD) and backend development aligns with job's engineering requirements.",
+          "Hands-on with vector databases (ChromaDB, Pinecone) listed in skills, relevant for RAG and semantic search.",
+          "Relevant AI project experience including ANN search research and deep learning model development (PyTorch)."
+        ],
+        "watchouts": [
+          "No explicit professional experience building Generative AI or agentic systems; job requires proven track record in this area.",
+          "Missing hands-on experience with LLM orchestration frameworks (LangChain, Semantic Kernel, etc.) and workflow automation tools (n8n, dify.ai).",
+          "Candidate is a recent graduate (June 2025) with less than 2 years of industry experience; job targets an 'experienced' engineer.",
+          "Salary listed in USD but job is in Canada; could indicate mid-level but candidate's experience level may be considered junior."
+        ],
+        "missing_evidence": [
+          "Experience with LLM orchestration frameworks (LangChain, Semantic Kernel, AutoGen).",
+          "Experience with agentic frameworks (Pydantic AI, Agno, Parlant).",
+          "Experience with workflow automation tools (n8n, dify.ai, Power Automate).",
+          "Experience with LLM evaluation frameworks (Arize, DeepEval)."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:23a725481b903904d5d24e60870d0c8276f38bf95f34fadbb014699659259a90": {
+      "created_at": "2026-06-18T13:10:36.186445",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.ashbyhq.com/patlytics/9d208a16-c891-4fb1-928e-2bbdc42345f9",
+      "title": "AI Engineer",
+      "company": "patlytics",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Strong ML research background (ANN search, soil nitrogen prediction) and backend engineering experience (Golang, Python, Docker, Kubernetes).",
+          "Demonstrates eval-first mindset and ability to work with complex pipelines, aligning with the job's emphasis on evals frameworks."
+        ],
+        "watchouts": [
+          "Job located in New York (USA), but candidate is based in Toronto, Canada; location is excluded by user constraints.",
+          "No indication of US work authorization; job posting does not mention visa sponsorship.",
+          "Job requires shipped LLM features in production; candidate's experience lacks explicit LLM production deployment.",
+          "Patent domain knowledge expected; candidate has no evident IP or patent experience."
+        ],
+        "missing_evidence": [
+          "Evidence of building and deploying LLM-based features for real users.",
+          "Experience with patent analysis, claim analysis, or prior art search.",
+          "Clear work authorization status for US employment."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:5ff3470bef281f4d1a289cf6722a2ff7a809fa2df1f00d7b324e19933453df05": {
+      "created_at": "2026-06-18T13:10:50.848717",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.ashbyhq.com/patlytics/9d208a16-c891-4fb1-928e-2bbdc42345f9?utm_source=oqBZQLdkad",
+      "title": "AI Engineer",
+      "company": "Patlytics, Inc.",
+      "evaluation": {
+        "fit_score": 50,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Strong ML foundation with project on ANN search submitted to ICML workshop",
+          "Backend development experience with Python, Golang, and cloud deployment on Azure",
+          "Experience building and deploying ML models (soil nitrogen prediction, bladder detector)",
+          "Located in Toronto, matching job location",
+          "Company mentions hiring for trajectory, not just credentials"
+        ],
+        "watchouts": [
+          "No evidence of shipping LLM-powered features to production that real users depend on",
+          "No experience with eval frameworks, agentic workflows, or multi-step LLM pipelines",
+          "No patent domain knowledge, which is central to the role",
+          "Job requirements suggest mid-level to senior role, but candidate is a new graduate"
+        ],
+        "missing_evidence": [
+          "Experience deploying LLM pipelines in production",
+          "Design and implementation of eval frameworks for LLM outputs",
+          "Experience with multiple LLM providers (Claude, GPT, Gemini) and routing strategies",
+          "Familiarity with intellectual property or patent analysis",
+          "Agentic workflow design or tool use integration"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:fa66fe5bcfaddf105bdcb43c1052f5e704c4a6f63e1ecd9a7bebcc33e0210d91": {
+      "created_at": "2026-06-18T13:11:00.330743",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.ashbyhq.com/nexxa/512311e5-d955-4507-9b65-72753d091257",
+      "title": "Applied AI Engineer",
+      "company": "nexxa",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Candidate is a new graduate (graduating June 2025) with approximately 2-3 years of professional experience (Back End Developer Sep 2020-Jul 2022, PEY Platform Engineer Jun 2023-Aug 2024), which is below the 5-10+ years requirement explicitl"
+        ],
+        "watchouts": [
+          "Job requires 5-10+ years of experience, far exceeding candidate's profile.",
+          "Frequent travel required, but candidate location Toronto matches job location."
+        ],
+        "missing_evidence": [
+          "No evidence of senior-level engineering or consulting experience.",
+          "No mention of customer-facing engagements or solution architecture at scale."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:6429e4f0db7a0372cbc7df75198527a0faf70cb7efdc44cac812a8213857eb88": {
+      "created_at": "2026-06-18T13:11:10.871798",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://bmo.wd3.myworkdayjobs.com/en-CA/External/job/Toronto-ON-CAN/AI-Engineer--Decision-Science_R260017629",
+      "title": "AI Engineer- Decision Science",
+      "company": "BMO Financial Group",
+      "evaluation": {
+        "fit_score": 40,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Candidate has strong ML and AI project experience (ANN search, hybrid deep learning model) and backend engineering skills",
+          "Location in Toronto matches the job posting location",
+          "Education from University of Toronto in Electrical Engineering aligns with required quantitative field"
+        ],
+        "watchouts": [
+          "Job requires 3+ years of experience in ML/AI within financial services or risk environments; candidate lacks financial domain experience",
+          "Required: Master's degree preferred; candidate has only a Bachelor's degree",
+          "Required: SAS proficiency; candidate's resume does not list SAS",
+          "Job expects model governance and risk management experience; not evidenced in candidate materials",
+          "Job's experience range (up to 5-7 years) suggests a more senior role than a new graduate"
+        ],
+        "missing_evidence": [
+          "Financial services or risk analytics experience",
+          "Experience with credit risk, fraud, or enterprise risk models",
+          "Experience with SAS",
+          "Model governance, validation, or regulatory compliance work",
+          "Experience with agentic AI frameworks or LLM orchestration"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:e88caca48ec4c0845069df128244a1b2e1190420693049408b42862e8a3547c7": {
+      "created_at": "2026-06-18T13:11:24.807070",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.gem.com/precision-ai/am9icG9zdDoxpGBBG-1fa2cUqD39t2B2",
+      "title": "AI Systems Engineer",
+      "company": "PrecisionAI",
+      "evaluation": {
+        "fit_score": 6,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Recent EE graduate from University of Toronto matches new grad preference",
+          "Strong backend and cloud experience (Golang, Docker, Kubernetes, Azure) from PEY role",
+          "ML research experience with PyTorch and deep learning projects (ANN search, soil nitrogen prediction)",
+          "Experience with observability and production systems (Prometheus, Grafana, GitLab CI/CD)",
+          "Demonstrated ability to ship production code and work in cross-functional teams"
+        ],
+        "watchouts": [
+          "No explicit experience with agentic AI frameworks (LangChain, LangGraph, CrewAI) mentioned in materials",
+          "Role is hybrid in Calgary; candidate is based in Toronto and may need to relocate",
+          "Job focuses on agentic AI tools and model deployment; candidate's AI experience is more research-oriented"
+        ],
+        "missing_evidence": [
+          "Experience with orchestration frameworks for agentic systems",
+          "Deployment of AI models to end users in a production setting",
+          "Prompt engineering or evaluation of LLM-based systems"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:e9b9a8219170b1a733ccb6fbd782490e542022ace0981421c3a6998bfb2facf2": {
+      "created_at": "2026-06-18T13:11:41.954303",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://derivativepath.applytojob.com/apply/MtSqxxxXY0/Applied-AI-Engineer",
+      "title": "Applied AI Engineer",
+      "company": "Derivative Path",
+      "evaluation": {
+        "fit_score": 6,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Strong ML project experience including ICML workshop paper and deep learning models",
+          "Solid backend and cloud engineering skills (Azure, Docker, Kubernetes, Golang, Python)",
+          "Proven ability to learn complex domains quickly (agriculture, chemometrics) as shown in experience notes",
+          "Located in Toronto, eligible for remote Canada"
+        ],
+        "watchouts": [
+          "Salary range ($110k-$150k CAD) is high for a new graduate; may indicate seniority expectation",
+          "No direct experience with LLM-powered features in production or agentic workflows",
+          "No financial derivatives domain experience"
+        ],
+        "missing_evidence": [
+          "Experience building LLM-powered features in production",
+          "Experience with agentic workflows",
+          "Domain knowledge in financial derivatives"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:1768eb5cf65f145e80ddc3de7cb0f7f8878d8fbd9647c58ab8e14ad23dc52100": {
+      "created_at": "2026-06-18T13:11:55.793112",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.ashbyhq.com/dominion%20dynamics/e4ba227b-9681-428d-8494-5b5480979d55",
+      "title": "Software Engineer \u2013 Backend",
+      "company": "dominion%20dynamics",
+      "evaluation": {
+        "fit_score": 55,
+        "tier": "reach",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong backend experience in Go, Python, SQL, Docker, Kubernetes",
+          "Designed zero-trust authentication with OpenID and Kubernetes Service Accounts",
+          "Built distributed services for data ingestion and processing",
+          "Experience with observability stack (Prometheus, Grafana) and CI/CD"
+        ],
+        "watchouts": [
+          "Job located in Ottawa; candidate based in Toronto",
+          "No direct experience with mesh networking, Zenoh, MAVLink, ArduPilot, or simulation environments",
+          "Domain experience in autonomous systems or defence not evident"
+        ],
+        "missing_evidence": [
+          "Willingness to relocate to Ottawa",
+          "Experience with pub/sub messaging systems like Zenoh",
+          "Experience integrating with robotics or flight stacks",
+          "Exposure to Unreal Engine or Gazebo"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:604af3640ec64456eab3e3ee0e6df4e99015c544c7832fd3a7dd151f0bf25569": {
+      "created_at": "2026-06-18T13:12:08.814064",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://careers.cpr.ca/job/Calgary-Analyst-Software-Developer-AB-T2G-3J5/603533417/?feedId=421860&utm_campaign=CPKC_Indeed&utm_source=Indeed",
+      "title": "Analyst Software Developer",
+      "company": "CPKC",
+      "evaluation": {
+        "fit_score": 85,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "0-3 years experience requirement aligns with candidate's ~2 years of professional backend development.",
+          "Strong Python, Bash, and C/C++ skills directly match job requirements; also has Java and .NET exposure via projects.",
+          "Experience building observability stacks (Prometheus/Grafana) and working in mission-critical environments (PocketHealth medical compliance) fits the real-time monitoring focus.",
+          "Demonstrated use of generative AI and LLMs as thinking partners, aligning with the role's generative AI emphasis.",
+          "Bachelor's degree in Electrical Engineering (University of Toronto) meets the education requirement."
+        ],
+        "watchouts": [
+          "Job is on-site in Calgary, AB; candidate is based in Toronto and no indication of willingness to relocate.",
+          "The role involves a 24/7 on-call rotation, which may not be preferred.",
+          "No explicit railway domain experience (PTC, ETC, radio systems) though the job provides cross-training."
+        ],
+        "missing_evidence": [
+          "Candidate's willingness to relocate to Calgary.",
+          "Explicit experience with monitoring tools like Elastic, Dynatrace, or PowerBI.",
+          "Familiarity with networking protocols (TCP/IP, UDP, AMQP, SNMP) beyond general knowledge."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:db7e43c7f9d46994c999803e332a699b737f73a498bf50089c100e4d9a136082": {
+      "created_at": "2026-06-18T13:12:21.495054",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://careers.netapp.com/job/vancouver/software-engineer-storagegrid-c/27600/96524649152",
+      "title": "Software Engineer - (StorageGRID/C++)",
+      "company": "NetApp",
+      "evaluation": {
+        "fit_score": 50,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has 3+ years of backend development experience including a PEY role at PocketHealth where they worked with Golang, SQL, Kubernetes, and observability tools, demonstrating systems engineering skills.",
+          "Skills include C/C++, which is the primary language required, though not showcased in recent work.",
+          "Education in Electrical Engineering (University of Toronto) aligns with the job requirement for a BS in EE or CS or equivalent.",
+          "Experience with SQL databases, Linux, Docker, and CI/CD matches several job requirements."
+        ],
+        "watchouts": [
+          "Job requires 3-5 years of hands-on development experience; candidate has ~3 years (including internships) which is at the lower bound.",
+          "Primary language is C++; candidate's recent experience is in Go, Python, and Node.js, with no C++ project or production work evident.",
+          "No experience with object storage (AWS S3), StorageGRID, or large-scale distributed storage systems.",
+          "Location is Vancouver; candidate is in Toronto, and relocation is not addressed.",
+          "Job responsibilities include mentoring, which candidate may not have experience in."
+        ],
+        "missing_evidence": [
+          "C++ project or work sample demonstrating proficiency.",
+          "Experience with AWS S3 or object storage APIs.",
+          "Experience with NoSQL databases like Cassandra.",
+          "Experience in storage systems or file systems.",
+          "Evidence of mentoring or leading junior engineers."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:fe33c895d0df258bf3664966269fb3374f43739732829383e1e008c5474fda5a": {
+      "created_at": "2026-06-18T13:12:29.125242",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer,-Global-Payments-Technology-ON-M1L4S2/603523017/",
+      "title": "Software Engineer, Global Payments Technology",
+      "company": "The Bank of Nova Scotia P",
+      "evaluation": {
+        "fit_score": 85,
+        "tier": "strong_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has strong backend engineering experience (Node.js, Python, Golang, Docker, Kubernetes, Azure) from PEY at PocketHealth and earlier role, aligning with the software engineer role.",
+          "Graduating from University of Toronto in 2025, matching the new grad/early career preference.",
+          "Toronto location matches the job posting location.",
+          "Experience with SQL, REST APIs, and cloud deployment (Azure, Kubernetes) directly relevant to a payments technology role."
+        ],
+        "watchouts": [
+          "Job description is partially accessible; specific payment domain experience is not evident but not required for entry-level engineer."
+        ],
+        "missing_evidence": [
+          "No explicit experience with payment systems or financial technology, but this is typical for a new grad role."
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:bbd1c6a0d491f8f108670efaeabf09f9da63977768ad75a6013a483aeb4da888": {
+      "created_at": "2026-06-18T13:12:36.789634",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6084889004",
+      "title": "Software Development Engineer in Test, ML/AI",
+      "company": "PlayStation Global",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [
+          "Location is San Mateo, CA (USA), which is outside permitted locations (Canada remote/onsite only)",
+          "Job likely requires US work authorization, candidate is in Canada with no indication of US work eligibility"
+        ],
+        "missing_evidence": [],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:46c26a7ae5e2fba6b76fca25650f2cf25238f8c85b04c203978ba0493784e618": {
+      "created_at": "2026-06-18T13:12:54.759564",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://www.capgemini.com/jobs/502372-en_US+sap_btp",
+      "title": "Release Engineer - RHEL Migration / Platform Modernization",
+      "company": "Capgemini Sogeti",
+      "evaluation": {
+        "fit_score": 30,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has experience with Docker, Kubernetes, Linux, and Python, which are partially relevant.",
+          "PEY Platform Engineer role involved containerization and CI/CD (GitLab), aligning with some job responsibilities.",
+          "Demonstrates hands-on engineering depth in backend and platform work."
+        ],
+        "watchouts": [
+          "Job location is Calgary, AB; candidate is based in Toronto, requiring relocation.",
+          "No evidence of RHEL9, Podman, Rancher, Ansible, or Jenkins experience, which are key requirements.",
+          "Missing Groovy scripting, Make/CMake/GCC build systems, and vulnerability remediation skills.",
+          "Candidate is a recent graduate (June 2025) with limited full-time experience; job likely expects more senior-level platform engineering depth."
+        ],
+        "missing_evidence": [
+          "No mention of Red Hat Enterprise Linux (RHEL) administration.",
+          "No experience with Podman or Rancher for container orchestration.",
+          "No Jenkins CI/CD or Groovy scripting shown.",
+          "No Ansible for OS configuration.",
+          "No Make, CMake, or GCC build system experience."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:c0ca21653f40cd1da05772ed8ac984279b51803bc1f45eda71f7e6d24d242d82": {
+      "created_at": "2026-06-18T13:13:00.695102",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.workable.com/view/5zPpowLLFwyH9Z3pfRqkJZ/platform-engineer-in-hamilton-at-providius",
+      "title": "Platform Engineer",
+      "company": "Providius",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "The job requires 5+ years of experience, which exceeds the candidate's ~2.5 years of professional experience (PEY + earlier role).",
+          "Hard constraints exclude roles requiring 5+ years (hard_max_years: 4)."
+        ],
+        "watchouts": [
+          "Experience requirement is 5+ years; candidate has less than 3 years of full-time experience.",
+          "Job title and description imply a senior-level role, inconsistent with candidate's new grad status."
+        ],
+        "missing_evidence": [],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:b6a1d243708511b2091126a28cb1618b04a6da38b6b4ffbdebc88e4a5f25df4a": {
+      "created_at": "2026-06-18T13:13:11.980402",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.workable.com/view/eyj9xwvPHmgLM3nWLzWdAX/junior-machine-learning-engineer-in-hamilton-at-providius",
+      "title": "Junior Machine Learning Engineer",
+      "company": "Providius",
+      "evaluation": {
+        "fit_score": 1,
+        "tier": "strong_fit",
+        "recommended_action": "apply",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Candidate's ML project experience (ICML workshop paper, hybrid deep learning for soil nitrogen, sensor-based capstone) aligns well with the junior ML engineer role's focus on hands-on model implementation and data pipelines.",
+          "Strong Python and ML fundamentals demonstrated through projects and coursework.",
+          "Backend engineering experience (Golang, cloud, DevOps) supports ability to build and maintain data pipelines and integrate models into systems.",
+          "Recent graduate (June 2025) fits the junior/entry-level profile."
+        ],
+        "watchouts": [
+          "Job located in Hamilton, ON; candidate's resume indicates Toronto. May need to commute or relocate; not specified if remote is possible."
+        ],
+        "missing_evidence": [
+          "No explicit experience with streaming/telemetry data or anomaly detection, which are nice-to-haves but not required."
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:bb02126d4e6982fa020f56132743691869d611c8544f5073999c5bd5ff53c106": {
+      "created_at": "2026-06-18T13:13:22.382298",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.citi.com/job/mississauga/ai-engineer-assistant-vice-president/287/96525721568",
+      "title": "AI Engineer - Assistant Vice President",
+      "company": "Citi",
+      "evaluation": {
+        "fit_score": 2,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Relevant ML/AI skills including PyTorch, vector databases, and research on approximate nearest neighbor search.",
+          "Experience with AI workflow and LLMs as a thinking partner, as described in experience_notes."
+        ],
+        "watchouts": [
+          "Job requires 5+ years of experience in AI/ML development; candidate has ~3 years of professional experience and is still a student.",
+          "Role is a senior Assistant Vice President level, inconsistent with candidate's early career stage."
+        ],
+        "missing_evidence": [
+          "No evidence of professional experience with RAG pipelines, LangChain, LlamaIndex, or Agentic AI.",
+          "No evidence of deploying GenAI models in production at scale."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:bc8cba5dec6028d762cfabbe2947c50eb093d660b8d1bdb9e3a534a14b1a7ba7": {
+      "created_at": "2026-06-20T13:28:15.846715",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/Canada---Ottawa-Bill-Leathem/Software-Verification-Engineer_2026490",
+      "title": "Software Verification Engineer",
+      "company": "Lumentum Operations",
+      "evaluation": {
+        "fit_score": 25,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has ~3 years of professional experience (Back End Developer 2020-2022 and PEY Platform Engineer 2023-2024), which matches the 3+ years requirement.",
+          "Candidate is proficient in Python and Linux, both listed as required skills.",
+          "Experience with CI/CD (GitLab), Docker, and Kubernetes indicates some test automation exposure."
+        ],
+        "watchouts": [
+          "Job requires 3+ years of embedded product verification experience; candidate's experience is primarily backend and platform engineering, not specifically embedded verification.",
+          "No C# experience listed (job requires Python or C#).",
+          "No experience with optical components, telecommunications, or networking protocols (LAG/LACP, LLDP, etc.).",
+          "Job is onsite in Ottawa; candidate is based in Toronto and no indication of willingness to relocate."
+        ],
+        "missing_evidence": [
+          "Embedded system testing or verification experience.",
+          "C# programming skills.",
+          "Knowledge of test plan design and execution for hardware/software products.",
+          "Familiarity with networking protocols (LAG, LLDP, sZTP, etc.).",
+          "Experience with optical test equipment or photonics domain."
+        ],
+        "dealbreaker": false,
+        "confidence": "low"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:7973da94a1dd57754b82f6368f5bf57ba3dc76bc3c88e082c546e1feb00cf9c5": {
+      "created_at": "2026-06-20T13:28:26.519169",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.workable.com/view/s7K2J88UMmE4dGrnyA7zY1/hybrid-jr-data-engineer---custom-solutions-in-toronto-at-citylitics",
+      "title": "Jr Data Engineer - Custom Solutions",
+      "company": "Citylitics",
+      "evaluation": {
+        "fit_score": 60,
+        "tier": "reasonable_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has strong Python and SQL skills, evidenced by backend development and data pipeline work at PocketHealth.",
+          "Experience with Docker, Kubernetes, and cloud (Azure) demonstrates transferable infrastructure and data engineering fundamentals.",
+          "Located in Toronto, meeting hybrid requirement.",
+          "Proficiency with AI tools aligns with the job's emphasis on leveraging AI in daily workflow."
+        ],
+        "watchouts": [
+          "No explicit experience with GCP (Cloud Composer, BigQuery) or Apache Airflow, which are core to the role.",
+          "Lack of experience with data warehousing and ETL/ELT pipelines as primary focus; more backend/ML oriented."
+        ],
+        "missing_evidence": [
+          "Experience with Airflow/Cloud Composer.",
+          "Experience with BigQuery or other data warehouses.",
+          "GCP cloud platform experience."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:cb88d79ff23de892ce83866a3d7fe07dab029d8061d20bbb92ec48081c50d819": {
+      "created_at": "2026-06-20T13:28:38.375001",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://apply.workable.com/j/C58563DC84",
+      "title": "Junior Site Reliability Engineer",
+      "company": "Fable",
+      "evaluation": {
+        "fit_score": 95,
+        "tier": "strong_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Direct experience building observability stack with Prometheus/Grafana on Azure, matching key job requirement",
+          "Proficient with Docker, Kubernetes, CI/CD (GitLab), and Linux, all essential for SRE role",
+          "Previous role as PEY Platform Engineer involved production system reliability and cross-team collaboration",
+          "Exposure to cloud infrastructure (Azure) and automation aligns with responsibilities",
+          "Location in Toronto, Ontario fits job location requirement"
+        ],
+        "watchouts": [
+          "Candidate has ~3 years of experience, slightly above the 0-2 years preferred, but still within the allowed 4-year max for reach",
+          "No explicit mention of incident response or postmortem participation in resume, though transferable skills exist"
+        ],
+        "missing_evidence": [
+          "Experience with incident response and post-incident reviews",
+          "Exposure to infrastructure as code tools like Terraform or CloudFormation (nice-to-have)"
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:71a30610269af2f895eb9ce7e62f0ba366872deb9ad53f4b18b7fc49d0919eb0": {
+      "created_at": "2026-06-23T13:01:16.928166",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://job-boards.greenhouse.io/affirm/jobs/7764836003",
+      "title": "Software Engineer II, Backend (Infrastructure Platform)",
+      "company": "Affirm",
+      "evaluation": {
+        "fit_score": 75,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong backend engineering experience with Python, Golang, Kubernetes, and Azure, matching the infrastructure platform focus.",
+          "Hands-on experience with AI-assisted development (LLMs) as a thinking partner for coding and research, aligning with the job's emphasis on 'vibe coding' and AI agents.",
+          "Proven ability to architect data-intensive applications (e.g., medical data pipeline, observability stack) and build robust APIs.",
+          "Remote Canada location matches job requirement.",
+          "Familiarity with observability tools (Prometheus, Grafana) and containerized deployments supports reliability platform work."
+        ],
+        "watchouts": [
+          "Job title 'Software Engineer II' typically targets mid-level candidates, while the candidate is a new graduate (graduating 2025) with ~3 years of combined internship/co-op experience; may be considered a reach.",
+          "No direct experience with incident triage, root-cause analysis, or SRE workflows explicitly mentioned.",
+          "Missing evidence of using specific AI development tools like Cursor or Claude; candidate uses LLMs broadly but not named tools."
+        ],
+        "missing_evidence": [
+          "Experience with reliability engineering, incident response, or on-call rotation.",
+          "Familiarity with Cursor, Claude, or similar AI coding tools by name.",
+          "Track record of shipping production features end-to-end in a fast-paced environment."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:4cff52d8d55d6c119f1b346f45952e7075a557506b8e19aa35ada4613f6a4687": {
+      "created_at": "2026-06-23T13:01:30.050937",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.ashbyhq.com/ideogram/36eac3cf-5459-48e1-af8c-b4ec302329bb",
+      "title": "Software Engineer",
+      "company": "ideogram",
+      "evaluation": {
+        "fit_score": 85,
+        "tier": "strong_fit",
+        "recommended_action": "apply",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Candidate has hands-on experience building and shipping software with real user impact (Priden Paathshaala generated $50k revenue, PocketHealth PEY role).",
+          "Demonstrates strong AI/ML mindset: ICML workshop paper on ANN for attention, hybrid deep learning project, and thoughtful use of LLMs as thinking partners.",
+          "Proficient in key stack technologies: Python, React, Docker, Kubernetes, cloud (Azure equivalent to GCP).",
+          "Located in Toronto, matching job location requirement.",
+          "Experience integrating ML models into production (grid-based ANN, soil nitrogen prediction, wearable inference pipeline).",
+          "Shows ownership, collaboration, and ability to navigate ambiguity (led cross-functional team, drove research independently)."
+        ],
+        "watchouts": [
+          "No explicit experience with GCP (job stack includes GCP); candidate has Azure experience, which is transferable.",
+          "Job emphasizes AI-native engineering tools like Claude Code; candidate mentions using LLMs in workflow, but not specifically those tools."
+        ],
+        "missing_evidence": [
+          "Experience with GCP services (Bigtable, BigQuery, Spanner, Pub/Sub) not shown.",
+          "Experience with frontend component libraries or design systems not highlighted."
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:30b010b818bb04c30cb23a6ae0bdd52c2a23bb5f13d3d33242bedc762556fd47": {
+      "created_at": "2026-06-23T13:01:45.789328",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://boards.greenhouse.io/faire/jobs/8603123002?gh_jid=8603123002",
+      "title": "Software Engineer - Retailer Growth",
+      "company": "Faire",
+      "evaluation": {
+        "fit_score": 65,
+        "tier": "good_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "3+ years of backend engineering experience (Back End Developer + PEY Platform Engineer) meets the minimum experience requirement.",
+          "Location in Toronto aligns with the posted location (Toronto, ON).",
+          "End-to-end project delivery experience: built and shipped production systems at PocketHealth and Priden Paathshaala.",
+          "Full-stack exposure (React frontend, backend APIs) matches the generalist expectation.",
+          "Data-driven mindset evidenced by metrics-focused work and ML projects."
+        ],
+        "watchouts": [
+          "Primary experience is in Go/Python, but the job uses Kotlin/Java; no explicit Java/Kotlin experience listed.",
+          "No direct growth engineering or experimentation (A/B testing) experience shown; would need to ramp up.",
+          "Most professional experience is from internships/co-op; may be considered less than 3 years full-time equivalent."
+        ],
+        "missing_evidence": [
+          "Experience with A/B testing, feature flags, or experimentation frameworks.",
+          "Experience with Kotlin or Java in production.",
+          "Experience working in growth or lifecycle marketing environments."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:87fd9d81c6cebee40380bfa3a9213882819b4d8e7ea1aec39eb8987f9e24a8bf": {
+      "created_at": "2026-06-23T13:02:00.534793",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Toronto/MLOps-Engineer_REQ-5021",
+      "title": "Machine Learning Platform Engineer",
+      "company": "Clio",
+      "evaluation": {
+        "fit_score": 85,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Directly relevant PEY role as Platform Engineer at PocketHealth with experience in Kubernetes, Docker, Azure, CI/CD, observability (Prometheus/Grafana), and zero-trust authentication",
+          "Deep ML/AI expertise demonstrated by ICML workshop paper on grid-based ANN and hands-on projects with PyTorch, model deployment, and GPU acceleration",
+          "Strong Python and Golang skills matching the job's primary language requirement",
+          "Experience with production-grade systems, data pipeline, and compliance (PIPEDA/HIPAA) relevant to governance"
+        ],
+        "watchouts": [
+          "New graduate status (graduating June 2025) may be considered less experienced than typical hires, though PEY and project experience are substantial",
+          "No explicit experience with Terraform/Helm or ML-specific pipeline automation (e.g., model registry, feature store)",
+          "Job mentions LLM solutions; candidate's ML focus is on retrieval/attention but not specifically LLM deployment"
+        ],
+        "missing_evidence": [
+          "Experience with infrastructure-as-code tools like Terraform or Helm",
+          "Direct experience with AI observability tools (e.g., MLflow, Evidently) beyond general monitoring",
+          "Experience with ML governance and responsible AI practices"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:095e99fc9a42111f24b6cf3ad41500e2cc67e944fcebd8c102c2a0dfd9e7c6b1": {
+      "created_at": "2026-06-23T13:02:15.843903",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://stemhealth.humi.ca/job-board/software/48742?source=Indeed",
+      "title": "Software Engineer Intern",
+      "company": "Stem Health",
+      "evaluation": {
+        "fit_score": 85,
+        "tier": "strong_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Recent graduate from University of Toronto (BASc Electrical Engineering, Jun 2025) matches 'recently graduated' requirement.",
+          "PEY Platform Engineer at PocketHealth (Jun 2023-Aug 2024) involved building Golang services, SQL transactions, Docker, Kubernetes, Prometheus, Grafana, Azure, GitLab CI/CD, OIDC authentication - directly relevant to the stack mentioned (Pyt",
+          "Backend Developer experience (Sep 2020-Jul 2022) building REST APIs with Node.js/Python, MySQL, React, Kubernetes - full-stack exposure.",
+          "Experience with healthcare data compliance (PIPEDA/HIPAA) at PocketHealth is a strong asset for the healthcare context.",
+          "Demonstrated product-minded approach: at Priden Paathshaala, selected market niche, designed UX flow, sold to schools.",
+          "AI/ML experience shows ability to contribute to AI-enabled tooling, though not required."
+        ],
+        "watchouts": [],
+        "missing_evidence": [
+          "No explicit mention of Next.js or Django frameworks, but candidate has React and FastAPI which are acceptable alternatives."
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:1f10257848d67c8f945b7dc384d4ec845fde6fa8dda034a9a4898ed7a49f40f2": {
+      "created_at": "2026-07-06T11:16:06.540127",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://job-boards.greenhouse.io/speechify/jobs/5974438004?gh_src=vjy7cmho4us",
+      "title": "Software Engineer, Platform - Montreal, Canada",
+      "company": "Speechify",
+      "evaluation": {
+        "fit_score": 75,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Backend experience with Node.js (used in Priden Paathshaala role)",
+          "Strong DevOps and containerization skills: Docker, Kubernetes (AKS) used at PocketHealth",
+          "Cloud experience with Azure, aligning with preferred cloud provider knowledge",
+          "Relevant education from University of Toronto (BASc Electrical Engineering, graduating June 2025)",
+          "Experience building REST APIs and working in cross-functional teams"
+        ],
+        "watchouts": [
+          "No explicit TypeScript experience mentioned (required per job posting)",
+          "Cloud experience is Azure, not GCP (job requires GCP experience)",
+          "Node.js experience is from 2020-2022; recent work (PEY) was in Golang",
+          "Job location is Montreal; candidate based in Toronto, relocation/mobility not confirmed"
+        ],
+        "missing_evidence": [
+          "TypeScript proficiency",
+          "Experience with GCP services",
+          "Experience with payment, subscription, or auth systems"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:572c414e18c928d5132f1ac7723e56bbf02e912dffc57e3526a128cdd32c1d32": {
+      "created_at": "2026-07-06T11:16:25.784713",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://job-boards.greenhouse.io/speechify/jobs/5975296004?gh_src=jywjmk0o4us",
+      "title": "Software Engineer, Data Infrastructure & Acquisition - Montreal, Canada",
+      "company": "Speechify",
+      "evaluation": {
+        "fit_score": 2,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has backend and data pipeline experience with Python, Golang, Docker, and Kubernetes.",
+          "Experience with large-scale data processing via ANN research project.",
+          "Relevant PEY role at PocketHealth involving data pipeline and observability."
+        ],
+        "watchouts": [
+          "Job requires 5+ years of industry experience; candidate has ~3 years (Backend Developer 2020-2022 plus PEY 2023-2024).",
+          "Job uses GCP; candidate's cloud experience is primarily Azure.",
+          "No explicit web crawler or audio data experience."
+        ],
+        "missing_evidence": [
+          "Experience with web crawlers or large-scale data processing workflows.",
+          "Explicit GCP infrastructure experience."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:f9516f929fc580839cdb0de6c2aaa37d481a8d04585e1ef822d8aa96d9269c64": {
+      "created_at": "2026-07-06T11:16:39.479273",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://job-boards.greenhouse.io/sharegateen/jobs/5136748007",
+      "title": "Software Developer II (Web), Migrate - ShareGate",
+      "company": "ShareGate- en",
+      "evaluation": {
+        "fit_score": 20,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has relevant backend development experience (Node.js, Python, Go, REST APIs) and worked on a production web app with React frontend.",
+          "Experience with Azure, Docker, Kubernetes, and observability tools matches some infrastructure aspects mentioned in the job.",
+          "Located in Canada (Toronto) and eligible for remote work within Canada."
+        ],
+        "watchouts": [
+          "Job requires 4+ years of commercial software delivery experience; candidate has ~2 years (Back End Developer 2020-2022, PEY 2023-2024).",
+          "Job requires C#/.NET backend skills; candidate's primary languages are Python, Go, and Node.js with no mention of C#.",
+          "Job requires TypeScript/React; candidate has React experience but TypeScript not explicitly listed.",
+          "Job explicitly asks for strong customer adoption; candidate's experience with Army Goodwill Schools shows some adoption but may not meet 4+ year bar."
+        ],
+        "missing_evidence": [
+          "No evidence of C#/.NET development experience.",
+          "No evidence of TypeScript proficiency.",
+          "No evidence of Microsoft API integration (Microsoft Graph, Azure AD, MSAL).",
+          "No clear demonstration of 4+ years of professional software delivery."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:820db76d215596fb1166cea87bf4c846969898d6eab0ad33ba9b653122e9b9d7": {
+      "created_at": "2026-07-06T14:54:35.617556",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://job-boards.greenhouse.io/addepar1/jobs/8614391002",
+      "title": "Data Client Support Analyst",
+      "company": "Addepar",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Candidate is located in Toronto, Canada; job requires on-site in Salt Lake City, UT, a location mismatch.",
+          "Job requires legal authorization to work in the US without visa sponsorship; candidate is in Canada and would need sponsorship.",
+          "Job requires 3+ years of experience in the financial investment/advisory industry; candidate has no such experience (backend engineering and ML)."
+        ],
+        "watchouts": [
+          "Location: Salt Lake City, UT (not remote; candidate in Toronto).",
+          "Work authorization: US citizens or permanent residents only; no visa sponsorship available.",
+          "Experience: requires financial industry background; candidate's resume lacks capital markets, portfolio accounting, or CRM experience."
+        ],
+        "missing_evidence": [
+          "Financial investment/advisory industry experience",
+          "US work authorization"
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:9fc2b01563b2a9f8f506e5d90a0d4d9109b6ca280ded73020eb34a2f49046efc": {
+      "created_at": "2026-07-06T14:54:47.617619",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://imh.wd108.myworkdayjobs.com/en-US/IntermountainCareers/job/Intermountain-Health-Intermountain-Medical-Center/Data-Analyst-Technical-Consultant_R174682-1",
+      "title": "Data Analyst-Technical-Consultant",
+      "company": "Intermountain Health",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Job location is in Murray, Utah, USA, but the candidate is based in Toronto, Canada.",
+          "Hard constraints exclude USA locations."
+        ],
+        "watchouts": [
+          "Job requires US work authorization; candidate is Canadian.",
+          "Role is data analytics focused (SQL, Tableau, Power BI) while candidate's experience is in backend engineering and ML research.",
+          "Preferred experience is 6+ years; candidate is a recent graduate with ~2 years of part-time/internship experience."
+        ],
+        "missing_evidence": [
+          "Candidate's work authorization status for USA."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:fc49d4518dd4738057edd72ab73bfa955bd3ac971550c463986750c8625fa506": {
+      "created_at": "2026-07-06T14:54:53.331351",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://searchcareers.caci.com/careers/job/1443148807462",
+      "title": "Data Analyst",
+      "company": "Caci",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [
+          "Job is located in Washington, DC, US, which is excluded by candidate's location constraints (USA).",
+          "Requires DOJ MBI security clearance, which is excluded per hard constraints."
+        ],
+        "missing_evidence": [],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:e42d5fb31fffd65fede74e02ef980b48c4f08cc89ed264aed353e7491f6c291e": {
+      "created_at": "2026-07-06T14:55:05.662461",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://hiretrue-prod.com/hiretrue/ce3/job-board/5effe9b2-4b89-494b-ac76-c45e25190768/e4069854-9ef6-4a25-a000-539fdfb2877b?source=Indeed",
+      "title": "Research/Data Analyst (DD0000181-070626)",
+      "company": "State of Missouri",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has strong technical data analysis skills (SQL, Python, Tableau-like tools) via backend and ML projects."
+        ],
+        "watchouts": [
+          "Job is located in Jefferson City, MO, USA; candidate is in Toronto, Canada with no indication of US work authorization.",
+          "Job requires domain experience in mental health, Medicaid, or social services data analysis, which is absent from candidate's materials.",
+          "Job expects 2-4 years of relevant experience; candidate has ~2 years professional experience plus projects, but domain mismatch reduces relevance."
+        ],
+        "missing_evidence": [
+          "US work authorization or visa sponsorship eligibility.",
+          "Experience with Medicaid, mental health, or public health data analysis.",
+          "Familiarity with reporting tools like Power BI, Tableau, Visual Studio (candidate's resume lists Prometheus/Grafana but not Tableau/Power BI explicitly)."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:c44b0fe5bac4d9b8a08bfc7f919448e69c4c5df63b5cdc276d6144f0a6bab54c": {
+      "created_at": "2026-07-06T14:55:16.047463",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.workable.com/view/btgyBs1BukFGeVBo59ro53/data-analyst-in-san-antonio-at-eskill",
+      "title": "Data Analyst",
+      "company": "eSkill",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Candidate is based in Toronto, Canada, but the job is in San Antonio, Texas, USA and explicitly requires eligibility to work in the US without visa sponsorship, which the candidate does not have.",
+          "Candidate's experience is primarily in backend engineering and ML research, with no evidence of data analysis, dashboarding, or BI tool use (e.g., Tableau)."
+        ],
+        "watchouts": [
+          "Job requires 2+ years of experience building dashboards with complex SQL and Tableau; candidate has no such experience.",
+          "Job is in-office in San Antonio; candidate is located in Toronto.",
+          "Employer cannot sponsor visas; candidate is a Canadian citizen/student."
+        ],
+        "missing_evidence": [
+          "Tableau or other BI tool experience.",
+          "Snowflake experience.",
+          "Experience managing data request intake or translating business needs to data requirements.",
+          "Experience with CRM or marketing analytics platforms (HubSpot, Salesforce, etc.)."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:ae849d7d5de153284118f95d874f60ccab5aa8c1059b309318f97a7d84f2c2c1": {
+      "created_at": "2026-07-06T14:55:28.284622",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=ab1f0246-bdfa-46dc-91ed-4349727606f4&postingId=5f9774d7-5fa9-4e40-ab8c-fc380953bad5",
+      "title": "IT Data Solutions Analyst I",
+      "company": "ARUP Laboratories",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [
+          "Job location is Salt Lake City, UT, USA; candidate appears to be based in Canada with no indication of US work authorization or relocation willingness.",
+          "Role requires on-site presence; candidate's location mismatch is a hard constraint."
+        ],
+        "missing_evidence": [
+          "Candidate's current location and work authorization status.",
+          "Willingness to relocate to Salt Lake City, UT."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:e915a089f67b60b5b6709c923036b2a41ca67acc13dcb8a40009bb15b52bfea3": {
+      "created_at": "2026-07-06T14:55:36.731352",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://job-boards.greenhouse.io/clarityinnovates/jobs/5180189007",
+      "title": "Data Analyst",
+      "company": "Clarity Innovations",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "The candidate has strong data analysis and programming skills (Python, SQL) as demonstrated in their projects and experience."
+        ],
+        "watchouts": [
+          "Job requires Top Secret clearance with SCI eligibility, which typically requires US citizenship.",
+          "Job location is MacDill AFB, FL, USA, but candidate is based in Toronto, Canada.",
+          "Human constraints explicitly exclude USA locations and roles requiring clearance."
+        ],
+        "missing_evidence": [
+          "No evidence of US work authorization or ability to obtain security clearance.",
+          "No indication of willingness to relocate to Florida."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:70509a7600ae071ba818f2410202e7e97e8ad57698d77b6606619f8be37a49e5": {
+      "created_at": "2026-07-06T14:55:46.282047",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/15705",
+      "title": "Data Analyst - Non-Remote",
+      "company": "Loma Linda",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [
+          "Location is Loma Linda, CA, USA which is excluded per candidate preferences",
+          "Job is non-remote, candidate based in Toronto",
+          "Role requires data analysis experience in healthcare, candidate has backend/ML engineering background",
+          "Requires Tableau and EPIC Cogito, no evidence in materials"
+        ],
+        "missing_evidence": [
+          "Healthcare data analysis experience",
+          "Tableau",
+          "EPIC Cogito environment",
+          "Explicit data analyst job title experience"
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:6d30d0fa2a6dedbf8b2ade4a4d259190e318a1ef99f297a96df236bad9d0dcf2": {
+      "created_at": "2026-07-06T14:55:54.309449",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11848",
+      "title": "Senior Data Analyst",
+      "company": "CooperCompanies",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "backend_resume.pdf",
+        "why": [],
+        "watchouts": [
+          "Job title is 'Senior' and requires 5+ years of experience, but candidate has less than 2 years of professional experience.",
+          "Location is Naperville, IL (USA), which is excluded by hard constraints (USA locations are excluded).",
+          "Candidate's background is more backend/ML engineering, not specifically data analyst with Lua, BI dashboards, and IVF domain."
+        ],
+        "missing_evidence": [],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:020c61df39f2b883790dd76f2b763b94525be94b59a76ce04f2b9cc6ec5a5e6c": {
+      "created_at": "2026-07-06T14:56:10.510421",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.lever.co/waabi/8655f69b-a3eb-42b6-afed-2cfc262212f2",
+      "title": "Platform Verification Engineer (Software Systems)",
+      "company": "Waabi",
+      "evaluation": {
+        "fit_score": 60,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong software development skills in Python, Golang, C++ and experience with CI/CD, containerization, and observability align with the job's requirements for test infrastructure and automation.",
+          "Relevant systems engineering experience at PocketHealth designing services and data pipelines demonstrates ability to handle complex platform software.",
+          "Analytical and statistical skills demonstrated in ML projects (soil prediction, ANN research) are transferable to statistical analysis of platform performance."
+        ],
+        "watchouts": [
+          "No direct autonomous vehicle or robotics experience; the job explicitly requires knowledge of the AV stack, sensors, compute, and actuators.",
+          "Salary range ($133k-$222k USD) is high for Toronto, suggesting a senior role that may expect more than 3+ years of experience; candidate has ~2-3 years (including PEY) and is a new graduate.",
+          "Job requires 3+ years of experience; candidate's total professional experience (including PEY) is around 3 years but may be considered insufficient for the seniority implied by salary."
+        ],
+        "missing_evidence": [
+          "Experience with verification and validation (V&V) methodologies for complex systems.",
+          "Knowledge of autonomous vehicle stack (localization, motion planning, control).",
+          "Experience with high-fidelity simulation systems.",
+          "Domain knowledge of sensors (lidar, cameras, radar) and vehicle dynamics."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:9a86fac0184aa917de2f101b2bead38d1680448d36ef58c8bd6fb5a82d43d174": {
+      "created_at": "2026-07-06T14:56:21.910590",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://secure7.saashr.com/ta/6216075.careers?ShowJob=604491275",
+      "title": "Data Analyst",
+      "company": "Elevated Community Health",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Candidate has strong SQL and data analysis skills from backend roles (e.g., PocketHealth, Priden Paathshaala)",
+          "Candidate demonstrates experience with data pipelines and reporting (Prometheus, Grafana, dashboards)"
+        ],
+        "watchouts": [
+          "Job located in Frisco, CO (USA), but candidate is in Toronto, Canada \u2013 clear location mismatch",
+          "No evidence of healthcare domain experience or familiarity with EHR, Azara DRVS, UDS, or grant reporting",
+          "Role is not remote; candidate would need US work authorization, which is not mentioned"
+        ],
+        "missing_evidence": [
+          "Experience with healthcare data systems (Epic, Dentrix, Azara DRVS)",
+          "US work authorization or willingness to relocate to Colorado",
+          "Experience with regulatory reporting (UDS, grant reporting, PCMH)"
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:6b68157042b86bdc379c16d42e45ade829cbae97eb75a99117dc3cf541fe5012": {
+      "created_at": "2026-07-07T12:25:05.100756",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://ballysintralotsa.recruitee.com/o/data-engineer-1",
+      "title": "Data Engineer",
+      "company": "BALLY\u2019S INTRALOT SA",
+      "evaluation": {
+        "fit_score": 65,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong backend and platform engineering experience at PocketHealth with SQL, data pipelines, and Azure cloud",
+          "Proficient in Python, SQL, GitLab CI/CD, Docker, Kubernetes, Prometheus, and Grafana directly relevant to the role",
+          "Experience designing APIs and working with large data sets",
+          "Located in Toronto and available for hybrid work"
+        ],
+        "watchouts": [
+          "No explicit experience with Spark, DBT, Airflow, or Databricks mentioned in resume, which are key requirements",
+          "Salary range ($100k-$110k) suggests mid-level seniority; candidate has ~1-2 years of experience, may be considered junior for this band"
+        ],
+        "missing_evidence": [
+          "Experience with Spark, DBT, Airflow, or Databricks",
+          "Experience with streaming technologies like Kafka or Pulsar",
+          "Data warehousing or data modeling experience beyond SQL"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:2e4604bb6c1e010e4f846f9684416f70464658344aa9e6e1378bab08829ef845": {
+      "created_at": "2026-07-07T12:25:19.723823",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://i8is.zohorecruit.ca/jobs/Careers/5829000001476972/Data-Platform-Engineer?source=Indeed",
+      "title": "Data Platform Engineer",
+      "company": "I8IS INC.",
+      "evaluation": {
+        "fit_score": 65,
+        "tier": "reasonable_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong proficiency in Python, FastAPI, SQL, Docker, and Kubernetes as demonstrated in backend and PEY roles.",
+          "Experience designing REST APIs and implementing OAuth2 authentication (zero-trust with OpenID).",
+          "Familiarity with CI/CD pipelines (GitLab CI/CD) and version control (Git).",
+          "Toronto location and recent graduation align with job location and experience constraints."
+        ],
+        "watchouts": [
+          "No explicit Snowflake experience; role requires Snowpark, Tasks, Streams, and Dynamic Tables.",
+          "5 days onsite in Toronto; candidate has hybrid/remote experience but must be willing to commute."
+        ],
+        "missing_evidence": [
+          "Snowflake-specific skills (Snowpark, stored procedures, streams, tasks, dynamic tables).",
+          "Distributed tracing/logging implementation for observability."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:6c4999497dc15374687852db10103e99451f7c87a96174c8fd76ea9f8274ff57": {
+      "created_at": "2026-07-07T12:25:37.318820",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://indeed.njoyn.com/cl3/xweb/XWeb.asp?BRID=356598&JobID=J0726-0081&clid=53103&page=jobdetails&sbdid=936",
+      "title": "Analyst, Specialized Care Data Management",
+      "company": "Canadian Institute for Health Information",
+      "evaluation": {
+        "fit_score": 65,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has strong data manipulation and Python skills, relevant for analytics code development.",
+          "Experience with ETL processes and data pipelines from PEY role (Golang, SQL, Docker).",
+          "Education in a quantitative field (Electrical Engineering) meets degree requirement."
+        ],
+        "watchouts": [
+          "No explicit health system data or clinical information systems experience mentioned.",
+          "Job requires 1-3 years of related data analytics experience; candidate's PEY role is closest but not strictly analytics-focused.",
+          "Candidate's background is more software/ML engineering rather than data analysis and reporting."
+        ],
+        "missing_evidence": [
+          "Experience with health-specific data (e.g., home care, long-term care, mental health).",
+          "Data visualization portfolio or examples of reports/dashboards for non-technical audiences.",
+          "Knowledge of Canadian health care system or CIHI data standards."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:9e69c9183ce62ef238abb74dc5595f79c3b0038dd7d352905c6143c78754fab3": {
+      "created_at": "2026-07-07T12:25:55.349424",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000136020019-associate-deep-learning-engineer",
+      "title": "Associate Deep Learning Engineer",
+      "company": "NBCUniversal",
+      "evaluation": {
+        "fit_score": 80,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Candidate's deep learning research (ICML workshop paper on ANN search, soil nitrogen prediction) aligns with core DL responsibilities.",
+          "Proficiency in Python, PyTorch, Git, Unix shell as required.",
+          "Strong mathematical background (linear algebra, probability) evidenced by theoretical derivations in ANN work.",
+          "Cross-functional experience at Priden Paathshaala (15-person team) and PocketHealth (platform engineering).",
+          "Located in Toronto, matching job location."
+        ],
+        "watchouts": [
+          "Salary range CAD 125k-150k is high for an associate role, possibly indicating senior expectations beyond candidate's experience level.",
+          "Job requires 'proven experience as Associate DL Engineer or Applied Research Engineer' \u2013 candidate's titles are Backend Developer and Platform Engineer, not DL-specific.",
+          "No explicit experience with large 2D/3D media datasets or procedural modeling mentioned in job description."
+        ],
+        "missing_evidence": [
+          "Experience with large-scale media datasets (2D/3D).",
+          "Experience with inverse procedural modeling or computer graphics algorithms.",
+          "C++ proficiency (desired but not required)."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:063c8b94e9842e528bb1d85454f5a2a38c0ac0aa12ae7d7117f3bd28f90a2bf0": {
+      "created_at": "2026-07-07T12:26:09.426212",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.workable.com/view/ciUyvhvmECU5YzWBCPiXvh/hybrid-data-&-analytics-engineer-in-etobicoke-at-prophix",
+      "title": "Data & Analytics Engineer",
+      "company": "Prophix",
+      "evaluation": {
+        "fit_score": 3,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong data engineering fundamentals: Python, SQL, AWS (Lambda, Glue, S3), pipeline building, and observability.",
+          "Relevant AI/ML experience including embedding pipelines and model deployment.",
+          "Location matches (Toronto area, eligible to work in Canada)."
+        ],
+        "watchouts": [
+          "Job requires 4+ years of production data engineering; candidate has ~2 years (PEY + earlier role).",
+          "No explicit Snowflake experience; deep Snowflake expertise is a core requirement.",
+          "Missing Terraform, Salesforce integration, and specific AI-enabled tools like Snowpark or Cortex.",
+          "No mention of Tableau or BI tool knowledge."
+        ],
+        "missing_evidence": [
+          "Snowflake platform engineering (streams, tasks, dynamic tables, cost governance).",
+          "Terraform or infrastructure-as-code experience.",
+          "Salesforce data integration (SOQL, Bulk API, CDC).",
+          "Experience with Snowpark or Snowflake Cortex AI functions."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:21e7b7fda2d76ca24408e27d39888761b41adf00a15c49d5abb4d3fa847beca1": {
+      "created_at": "2026-07-07T12:26:20.232735",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://carters.wd1.myworkdayjobs.com/CartersCareers/job/CAN-ON-Mississauga/Data-Analyst_JR59595",
+      "title": "Data Analyst",
+      "company": "Genuine Canadian Corporation",
+      "evaluation": {
+        "fit_score": 30,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has strong SQL and data manipulation skills from backend engineering work, which aligns with the job's SQL requirement.",
+          "Candidate has experience building observability dashboards (Prometheus, Grafana) which shows some BI tool exposure, though not Tableau.",
+          "Candidate is based in Toronto, close to Mississauga, and graduation timeline aligns with job posting date."
+        ],
+        "watchouts": [
+          "Job requires 2-3 years of data analyst experience; candidate's experience is in backend engineering and ML projects, not as a data analyst.",
+          "No demonstrated Tableau expertise, which is listed as a must-have.",
+          "No exposure to retail planning KPIs or retail datasets, which are preferred."
+        ],
+        "missing_evidence": [
+          "Tableau experience",
+          "Data analyst role specifically",
+          "Retail planning or retail dataset experience"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:032c219a1520958c2487aa35feda956bf697c91fc36f3ab566fc8482224846e0": {
+      "created_at": "2026-07-07T12:26:40.076135",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.dayforcehcm.com/en-US/steelreef/CANDIDATEPORTAL/jobs/1330",
+      "title": "Data Solutions Analyst, Business Enablement",
+      "company": "Steel Reef Infrastructure Corp",
+      "evaluation": {
+        "fit_score": 65,
+        "tier": "reasonable_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has hands-on data pipeline experience from PocketHealth (Golang service, SQL transactions, containerized data pipeline) and backend development with Azure",
+          "Strong foundation in Python, SQL, and Azure (including Kubernetes, Docker, Prometheus/Grafana) aligns with job's cloud and data engineering requirements",
+          "Education in Electrical Engineering (University of Toronto) meets the post-secondary requirement",
+          "Experience with cross-functional collaboration (15-person team at Priden Paathshaala) supports business enablement aspect"
+        ],
+        "watchouts": [
+          "Job is in Calgary, AB; candidate is based in Toronto (relocation or long-term remote not mentioned)",
+          "No explicit experience with Microsoft Fabric, Power BI, or PySpark, which are core to the role",
+          "Limited evidence of medallion architecture or enterprise system integration (APIs, file-based ingestion)"
+        ],
+        "missing_evidence": [
+          "Microsoft Fabric or similar platform experience",
+          "Power BI semantic model or reporting development",
+          "PySpark or Spark experience",
+          "Experience with medallion architecture (bronze/silver/gold layers)",
+          "Git-based development practices (candidate uses Git but role emphasizes version control, peer review)"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:c73e672195fc83f214ff1be3c8722a905587a7fa9dd82aa918e2852f4d9d731e": {
+      "created_at": "2026-07-07T12:26:52.555310",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://autodesk.wd1.myworkdayjobs.com/en-US/Ext/job/Toronto-ON-CAN/Senior-Data-Analyst--Product-Analytics_26WD99763-2",
+      "title": "Senior Data Analyst, Product Analytics",
+      "company": "Autodesk",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Candidate is a final-year undergraduate with <4 years of professional experience; role requires 5+ years in product analytics.",
+          "Candidate's background is primarily backend engineering and ML research, lacking product analytics experience (telemetry, dashboards, A/B testing).",
+          "Role is senior-level; candidate's seniority is entry-level/junior."
+        ],
+        "watchouts": [
+          "Senior Data Analyst title and 5+ years experience minimum; candidate is a new graduate.",
+          "No evidence of product analytics, SQL clickstream analysis, Power BI, or experimentation frameworks."
+        ],
+        "missing_evidence": [
+          "Product analytics experience analyzing user behavior or telemetry.",
+          "Dashboard building (Power BI, Tableau, Looker).",
+          "A/B testing or experimentation methodology.",
+          "Working with product managers on success metrics."
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:9d15789ad14b8467ec829ef8c3a57151cb2960c0d5178b9937d3cadce9534611": {
+      "created_at": "2026-07-07T12:27:07.098263",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://bestbuycanada.wd3.myworkdayjobs.com/BestBuyCA_Career/job/00000-Canadian-Headquarters/Senior-Data-Analyst_R-50457",
+      "title": "Senior Data Analyst",
+      "company": "050 Best Buy Canada Ltd.",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Job title is 'Senior' requiring 4+ years of senior analytics experience, but candidate is a new graduate with no full-time analytics experience.",
+          "Candidate's work history is in backend engineering and ML research, not data analytics, business intelligence, or retail analytics.",
+          "Job requires Power BI (DAX, M, dashboard UX design) which is not present in candidate's skills."
+        ],
+        "watchouts": [
+          "Senior role exceeds candidate's experience level.",
+          "Location is Vancouver, BC; candidate is in Toronto, requiring relocation.",
+          "12-month fixed-term contract."
+        ],
+        "missing_evidence": [
+          "Experience as a data analyst in a retail setting.",
+          "Proficiency with Power BI.",
+          "Experience with stakeholder partnership and presenting insights to executives."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:330208bbdc774142cdb5853a27cefa092d2d79e8d1c14fbe7d78e6a6cf066f8c": {
+      "created_at": "2026-07-07T12:27:20.235417",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://recruit.uwo.ca/psc/hrprdwebER/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Action=U&FOCUS=Applicant&JobOpeningId=43785&Page=HRS_APP_JBPST_FL&PostingSeq=1&SiteId=1",
+      "title": "Business & Data Analyst",
+      "company": "Western University",
+      "evaluation": {
+        "fit_score": 55,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Strong SQL and data pipeline skills demonstrated in backend and ML projects",
+          "Experience with data visualization and dashboards (Prometheus/Grafana)",
+          "Analytical background with statistical methods from ML research and projects",
+          "Education at University of Toronto (related field)"
+        ],
+        "watchouts": [
+          "Requires 4 years of experience; candidate has ~3 years of relevant experience",
+          "No direct business analysis or requirements gathering experience",
+          "No experience with StarRez, PowerBi, or Tableau as preferred",
+          "Position is on-site in London, ON; candidate is based in Toronto",
+          "Role is not aligned with the candidate's ML/backend engineering focus"
+        ],
+        "missing_evidence": [
+          "Business analysis experience",
+          "Project management experience",
+          "Experience in academic environment",
+          "Familiarity with housing or admissions processes"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:dd6fe6007ebf57997e7da0e6fe97d0607d48b7d1fe7a373509e80a7b3cbc7090:8f013346dfb142a0405e89fba502cb542425775c2192e65aeb274d9dee15f8e7": {
+      "created_at": "2026-07-07T12:27:33.958121",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Toronto-ON-CAN/Senior-Data-Analyst--Product-Analytics_26WD99763-2",
+      "title": "Senior Data Analyst, Product Analytics",
+      "company": "Autodesk de Costa Rica, S.R.L.",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Candidate is a new graduate (graduating 2025) with less than 2 years of professional experience, far below the required 5+ years in Product Analytics.",
+          "Role is senior level, which is excluded by candidate's experience constraints (max 4 years).",
+          "No evidence of product analytics experience, event telemetry, or A/B testing."
+        ],
+        "watchouts": [
+          "Job requires 5+ years of Product Analytics experience; candidate has ~2 years total professional experience.",
+          "Senior role (title includes 'Senior') and salary range ($107k-$156k) indicate seniority mismatch.",
+          "Power BI required; candidate has no listed experience with it.",
+          "No experience with product analytics platforms (Amplitude, Mixpanel, etc.)."
+        ],
+        "missing_evidence": [
+          "Product analytics experience (telemetry, clickstream, product KPIs).",
+          "Experience with A/B testing or experimentation frameworks.",
+          "Power BI dashboard creation.",
+          "Experience defining success metrics for product features."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:66b25ca023c770bfb749b12ecfe36520d25b6f94786f21bb4acc158f02168ba6": {
+      "created_at": "2026-07-15T13:40:04.915008",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://www.konrad.com/careers/job/7805797003?gh_jid=7805797003&gh_src=cjhml2283us",
+      "title": "Data Engineer",
+      "company": "Konrad Group",
+      "evaluation": {
+        "fit_score": 55,
+        "tier": "reach",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong programming skills in Python and SQL, relevant for data engineering.",
+          "Experience building scalable backend services and data pipelines using Azure (Kubernetes, Docker, etc.).",
+          "Recent graduate from University of Toronto in Toronto, matching location."
+        ],
+        "watchouts": [
+          "No evidence of experience with required data platforms: Azure Fabric, Databricks, Snowflake.",
+          "No explicit experience with dbt, medallion architecture, or batch/real-time ingestion frameworks.",
+          "Professional experience (~3 years) may not strictly align with the 3-year data engineer requirement."
+        ],
+        "missing_evidence": [
+          "Hands-on experience with Azure Fabric, Databricks, Snowflake.",
+          "Experience with dbt and medallion architecture.",
+          "Experience with batch and real-time ingestion frameworks with real-time monitoring."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:8e04dfa4b21372e82ed044ed085fb19bc2bb3e9e7cb43acec7571b375455d140": {
+      "created_at": "2026-07-15T13:40:14.603129",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://nsusgroup.humi.ca/job-board/business+intelligence/49290?source=Indeed",
+      "title": "BI Analyst, Poker Data & Insights",
+      "company": "NSUS Group Inc.",
+      "evaluation": {
+        "fit_score": 3,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong SQL skills demonstrated in backend roles and projects",
+          "Experience with large datasets and data pipelines from ML projects",
+          "Located in Toronto, matching the on-site requirement",
+          "Graduated by the job start date (June 2025 vs July 2026)"
+        ],
+        "watchouts": [
+          "No explicit experience with Tableau, which is required",
+          "No experience with Snowflake or cloud data warehouses",
+          "No prior job title in BI or data analytics, only backend and ML",
+          "Role is 100% on-site in Toronto; candidate's prior roles were remote/hybrid"
+        ],
+        "missing_evidence": [
+          "Tableau dashboard creation or usage",
+          "Snowflake or equivalent data warehouse experience",
+          "Experience with A/B testing or experimentation frameworks",
+          "KPI development (LTV, Churn, CAC) or forecasting",
+          "Experience in iGaming or high-volume data environments"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:65702e0654e0ecb3c50f6b0679b97f259d1755697df41a4b46f5acdfe8329b24": {
+      "created_at": "2026-07-15T13:40:30.055427",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Software-Engineer-Intern--Java-_R-6219",
+      "title": "Software Engineer Intern (Java)",
+      "company": "TMX GROUP",
+      "evaluation": {
+        "fit_score": 40,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has strong backend engineering experience with Python, Golang, and Node.js, and experience with Docker, Kubernetes, CI/CD, and cloud platforms relevant to the role.",
+          "Location is in Toronto, which matches the preferred location.",
+          "Candidate is a recent graduate from University of Toronto, aligning with the entry-level/intern nature of the role."
+        ],
+        "watchouts": [
+          "No explicit Java experience listed; the role requires Java (JDK 8/11), Spring, Spring Boot, jBoss, which are not present in the candidate's skills.",
+          "The role is a 12-month co-op/internship starting Sept 2026; candidate graduated June 2025, which may disqualify if current student status is required (not explicitly stated but typical for internships)."
+        ],
+        "missing_evidence": [
+          "Java application development experience",
+          "Spring framework experience",
+          "Experience with Claude, Copilot, or Amazon Bedrock",
+          "Experience with jBoss servers",
+          "RDBMS experience specifically with Oracle, MS-SQL, DB2 (candidate has MySQL but not these)"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:83bca47016def001394bc4b418620a985974f5a27225e82653927078e5268ed9": {
+      "created_at": "2026-07-15T13:40:41.387868",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://wd5.myworkdaysite.com/recruiting/guidewire/external/job/Canada---Toronto/Software-Engineer_JR_15002",
+      "title": "Software Engineer",
+      "company": "Guidewire Software Japan KK",
+      "evaluation": {
+        "fit_score": 3,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has strong backend experience with Python, Go, REST APIs, Docker, Kubernetes, and cloud (Azure), matching many job requirements.",
+          "Experience with ML/AI projects (PyTorch, ANN search) aligns with the AI-native coding emphasis.",
+          "Location in Toronto matches job location.",
+          "Experience level (0-2+ years) fits the junior requirement."
+        ],
+        "watchouts": [
+          "Candidate does not list Core Java or Spring framework on resume, which are key qualifications.",
+          "Salary range ($70k-$88k CAD) is low for Toronto but acceptable for entry-level."
+        ],
+        "missing_evidence": [
+          "Core Java experience",
+          "Spring framework experience",
+          "Experience with AI-assisted coding tools (e.g., GitHub Copilot) not mentioned."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:93c85de132cb5d19d3890bb69ea03719829e416e41137cfe6c43185326433f28": {
+      "created_at": "2026-07-15T13:40:53.313676",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://wd5.myworkdaysite.com/recruiting/guidewire/external/job/Canada---Toronto/Software-Engineer-II_JR_14999",
+      "title": "Software Engineer II",
+      "company": "Guidewire Software Japan KK",
+      "evaluation": {
+        "fit_score": 60,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "3+ years of software development experience including backend, cloud, and DevOps",
+          "Strong experience with Python, Docker, Kubernetes, REST APIs, and Azure",
+          "AI/ML projects demonstrate ability to work with AI tools and data-driven development",
+          "Education in Electrical Engineering from University of Toronto, graduating June 2025"
+        ],
+        "watchouts": [
+          "No Core Java or Spring framework experience, which are key qualifications",
+          "No explicit mention of AI-assisted coding tools (e.g., Claude Code, GitHub Copilot)",
+          "LLM, LangChain, RAG, or similar AI patterns not demonstrated"
+        ],
+        "missing_evidence": [
+          "Core Java and Spring framework proficiency",
+          "Use of AI-assisted coding tools in development workflow",
+          "Experience with LLMs, LangChain, or RAG patterns"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:803ce47030cd4604a58b9813db21568e120e7e4be23e2afdae295a032f8f06d2": {
+      "created_at": "2026-07-15T13:41:00.093611",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://job-boards.greenhouse.io/clickhouse/jobs/5658009004",
+      "title": "Cloud Software Engineer (Observability Platform)",
+      "company": "ClickHouse",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [
+          "Job requires 5+ years of production systems experience; candidate has ~3 years (Priden Paathshaala 2020-2022, PocketHealth PEY 2023-2024), below the hard max of 4 years set by constraints"
+        ],
+        "missing_evidence": [],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:24551f4f5177d7840a739a4f58a76f6293746660b4e029fe503a67c0f0bfaa02": {
+      "created_at": "2026-07-15T13:41:07.510795",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.ea.com/en_US/careers/JobDetail/Senior-Data-Analyst/215333",
+      "title": "Senior Data Analyst",
+      "company": "Electronic Arts",
+      "evaluation": {
+        "fit_score": 20,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Candidate has strong SQL and Python skills demonstrated in projects and PEY experience",
+          "Candidate has ML experience with PyTorch and data analysis projects"
+        ],
+        "watchouts": [
+          "Job title is 'Senior' requiring 4+ years experience; candidate is a new graduate with ~2 years of professional experience",
+          "Human hard constraints exclude senior roles for this candidate"
+        ],
+        "missing_evidence": [
+          "No evidence of 4+ years of data analysis experience",
+          "No experience with visualisation tools like Looker or PowerBI",
+          "No experience in gaming or mobile app analytics"
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:999973e7d9a9f367df3ad7ce444aebbe0c05b67f7a9ac6f3731f3c57f207f221": {
+      "created_at": "2026-07-15T13:41:16.562844",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://careers.paralucent.com/l/en/o/agentic-ai-platform-engineer-pl862?source=Indeed",
+      "title": "Agentic AI Platform Engineer (PL862)",
+      "company": "Paralucent",
+      "evaluation": {
+        "fit_score": 75,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Strong backend engineering skills in Python, Golang, and cloud (Azure) align with platform engineering requirements.",
+          "Hands-on ML/AI projects (ANN search, hybrid deep learning) demonstrate ability to work with LLMs and AI pipelines.",
+          "PEY experience as Platform Engineer at PocketHealth involved building scalable services, observability, and authentication, directly relevant to enterprise platform roles.",
+          "Graduating from University of Toronto (Toronto) matches location requirement and hybrid work model."
+        ],
+        "watchouts": [
+          "No explicit experience with agentic AI frameworks like LangChain, Semantic Kernel, or AutoGen mentioned.",
+          "Role prefers 'experienced' engineer; candidate is a new graduate, though the job does not specify seniority requirements beyond 'agentic' focus."
+        ],
+        "missing_evidence": [
+          "Experience with agentic AI patterns (task planning, tool calling, workflow orchestration).",
+          "Familiarity with RAG, vector databases, or enterprise search patterns."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:0af5f1692454d630b707149439645adbdb4c576504b3a9cd3dea2b5b169e25aa": {
+      "created_at": "2026-07-15T13:41:28.305125",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://indeed.njoyn.com/cl3/xweb/XWeb.asp?BRID=357179&JobID=J0726-0179&clid=53103&page=jobdetails&sbdid=936",
+      "title": "Analyst, Health Workforce Information, Data Management and Operations",
+      "company": "Canadian Institute for Health Information",
+      "evaluation": {
+        "fit_score": 75,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "1-3 years of data analytics experience through PEY platform engineer role and earlier backend development",
+          "Strong Python and SQL skills as required",
+          "Experience with health data compliance (PIPEDA/HIPAA) at PocketHealth, relevant to health data role",
+          "Proficient in data visualization and reporting using tools like Grafana and dashboards",
+          "Experience with cloud environments (Azure, Docker, Kubernetes) listed as asset",
+          "Bachelor's degree in Electrical Engineering from University of Toronto meets education requirement"
+        ],
+        "watchouts": [
+          "Job focuses on health workforce data, candidate's experience is more in engineering/ML rather than health data analysis",
+          "R is listed as a desired tool; candidate's resumes show Python but no explicit R experience",
+          "Job posting date is July 2026; candidate's graduation is June 2025, so timing may be post-graduation, which is fine"
+        ],
+        "missing_evidence": [
+          "Experience with health workforce data or indicator development",
+          "Experience with R programming",
+          "Experience with BI/visualization tools specifically for health data (e.g., Tableau, Power BI)"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:cda644b22612798f11bc83241ab6ea1ba5b5da8d73946dc5e5cd657963032951": {
+      "created_at": "2026-07-15T13:41:38.895559",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://wd5.myworkdaysite.com/recruiting/guidewire/external/job/Canada---Toronto/SBT-Content-Software-Engineer-II_JR_14933",
+      "title": "SBT Content Software Engineer II",
+      "company": "Guidewire Software Japan KK",
+      "evaluation": {
+        "fit_score": 55,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "2+ years of professional software development experience (Back End Developer + PEY Platform Engineer) meets the minimum requirement.",
+          "Experience with Python, Golang, Docker, Kubernetes, REST APIs, and CI/CD aligns with many key qualifications.",
+          "Strong AI/ML background (ICML paper, PyTorch projects) is a plus given the job's emphasis on AI-assisted development.",
+          "Location in Toronto matches the job location."
+        ],
+        "watchouts": [
+          "No Core Java or Spring framework experience listed, which are key qualifications.",
+          "Cloud experience is primarily with Azure, but job prefers AWS.",
+          "Job requires proficiency in Java/Spring; candidate's primary languages are Python and Golang."
+        ],
+        "missing_evidence": [
+          "Core Java proficiency",
+          "Spring framework experience",
+          "AWS cloud experience"
+        ],
+        "dealbreaker": false,
+        "confidence": "low"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:2fd3fb20185272a5e07badadd722b989416e581cc02f06e733c7a822ad1b100d": {
+      "created_at": "2026-07-15T13:41:51.117803",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://pictonmahoney.bamboohr.com/careers/356",
+      "title": "Intern, Business Data Analyst (8 Months)",
+      "company": "Picton Mahoney Asset Management",
+      "evaluation": {
+        "fit_score": 30,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Strong technical skills in data analysis, Python, SQL, and ML relevant to the role",
+          "Located in Toronto, matching job location"
+        ],
+        "watchouts": [
+          "Job requires 'currently pursuing an undergraduate degree'; candidate graduated June 2025, likely ineligible"
+        ],
+        "missing_evidence": [
+          "Explicit business analysis or data analyst internship experience"
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:c42df041d34863dd255e93aa4c22825fa28c534194d054716e54067de5ea15d7": {
+      "created_at": "2026-07-15T13:42:03.372948",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://finning.wd3.myworkdayjobs.com/External/job/Calgary-AB-CA/Data-Quality-Analyst-Intern_R-2026-3274",
+      "title": "Data Quality Analyst Intern",
+      "company": "Finning",
+      "evaluation": {
+        "fit_score": 60,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Currently enrolled in a relevant program (Electrical Engineering at University of Toronto, expected graduation June 2025).",
+          "Proficient with SQL and databases, as demonstrated in backend experience and projects.",
+          "Strong analytical and problem-solving skills evidenced by ML research and data pipeline work.",
+          "Experience with data validation and integrity through SQL transactions and query optimization at PocketHealth."
+        ],
+        "watchouts": [
+          "Role involves significant customer phone outreach, which is not mentioned in the candidate's materials.",
+          "No explicit experience with data quality tools, data governance, or repetitive data validation tasks.",
+          "Role is in Calgary, AB, which may require relocation from Toronto if not remote."
+        ],
+        "missing_evidence": [
+          "Customer outreach / phone call experience.",
+          "Experience with data quality, data governance, or master data management.",
+          "Familiarity with ERP, CRM, or enterprise business systems.",
+          "Experience with Power BI, Fabric, or AI tools as mentioned in preferences."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:c6fe1e94273533efc991526d48015deebf4680bb642f7f29170df13739126b24": {
+      "created_at": "2026-07-15T13:42:16.800594",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://iaayzv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/250905",
+      "title": "Data Analyst",
+      "company": "Saskatchewan Indian Gaming Authority",
+      "evaluation": {
+        "fit_score": 3,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has SQL and Python skills relevant to data analysis",
+          "Experience with data pipelines and database management in PEY role",
+          "Bachelor's in Electrical Engineering considered related field"
+        ],
+        "watchouts": [
+          "Job location is Saskatoon, SK, not in candidate's preferred locations",
+          "Primary role is Data Analyst, while candidate's background is backend engineering and ML research",
+          "No explicit experience with CRM systems or business intelligence dashboards",
+          "Candidate's experience is more technical engineering than data analysis"
+        ],
+        "missing_evidence": [
+          "Experience with CRM systems (e.g., Salesforce, Dynamics)",
+          "Experience creating business intelligence reports or dashboards",
+          "Experience in gaming industry or with gaming data"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:5e173c3cffaed6a45704b5e78a8fd8ecdf3c17777043319dbd63131819c51f01": {
+      "created_at": "2026-07-15T13:42:26.231458",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://iaayzv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/250905",
+      "title": "Data Analyst",
+      "company": "SIGA",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Candidate's experience is backend engineering and ML research, not data analysis for CRM or business intelligence",
+          "Job focuses on gaming/F&B trends and CRM optimization; candidate has no business analytics projects"
+        ],
+        "watchouts": [
+          "Job located in Saskatoon, SK; candidate is in Toronto (relocation not indicated)",
+          "Minimum 3 years experience in statistical database software; candidate has SQL but not specifically statistical analysis"
+        ],
+        "missing_evidence": [
+          "No evidence of CRM system experience",
+          "No experience with business intelligence dashboards or data reporting for sales/growth"
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:3ee4a9dffc3e79277aa6a23451478478468d0224def321b3c259fc9025501541": {
+      "created_at": "2026-07-15T13:42:36.536445",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://carriere.soucy-group.com/en/annonce/4497973-analyste-bi-et-donnees-j2e-1a9-drummondville?s_b=DigitalRecruiters&s_o=indeed",
+      "title": "BI and Data Analyst",
+      "company": "Soucy Group",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [
+          "French required (spoken and written) - no evidence of French proficiency in candidate materials",
+          "Location is Drummondville, QC, not Toronto, and no indication of willingness to relocate",
+          "Role is BI-focused with Power BI, DAX, M, ERP data expertise; candidate has no BI tools or BI analyst experience"
+        ],
+        "missing_evidence": [
+          "French language proficiency",
+          "Power BI experience (modeling, DAX, M, performance)",
+          "ERP database understanding",
+          "BI or data analyst work experience (2+ years)"
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:7a75d4d469901f4bf81cb263c25498c89518f7bfd18023975bb4ca479b669c91": {
+      "created_at": "2026-07-15T13:42:41.627086",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/17081",
+      "title": "International Data Analyst",
+      "company": "EXL Talent Acquisition Team",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "backend_resume.pdf",
+        "why": [],
+        "watchouts": [
+          "Job requires 5+ years of experience; candidate has ~2 years, which exceeds the hard max of 4 years."
+        ],
+        "missing_evidence": [
+          "No evidence of data analytics role, executive presentations, stakeholder management, or incident management."
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:62ce7c1b6d923495b19a24f0336945a2183f40ad9753ac0ba9a52a59d953f631": {
+      "created_at": "2026-07-17T22:55:28.737073",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.ashbyhq.com/evenup/15f853ac-2cec-4d39-9527-ae46d51f6930",
+      "title": "Software Engineer (DocGen)",
+      "company": "EvenUp",
+      "evaluation": {
+        "fit_score": 85,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong backend engineering experience in Python and Go with production-grade systems (e.g., PocketHealth Golang service, Azure, Docker, Kubernetes).",
+          "Proven ability to design scalable APIs and distributed systems, as demonstrated in backend roles and projects.",
+          "AI/ML background includes a research paper on ANN search for attention mechanisms, aligning with the role's AI-native focus.",
+          "Located in Toronto, matching the job location (remote allowed).",
+          "Bonus: AI experience is directly relevant, and social impact experience (Army Goodwill Schools) aligns with the company's mission."
+        ],
+        "watchouts": [],
+        "missing_evidence": [
+          "Explicit experience integrating LLMs into production systems.",
+          "Experience with document generation workflows or SaaS integration for legal tech."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:beb91aec3687b4285a4b04936004bc4489e48a701788dc9dc098cd0a791b6805": {
+      "created_at": "2026-07-17T22:55:41.282018",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://careers.toasttab.com/jobs?gh_jid=8046879",
+      "title": "Fullstack Software Engineer (Canada & Emerging Markets)",
+      "company": "Toast",
+      "evaluation": {
+        "fit_score": 8,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has full-stack experience with backend (Python, Golang, Node.js) and frontend (React), aligning with the fullstack requirement.",
+          "Relevant professional experience as Back End Developer and PEY Platform Engineer, demonstrating ability to build and ship features.",
+          "Familiarity with Docker, Kubernetes, CI/CD, and observability tools (Prometheus, Grafana) matches the DevOps aspects mentioned.",
+          "Experience with AI/ML projects (e.g., ICML paper) and tools (Cursor, Claude Code) aligns with the AI-assisted development focus.",
+          "Located in Toronto and graduating from University of Toronto in 2025, matching the location and new grad timeframe."
+        ],
+        "watchouts": [
+          "Job mentions Android (Kotlin) development; candidate shows no explicit Kotlin or Android experience, only Java and C++.",
+          "Salary range ($73k-$117k USD) is broad; high end suggests intermediate level, but title is Software Engineer I (entry-level).",
+          "Preferred qualifications like message queues (Kafka) and AWS not evident; candidate uses Azure, not AWS."
+        ],
+        "missing_evidence": [
+          "Kotlin or Android development experience",
+          "Experience with message queues or event-driven architectures (Kafka, Pulsar)",
+          "Direct experience with AWS services"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:380513e57a5596e600564d7fdff6172af3b101e7b0b9cebf01fe90198a0aba7b": {
+      "created_at": "2026-07-17T22:55:51.621462",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.ashbyhq.com/aerovect/20b9d482-1913-4718-ac0a-1b0a7e5b0f92",
+      "title": "Software Engineer, ML Ops",
+      "company": "AeroVect",
+      "evaluation": {
+        "fit_score": 65,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Strong Python and cloud (Azure, AWS) skills match MLOps requirements",
+          "Experience building data pipelines and sensor data processing (accelerometer project)",
+          "ML research publication and projects demonstrate understanding of ML workflows",
+          "Backend engineering experience with Docker, Kubernetes, and CI/CD"
+        ],
+        "watchouts": [
+          "No explicit ROS2 or rosbag experience listed",
+          "High salary range ($123k-$154k USD) suggests seniority beyond new grad level",
+          "Preferred 2+ years MLOps experience not clearly demonstrated"
+        ],
+        "missing_evidence": [
+          "ROS2 knowledge",
+          "Dataset versioning tools (e.g., DVC, LakeFS)",
+          "Weights & Biases experience",
+          "Experience with large-scale sensor datasets or perception team support"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:ac102963476b3efc3ef434e0e93d4dfe9897cfd0bb9ce4e37eba1b602b1563b7": {
+      "created_at": "2026-07-17T22:56:00.212890",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "http://careers.emera.com/jobs/5660/job?iis=Job+Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f&utm_source=indeed_integration",
+      "title": "Data Analyst Co-op (Master\u2019s Student)",
+      "company": "Nova Scotia Power",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [
+          "Job is a co-op for Master's students; candidate is a Bachelor's student graduating June 2025.",
+          "Location is Halifax, NS; candidate is based in Toronto and has not indicated willingness to relocate.",
+          "No Tableau experience mentioned in candidate materials."
+        ],
+        "missing_evidence": [
+          "Tableau experience",
+          "Current Master's enrollment",
+          "Halifax location preference"
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:9bcdbb9f8ef5c2c034498b783b56d79b5bf8da70c09856ec48adb6a4e5784bed": {
+      "created_at": "2026-07-17T22:56:12.589482",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.dayforcehcm.com/en-US/equitable/CANDIDATEPORTAL/jobs/19309",
+      "title": "Investment Data Analyst",
+      "company": "Equitable",
+      "evaluation": {
+        "fit_score": 55,
+        "tier": "reach",
+        "recommended_action": "review",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Candidate has strong SQL and Python skills, relevant for data manipulation and analysis.",
+          "Experience with data pipelines and ETL-like processes (e.g., data ingestion, Azure, Docker).",
+          "Education in Electrical Engineering from University of Toronto is related to the quantitative field.",
+          "Work experience includes platform engineering and backend development, demonstrating analytical and problem-solving abilities."
+        ],
+        "watchouts": [
+          "No explicit experience in investment data or finance domain.",
+          "Missing key tools mentioned in job: VBA and Power BI.",
+          "Job requires 1-3 years as Data Analyst; candidate's roles are more engineering-focused, not directly data analyst.",
+          "No evidence of ELT/ETL terminology explicitly on resume (though similar work is present)."
+        ],
+        "missing_evidence": [
+          "VBA proficiency",
+          "Power BI experience",
+          "Investment data management or financial domain knowledge",
+          "Explicit ELT/ETL methodology experience"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:3e2d76b7bfeaf1a2dcc9735fc50e56e601524abac466e88c9eab9a0d2e79ce3e": {
+      "created_at": "2026-07-17T22:56:23.453497",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.novascotia.ca/job/HALIFAX-Data-Analyst-(Co-op-Student)-NS-B3J-2A8/604430417/",
+      "title": "Data Analyst (Co-op Student)",
+      "company": "Province of Nova Scotia",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [],
+        "missing_evidence": [],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:9c8cfe101053bba9f24d2f526e3c1d38472c89fc063db08a9aee869acb2d964e": {
+      "created_at": "2026-07-17T22:56:33.699723",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://genesys.wd1.myworkdayjobs.com/Genesys/job/Toronto-Flexible/Software-Developer--Test-Intern--12mos-_JR109267-1",
+      "title": "Software Developer, Test\u00a0Intern (12mos)",
+      "company": "Genesys",
+      "evaluation": {
+        "fit_score": 20,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong software engineering background with backend development and testing experience relevant to the role."
+        ],
+        "watchouts": [
+          "Job requires active enrollment in a co-op program and a 12-month commitment, but candidate's education shows graduation in June 2025, making them ineligible for an intern role starting after July 2026."
+        ],
+        "missing_evidence": [
+          "No evidence of current student status or availability for a 12-month co-op starting in 2026."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:dcd285814937d3e008533f29a4ba30ce15a19a44b9adbbc202be20697f93d5a0": {
+      "created_at": "2026-07-17T22:56:45.975177",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://careers.roche.com/de/de/job/202607-118179",
+      "title": "Software Engineer",
+      "company": "Roche",
+      "evaluation": {
+        "fit_score": 75,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Candidate has a Bachelor's in Electrical Engineering (related field) and strong Python skills.",
+          "Experience with backend development, REST APIs, Docker, Kubernetes, and CI/CD matches software engineering needs.",
+          "ML projects and research (ICML paper on ANN) demonstrate ability to work with ML models and GPU acceleration (CUDA).",
+          "Location in Toronto / GTA aligns with Mississauga, ON.",
+          "Recent graduate (Jun 2025) fits the implied junior-mid level of the role."
+        ],
+        "watchouts": [
+          "No explicit experience with genomics, Nextflow/Airflow, or SLURM HPC, which are preferred in the job description.",
+          "Salary range (~89k-117k) is reasonable for the role; no seniority red flags."
+        ],
+        "missing_evidence": [
+          "Bioinformatics or genomics domain experience.",
+          "Workflow tools like Nextflow or Airflow.",
+          "HPC scheduling with SLURM."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:476023c450a1ad78496083d1337279ff34db106fdc6edec561a5eae4b109c32f": {
+      "created_at": "2026-07-17T22:56:54.663114",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.utoronto.ca/job/Toronto-Data-Analyst-ON/604420217/",
+      "title": "Data Analyst",
+      "company": "University of Toronto",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [],
+        "missing_evidence": [],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:f76efe60b5269a15dc0695b6da4b4ad6626cfd7e12530b7d43b28c6c890cf8bb": {
+      "created_at": "2026-07-17T22:57:07.270209",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Toronto-Ontario/Full-Stack-Software-Engineer--Officer_R-792058",
+      "title": "Full Stack Software Engineer, Officer",
+      "company": "1339 SS TECH (ZHEJIANG) CO LTD",
+      "evaluation": {
+        "fit_score": 8,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Candidate has 3 years of software engineering experience (Back End Developer and PEY Platform Engineer), within the 0-2 years target range for entry-level role.",
+          "Strong backend skills with Python, Golang, SQL, and cloud technologies (Docker, Kubernetes, Azure) align with required Java/JavaScript/React stack.",
+          "Experience building REST APIs, using SQL databases, and working in Agile teams matches job responsibilities.",
+          "Located in Toronto, Ontario, matching job location."
+        ],
+        "watchouts": [
+          "Candidate's primary languages are Python and Golang, not Java; Java is a required skill and he has only limited exposure.",
+          "No explicit experience with Spring Boot, Kafka, Dynatrace, or financial services, which are preferred qualifications."
+        ],
+        "missing_evidence": [
+          "Experience with Java/Spring Boot for API development.",
+          "Experience with C# or WinForms for legacy maintenance.",
+          "Experience with AI-assisted development tools (GitHub Copilot).",
+          "Experience with Temporal workflow engine or event streaming (Kafka)."
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:514aa42a2675144641451981b2bfd124f85bdf396321e8380d5766053eeaf42a": {
+      "created_at": "2026-07-17T22:57:17.146608",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Mississauga/Software-Engineer_202607-118179-1",
+      "title": "Software Engineer",
+      "company": "6935 mySugr GmbH",
+      "evaluation": {
+        "fit_score": 85,
+        "tier": "strong_fit",
+        "recommended_action": "apply",
+        "best_resume": "research_resume.pdf",
+        "why": [
+          "Strong Python and C/C++ proficiency required for the role, demonstrated in multiple projects and work experience.",
+          "Experience with ML model development and deployment (grid-based ANN, hybrid LSTM-CNN-Attention, containerization with Docker, Kubernetes).",
+          "Familiarity with HPC/GPU computing (CUDA, PyTorch, numerical libraries) aligns with preferred qualifications.",
+          "Location (Mississauga) is within commuting distance from Toronto; no relocation needed.",
+          "Recent graduation (June 2025) fits the timeline; job posted July 2026."
+        ],
+        "watchouts": [
+          "No explicit bioinformatics or DNA sequencing domain experience mentioned in resume.",
+          "Role may expect experience with workflow tools like Nextflow or Airflow, which are not listed in candidate's skills."
+        ],
+        "missing_evidence": [
+          "Experience with genomic data processing pipelines or tools (e.g., Nextflow, SLURM, HPC clusters).",
+          "Direct experience with production ML model serving or MLOps beyond basic containerization."
+        ],
+        "dealbreaker": false,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:168d42e1be07ba51ca5667ada4072cdeb0cdd8aab910a3a00a7405b26a17f643": {
+      "created_at": "2026-07-17T22:57:24.269224",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Toronto-GTA/Data-Analyst---Business-Intelligence_R52098",
+      "title": "Data Analyst - Business Intelligence",
+      "company": "Jonas Club Software",
+      "evaluation": {
+        "fit_score": 10,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [],
+        "watchouts": [
+          "Job requires 5+ years of experience, candidate has ~3 years of part-time/internship experience",
+          "Job title indicates Lead/Senior level, which is excluded by hard constraints",
+          "Senior role is a mismatch for a new graduate"
+        ],
+        "missing_evidence": [
+          "Evidence of 5+ years of professional data science experience",
+          "Senior-level leadership or mentoring experience"
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:6707675fb3c89ee01c6d505b17e23d01768844ed9bce2bd44fbad36fb50e8bcf": {
+      "created_at": "2026-07-17T22:57:32.770527",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.dayforcehcm.com/en-US/theglobeandmail/90016/jobs/5112",
+      "title": "Database Marketing Analyst (Data Science) - Hybrid",
+      "company": "The Globe and Mail",
+      "evaluation": {
+        "fit_score": 40,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong SQL skills and data engineering experience from PEY role at PocketHealth",
+          "Experience with Python, Azure, and data pipelines relevant to data analysis",
+          "Located in Toronto, matching the hybrid requirement"
+        ],
+        "watchouts": [
+          "No direct experience in database marketing or marketing operations",
+          "Lacks experience with Customer Data Platforms (CDPs) and marketing automation tools",
+          "Requires 3-5 years of experience in database analytics; candidate has ~2 years of professional experience plus projects, which may not meet the threshold",
+          "Missing Tableau, Amplitude, and A/B testing experience mentioned in the job"
+        ],
+        "missing_evidence": [
+          "Experience with CDPs (Customer Data Platforms)",
+          "Experience with marketing automation (email/SMS campaign building)",
+          "Tableau or equivalent BI tool experience",
+          "A/B testing and test/learn frameworks",
+          "HTML email development experience"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:5b16cabe387854319d7da0fa044fa7f6556a075b40229c88faa0019e3a0fc0ff": {
+      "created_at": "2026-07-17T22:57:45.794506",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.ashbyhq.com/pulsora%20inc/ddbaef6e-321f-4115-a5b2-dd4152da3b81",
+      "title": "AI Engineer - Canada",
+      "company": "Pulsora, Inc.",
+      "evaluation": {
+        "fit_score": 0,
+        "tier": "skip",
+        "recommended_action": "skip",
+        "best_resume": null,
+        "why": [
+          "Candidate has approximately 3 years of professional experience, but the role requires 5+ years of software development experience."
+        ],
+        "watchouts": [
+          "Salary range (42-50k CAD) is low for a role requiring 5+ years; may indicate misalignment.",
+          "Location is Calgary, not in candidate's preferred GTA area."
+        ],
+        "missing_evidence": [
+          "Candidate's resume does not show explicit experience with LLM APIs, LangChain, LangGraph, RAG, or fine-tuning (LoRA/QLoRA), which are core requirements."
+        ],
+        "dealbreaker": true,
+        "confidence": "high"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:65f4c461b1433f26e938f491fbba7e8b5c660e3aed1860b5e44003f46288985d": {
+      "created_at": "2026-07-17T22:57:58.588366",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?BRID=1317464&JobID=J0726-1322&clid=21001&page=jobdetails&sbdid=936",
+      "title": "Data Analyst",
+      "company": "CGI",
+      "evaluation": {
+        "fit_score": 35,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong analytical and problem-solving skills demonstrated through ML research and data pipeline work.",
+          "Proficient in SQL and Python, which are relevant for data analysis and reporting.",
+          "Experience with data observability (Prometheus/Grafana) indicates familiarity with data visualization concepts."
+        ],
+        "watchouts": [
+          "No experience with Power BI, which is a required qualification for this role.",
+          "No experience with enterprise systems like ServiceNow or LiveLink.",
+          "No evidence of independent dashboard design or executive reporting in a business context."
+        ],
+        "missing_evidence": [
+          "Power BI dashboard development experience",
+          "Experience with ServiceNow or LiveLink",
+          "Experience creating executive-level reports or data-driven recommendations"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:7edd870e5fc24b838a76650de4e4ff6bd5b606d0b0325e8d31739d16720a2c11": {
+      "created_at": "2026-07-17T22:58:11.891843",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs/job/UBC-Vancouver-Campus---Vancouver-BC-Canada/Data-Analyst_JR25313",
+      "title": "Data Analyst",
+      "company": "University of British Columbia",
+      "evaluation": {
+        "fit_score": 60,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Strong technical foundation in SQL, Python, and data pipelines from PEY and projects",
+          "New graduate from University of Toronto, aligning with early-career focus",
+          "Soil nitrogen prediction project demonstrates data cleaning, feature engineering, and modeling",
+          "Experience with Azure and containerized data pipelines relevant to modern data platforms"
+        ],
+        "watchouts": [
+          "No explicit experience with Power BI or Microsoft Fabric mentioned",
+          "Resume emphasizes backend engineering and ML research over business analytics and visualization",
+          "Role requires stakeholder engagement and business analysis, not just technical execution"
+        ],
+        "missing_evidence": [
+          "Power BI or other data visualization tool experience",
+          "Microsoft Fabric (Lakehouse, Warehouse, OneLake) usage",
+          "Experience with data governance, KPI definition, or self-service analytics",
+          "Examples of dashboard or report creation for business users"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:6da7e8792f096b77ee093811ea37eac4c346be45ea563142838ae91ca9b0f1e1": {
+      "created_at": "2026-07-20T12:57:29.396433",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://fairstone.wd3.myworkdayjobs.com/en-US/FairstoneCareers/job/Toronto-Ontario/Analyst--Data-Analytics--Retail-Financing--Fixed-Term-Contract-_R25068",
+      "title": "Analyst, Data Analytics- Retail Financing (Fixed Term Contract)",
+      "company": "Fairstone",
+      "evaluation": {
+        "fit_score": 40,
+        "tier": "reach",
+        "recommended_action": "review",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Strong SQL, Python, and ML skills align with the job's technical requirements",
+          "Location in Toronto matches preferred location",
+          "Recent graduate with relevant project experience in ML and data pipelines"
+        ],
+        "watchouts": [
+          "Requires 3+ years in growth analytics, credit risk, or financial services analytics, but candidate has no explicit domain experience",
+          "Contract/fixed-term position",
+          "Job expects credit risk framework knowledge and A/B testing experience, which are not evident"
+        ],
+        "missing_evidence": [
+          "Experience in financial services or credit risk analytics",
+          "Experience building dashboards with Power BI/Tableau or similar tools",
+          "Experience designing and analyzing A/B tests",
+          "Experience deploying AI models into production in a business context"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:7382f82a3d696c2c083faa0f0cb6fe8c9bf55d95b85a8b633cef527c1743b3b7": {
+      "created_at": "2026-07-20T13:04:13.533584",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://jobs.ashbyhq.com/ideogram/efbb27df-ba5c-41a8-8c6d-43258fe51a1d",
+      "title": "Software Engineer (ML Infrastructure)",
+      "company": "Ideogram",
+      "evaluation": {
+        "fit_score": 75,
+        "tier": "good_fit",
+        "recommended_action": "apply",
+        "best_resume": "ml_resume.pdf",
+        "why": [
+          "Candidate has backend and ML infrastructure experience with Kubernetes, Docker, and microservices",
+          "Relevant ML projects including GPU-accelerated ANN search and PyTorch benchmarks",
+          "Located in Toronto, matching job location",
+          "Experience range (2 years professional + projects) aligns with 1-4 years requirement",
+          "Education in Electrical Engineering at University of Toronto is a related field"
+        ],
+        "watchouts": [
+          "No explicit GCP experience; candidate used Azure (AKS) and GitLab CI/CD",
+          "No TPU experience mentioned",
+          "Candidate is still a student graduating 2025; job posted in 2026 assumes completion"
+        ],
+        "missing_evidence": [
+          "GCP experience",
+          "TPU workload management",
+          "Large-scale distributed training for generative models"
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:7a9a4d7e64caa65a217d6d9b5cc91ed2698b393c42d8929b9317f5be8a8c3260": {
+      "created_at": "2026-07-20T13:04:26.180842",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/AI-Scientist---Engineer--Assurance-Innovation-Lab_JR6615",
+      "title": "AI Scientist & Engineer, Assurance Innovation Lab",
+      "company": "BDO",
+      "evaluation": {
+        "fit_score": 45,
+        "tier": "reach",
+        "recommended_action": "reach",
+        "best_resume": "research_resume.pdf",
+        "why": [
+          "Candidate has relevant AI/ML research experience with an ICML workshop paper on ANN search for attention mechanisms.",
+          "Strong Python, PyTorch, and cloud (Azure) skills align with job requirements.",
+          "Experience with generative AI concepts through project work (attention mechanisms)."
+        ],
+        "watchouts": [
+          "Job requires 3\u20135 years of hands-on ML/AI engineering experience; candidate has ~2 years (PEY + earlier role).",
+          "Missing explicit experience with LangChain, LlamaIndex, LangGraph, and RAG architectures.",
+          "No demonstrated production-grade deployment of LLMs or multi-agent systems."
+        ],
+        "missing_evidence": [
+          "Experience with RAG, LLM fine-tuning, agentic workflows.",
+          "Knowledge of frameworks like LangChain, LlamaIndex, LangGraph.",
+          "Proficiency in R, Scala, Java, or TypeScript (desired)."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    },
+    "deepseek-job-evaluator-v1:deepseek-v4-flash:c2f3ffbd26f441ae1910577028044ef0931271fb748c4b1fbf6cea927e5e4b08:68ee34db2e4b0bb2e24a52c86205392c7cb97634790bb06a6a7043b6f856ef78": {
+      "created_at": "2026-07-20T13:04:40.129671",
+      "prompt_version": "deepseek-job-evaluator-v1",
+      "model": "deepseek-v4-flash",
+      "source_url": "https://wd1.myworkdaysite.com/recruiting/ssctech/SSCTechnologies/job/Ontario-Toronto/Software-Engineer-P2---PA2026Q1JB050_R42442",
+      "title": "Software Engineer P2 - PA2026Q1JB050",
+      "company": "DST Technologies, Inc.",
+      "evaluation": {
+        "fit_score": 65,
+        "tier": "reasonable_fit",
+        "recommended_action": "review",
+        "best_resume": "backend_resume.pdf",
+        "why": [
+          "Strong backend engineering experience with REST APIs, microservices, and cloud-native (Azure, Kubernetes) from PocketHealth and Priden Paathshaala.",
+          "Experience with Python, GoLang, SQL, and Docker/Kubernetes aligns with multiple job requirements.",
+          "Located in Toronto, matching the job location.",
+          "Education in Electrical Engineering from University of Toronto is relevant."
+        ],
+        "watchouts": [
+          "No explicit Java, Spring, or JPA experience listed; the job requires Java/Spring ecosystem familiarity.",
+          "No experience with Apache Kafka, NiFi, or Airflow mentioned; these are part of the stack.",
+          "Domain is financial services; candidate's experience is in healthcare and education.",
+          "Job is P2 level, but candidate is a new graduate with ~3 years experience, which is acceptable."
+        ],
+        "missing_evidence": [
+          "Experience with Java, Spring, JUnit, JPA.",
+          "Experience with Apache Kafka, NiFi, Airflow, KeyCloak.",
+          "Experience with NoSQL databases (beyond Redis)."
+        ],
+        "dealbreaker": false,
+        "confidence": "medium"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+company,description,source_type,ats_type,slug,careers_url,priority,locations,role_keywords,enabled,notes
+# Add manually approved ATS/company careers sources below.
+# Example:
+# Cohere,"Canadian AI company building enterprise LLMs",official_ats,ashby,cohere,https://jobs.ashbyhq.com/cohere,high,"Toronto,Remote Canada","machine learning,backend,new grad",true,
+# Anthropic,"AI research and products lab",official_ats,greenhouse,anthropic,https://boards.greenhouse.io/anthropic,high,"Remote,US,Canada","backend,infrastructure,ml",true,
+# Jane Street,"Quant trading firm hiring software engineers and researchers",custom_static,,,https://www.janestreet.com/join-jane-street/open-roles/,medium,"NYC,London","software engineer,new grad",false,"Enable after diagnostic review"
