@@ -52,6 +52,7 @@ def test_sanitize_plan_enforces_budget_and_hard_filters() -> None:
     assert planned[0].payload["url_domain_not"] == ["bebee.com"]
     assert planned[0].payload["property_exists_and"] == ["final_url"]
     assert planned[0].payload["job_country_code_or"] == ["CA"]
+    assert "job_technology_slug_or" not in planned[0].payload
 
 
 def test_sanitize_plan_falls_back_to_configured_query() -> None:
@@ -87,6 +88,8 @@ def test_sanitize_plan_drops_unsupported_fields() -> None:
                     "job_title_or": ["new grad software engineer"],
                     "job_description_contains_and": ["python"],
                     "job_description_contains_or": ["fastapi"],
+                    "job_technology_slug_or": ["python"],
+                    "remote": False,
                 }
             }
         ]
@@ -96,6 +99,28 @@ def test_sanitize_plan_drops_unsupported_fields() -> None:
 
     assert "job_description_contains_and" not in planned[0].payload
     assert planned[0].payload["job_description_contains_or"] == ["fastapi"]
+    assert "job_technology_slug_or" not in planned[0].payload
+    assert "remote" not in planned[0].payload
+
+
+def test_remote_policy_comes_only_from_config() -> None:
+    config = {
+        "theirstack": {
+            "run_credit_budget": 5,
+            "roles": ["software engineer"],
+            "country_codes": ["CA"],
+            "remote": True,
+        }
+    }
+    raw = {
+        "queries": [
+            {"name": "backend", "query": {"job_title_or": ["backend engineer"], "remote": False}}
+        ]
+    }
+
+    planned = sanitize_llm_query_plan(raw, config)
+
+    assert planned[0].payload["remote"] is True
 
 
 def test_query_count_never_exceeds_small_credit_budget() -> None:
@@ -183,7 +208,7 @@ def test_generated_strategy_populates_runtime_roles_and_keywords() -> None:
     assert config["roles"]["primary"] == ["backend engineer"]
     assert config["keywords"]["positive"] == ["python", "distributed systems"]
     assert config["keywords"]["negative"] == ["commission only"]
-    assert config["theirstack"]["technology_slugs"] == ["python"]
+    assert "technology_slugs" not in config["theirstack"]
 
 
 def test_user_roles_are_added_to_strategy_and_first_query() -> None:

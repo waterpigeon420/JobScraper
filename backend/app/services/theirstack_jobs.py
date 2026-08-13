@@ -142,7 +142,6 @@ def build_theirstack_query(
     location_patterns = flatten_terms(provider_config.get("location_patterns"))
     country_codes = flatten_terms(provider_config.get("country_codes")) or ["CA", "US"]
     technology_keywords = flatten_terms(provider_config.get("technology_keywords"))
-    technology_slugs = flatten_terms(provider_config.get("technology_slugs"))
     blocked_description_patterns = flatten_terms(provider_config.get("job_description_pattern_not"))
     blocked_domains = flatten_terms(provider_config.get("blocked_domains"))
     url_mode = str(provider_config.get("url_mode") or "union")
@@ -165,8 +164,6 @@ def build_theirstack_query(
         payload["job_location_pattern_or"] = location_patterns
     if technology_keywords:
         payload["job_description_contains_or"] = technology_keywords
-    if technology_slugs:
-        payload["job_technology_slug_or"] = technology_slugs
     if blocked_description_patterns:
         payload["job_description_pattern_not"] = blocked_description_patterns
     if blocked_domains:
@@ -367,43 +364,6 @@ def collect_job_ids(response: dict[str, Any]) -> list[str]:
     return ids
 
 
-def load_seen_job_ids(path: Path) -> list[str]:
-    if not path.exists():
-        return []
-    try:
-        payload = json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
-        return []
-    return [str(job_id) for job_id in payload.get("job_ids", []) if job_id]
-
-
-def update_seen_jobs(path: Path, response: dict[str, Any]) -> dict[str, Any]:
-    job_ids = set(load_seen_job_ids(path))
-    source_urls = set()
-    if path.exists():
-        try:
-            existing = json.loads(path.read_text(encoding="utf-8"))
-            source_urls.update(str(url) for url in existing.get("source_urls", []) if url)
-        except Exception:
-            pass
-
-    for item in extract_job_items(response):
-        job_id = job_identity(item)
-        if job_id:
-            job_ids.add(job_id)
-        source_url = clean_source_url(item)
-        if source_url:
-            source_urls.add(source_url)
-
-    payload = {
-        "updated_at": datetime.now(timezone.utc).isoformat(),
-        "job_ids": sorted(job_ids),
-        "source_urls": sorted(source_urls),
-    }
-    write_json(path, payload)
-    return payload
-
-
 def should_skip_theirstack_item(item: dict[str, Any], provider_config: dict[str, Any]) -> bool:
     return theirstack_filter_reason(item, provider_config) is not None
 
@@ -433,6 +393,12 @@ def theirstack_filter_reason(item: dict[str, Any], provider_config: dict[str, An
         for term in blocked_terms
     ):
         return "blocked_title"
+
+    hard_max_years = provider_config.get("hard_max_years")
+    minimum_years = extract_min_year_requirement(f"{title}\n{clean_description(item)}")
+    if hard_max_years is not None and minimum_years is not None:
+        if minimum_years > int(hard_max_years):
+            return "exceeds_experience_years"
 
     blocked_domains = flatten_terms(provider_config.get("blocked_domains"))
     host = urlparse(source_url).netloc.lower()
@@ -523,9 +489,9 @@ def extract_min_year_requirements(text: str) -> list[int]:
     years: list[int] = []
     matched_spans: list[tuple[int, int]] = []
     patterns = [
-        r"(\d+)\s*-\s*(\d+)\s*(?:years|yrs)\b",
+        r"(\d+)\s*[-–]\s*(\d+)\s*(?:years|yrs)\b",
         r"(\d+)\s*to\s*(\d+)\s*(?:years|yrs)\b",
-        r"(\d+)\+?\s*(?:years|yrs)\b",
+        r"(\d+)\s*(?:\+|or\s+more)?\s*(?:years|yrs)\b",
     ]
     for pattern in patterns:
         for match in re.finditer(pattern, text, flags=re.IGNORECASE):
@@ -536,6 +502,32 @@ def extract_min_year_requirements(text: str) -> list[int]:
             if nums:
                 years.append(min(nums))
                 matched_spans.append(span)
+    word_values = {
+        "zero": 0,
+        "one": 1,
+        "two": 2,
+        "three": 3,
+        "four": 4,
+        "five": 5,
+        "six": 6,
+        "seven": 7,
+        "eight": 8,
+        "nine": 9,
+        "ten": 10,
+        "eleven": 11,
+        "twelve": 12,
+        "thirteen": 13,
+        "fourteen": 14,
+        "fifteen": 15,
+        "sixteen": 16,
+        "seventeen": 17,
+        "eighteen": 18,
+        "nineteen": 19,
+        "twenty": 20,
+    }
+    word_pattern = rf"\b({'|'.join(word_values)})\s*(?:\+|or\s+more)?\s*(?:years|yrs)\b"
+    for match in re.finditer(word_pattern, text, flags=re.IGNORECASE):
+        years.append(word_values[match.group(1).lower()])
     return years
 
 

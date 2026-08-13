@@ -42,15 +42,15 @@ def test_build_theirstack_query_uses_filters_and_limit() -> None:
     assert query.payload["job_location_pattern_or"] == ["Toronto"]
     assert query.payload["remote"] is True
     assert query.payload["job_description_contains_or"] == ["python"]
-    assert query.payload["job_technology_slug_or"] == ["python"]
+    assert "job_technology_slug_or" not in query.payload
     assert query.payload["job_description_pattern_not"] == [r"\b(?:7|8|10)\+?\s*(?:years|yrs)\b"]
     assert query.payload["url_domain_not"] == ["bebee.com"]
     assert query.payload["property_exists_and"] == ["final_url"]
     assert query.payload["job_id_not"] == ["job_1"]
 
 
-def test_build_theirstack_query_leaves_borderline_years_out_of_upstream_exclusions() -> None:
-    pattern = r"\b(?:7|8|10)\+?\s*(?:years|yrs)\b"
+def test_build_theirstack_query_uses_configured_five_plus_exclusion() -> None:
+    pattern = r"\b(?:[5-9]|[1-9][0-9])\+?\s*(?:years|yrs)\b"
 
     query = build_theirstack_query(
         {
@@ -63,11 +63,8 @@ def test_build_theirstack_query_leaves_borderline_years_out_of_upstream_exclusio
     )
 
     joined = " ".join(query.payload["job_description_pattern_not"])
-    assert "7" in joined
-    assert "8" in joined
-    assert "10" in joined
-    assert "5" not in joined
-    assert "6" not in joined
+    assert "[5-9]" in joined
+    assert "[1-9][0-9]" in joined
 
 
 def test_parser_converts_theirstack_job_to_raw_job() -> None:
@@ -142,7 +139,7 @@ def test_should_skip_closed_job() -> None:
     )
 
 
-def test_parser_keeps_over_ceiling_years_as_auditable_reach() -> None:
+def test_parser_drops_jobs_over_the_hard_experience_ceiling() -> None:
     today = datetime.now(timezone.utc).date().isoformat()
     response = {
         "data": [
@@ -161,13 +158,13 @@ def test_parser_keeps_over_ceiling_years_as_auditable_reach() -> None:
         config={"experience": {"hard_max_years": 4}, "theirstack": {"posted_at_max_age_days": 7}},
     )
 
-    assert len(jobs) == 1
-    assert jobs[0].min_years_required == 5
+    assert jobs == []
 
 
 def test_extract_min_year_requirement_uses_lower_bound_for_ranges() -> None:
     assert extract_min_year_requirement("Requires 3-5 years with Python.") == 3
     assert extract_min_year_requirement("Requires 5+ years with Python.") == 5
+    assert extract_min_year_requirement("Requires six or more years with Python.") == 6
 
 
 def test_experience_years_penalty_grows_with_gap() -> None:
@@ -277,12 +274,12 @@ def test_discard_report_counts_every_removed_record_once() -> None:
     assert report["counts"]["missing_url"] == 1
     assert report["counts"]["blocked_domain"] == 1
     assert report["counts"]["seniority_title"] == 1
-    assert report["counts"]["max_years_exceeded"] == 0
+    assert report["counts"]["max_years_exceeded"] == 1
     assert report["counts"]["location"] == 1
     assert report["counts"]["missing_title_or_company"] == 1
     assert report["counts"]["duplicate"] == 1
-    assert report["survived"] == 3
+    assert report["survived"] == 2
     assert report["accounted"] == report["records_returned_by_api"]
     assert report["unaccounted"] == 0
-    assert "max_years_exceeded" not in report["samples"]
+    assert report["samples"]["max_years_exceeded"] == ["Software Engineer III"]
     assert "killed by: duplicate" in format_discard_report(report)

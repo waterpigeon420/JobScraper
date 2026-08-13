@@ -17,8 +17,6 @@ LLM_QUERY_FIELDS = {
     "job_country_code_or",
     "job_location_pattern_or",
     "job_description_contains_or",
-    "job_technology_slug_or",
-    "remote",
 }
 
 
@@ -121,7 +119,7 @@ def _dynamic_query_cap(
 ) -> int:
     provider_config = config.get("theirstack", {})
     planner_config = (config.get("planner") or {}) | (provider_config.get("planner") or {})
-    hard_cap = _planner_int(planner_config, "max_query_cap", 6)
+    hard_cap = _planner_int(planner_config, "max_query_cap", 5)
     min_jobs_per_query = _planner_int(planner_config, "min_jobs_per_query", 6)
     budget_cap = max(1, budget // min_jobs_per_query)
 
@@ -201,7 +199,6 @@ def apply_generated_strategy(
                     *strategy.reach_roles,
                 ],
                 "technology_keywords": strategy.positive_keywords,
-                "technology_slugs": strategy.technology_slugs,
             },
         },
     )
@@ -264,13 +261,9 @@ def sanitize_llm_query_plan(
         payload: dict[str, Any] = {}
         for field in LLM_QUERY_FIELDS:
             value = proposed.get(field)
-            if field == "remote":
-                if isinstance(value, bool):
-                    payload[field] = value
-            else:
-                cleaned = _unique_strings(value)
-                if cleaned:
-                    payload[field] = cleaned
+            cleaned = _unique_strings(value)
+            if cleaned:
+                payload[field] = cleaned
 
         allowed_countries = {value.upper() for value in base.get("job_country_code_or", [])}
         proposed_countries = [
@@ -436,7 +429,7 @@ async def plan_theirstack_search(
 
     budget = max(1, int(run_credit_budget or provider_config.get("run_credit_budget") or 30))
     prompt_query_cap = min(
-        _planner_int(planner_config, "max_query_cap", 6),
+        _planner_int(planner_config, "max_query_cap", 5),
         max(1, budget // _planner_int(planner_config, "min_jobs_per_query", 6)),
     )
     model_name = str(
@@ -482,7 +475,7 @@ Rules:
 - Prefer complementary queries over repeating the same title list.
 - Keep queries broad enough to return results, but early-career relevant.
 - The code enforces freshness, senior-title exclusions, allowed countries,
-  original application URLs, duplicate exclusions, and credit limits.
+  remote policy, original application URLs, duplicate exclusions, and credit limits.
 - You may use only these query fields: {sorted(LLM_QUERY_FIELDS)}.
 - Choose the number of queries from the role families you derive. Return as
   many complementary queries as the candidate strategy justifies, up to
@@ -510,9 +503,7 @@ JSON shape:
         "job_title_or": ["..."],
         "job_country_code_or": ["CA"],
         "job_location_pattern_or": ["Toronto"],
-        "job_description_contains_or": ["python"],
-        "job_technology_slug_or": ["python"],
-        "remote": false
+        "job_description_contains_or": ["python"]
       }}
     }}
   ]

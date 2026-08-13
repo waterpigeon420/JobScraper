@@ -35,7 +35,7 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--plan-only", action="store_true", help="Call the planner and print the plan without using TheirStack.")
     parser.add_argument("--include-shown", action="store_true")
-    parser.add_argument("--include-seen", action="store_true", help="Do not exclude jobs already present in the seen-jobs file.")
+    parser.add_argument("--include-seen", action="store_true", help="Temporarily bypass discovered-at cursors and fetch the configured posting window.")
     parser.add_argument("--no-mark-shown", action="store_true")
     parser.add_argument(
         "--url-mode",
@@ -68,7 +68,18 @@ def parse_args() -> argparse.Namespace:
         default=None,
         help="Optional safety cap for DeepSeek evaluations. If omitted, all basic-filtered jobs are evaluated.",
     )
-    parser.add_argument("--seen-file", type=Path, default=Path("../data/reports/state/seen_jobs.json"))
+    parser.add_argument(
+        "--seen-file",
+        type=Path,
+        default=Path("../data/reports/state/seen_jobs.json"),
+        help="Deprecated compatibility option; growing seen-ID exclusion files are no longer used.",
+    )
+    parser.add_argument(
+        "--cursor-file",
+        type=Path,
+        default=Path("../data/reports/state/query_cursors.json"),
+        help="Per-query discovered-at cursor ledger.",
+    )
     parser.add_argument("--report-output", type=Path, default=Path("../data/reports/md/top_embedding_jobs.md"))
     parser.add_argument(
         "--strategy-output",
@@ -144,11 +155,17 @@ async def main() -> None:
         collect_job_ids,
         extract_job_items,
         format_discard_report,
-        load_seen_job_ids,
         raw_jobs_from_theirstack_response,
-        update_seen_jobs,
         write_json,
         write_review_jobs_csv,
+    )
+    from app.services.theirstack_incremental import (
+        QueryCursorStore,
+        allocate_credit_budget,
+        build_free_count_payload,
+        prepare_incremental_payload,
+        supports_credit_free_count,
+        total_results_from_response,
     )
     from app.services.theirstack_query_planner import plan_theirstack_search
     from app.services.deepseek_job_evaluator import evaluate_jobs_with_deepseek, write_evaluated_jobs_csv
@@ -174,7 +191,7 @@ async def main() -> None:
         provider_config["company_names"] = args.company
     if args.company_domain:
         provider_config["company_domains"] = args.company_domain
-    seen_file = resolve_path(args.seen_file)
+    cursor_file = resolve_path(args.cursor_file)
     strategy_output = resolve_path(args.strategy_output)
     plan_output = resolve_path(args.plan_output)
     raw_output = resolve_path(args.raw_output)
@@ -195,9 +212,18 @@ async def main() -> None:
     if args.max_results is not None:
         config["max_results"] = max(1, args.max_results)
     planned = search_run.queries
+    credit_budget = max(
+        1,
+        int(
+            args.credit_budget
+            or config.get("theirstack", {}).get("run_credit_budget")
+            or sum(query.limit for query in planned)
+            or 30
+        ),
+    )
     plan_payload = {
         "created_at": datetime.now().isoformat(),
-        "total_credit_ceiling": sum(query.limit for query in planned),
+        "total_credit_ceiling": credit_budget,
         "generated_strategy": search_run.strategy.as_dict(),
         "queries": [
             {"name": query.name, "rationale": query.rationale, "payload": query.payload}
@@ -223,16 +249,91 @@ async def main() -> None:
 
     client = TheirStackClient()
     include_seen = bool(args.include_seen or args.include_shown)
-    seen_ids = set() if include_seen else set(load_seen_job_ids(seen_file))
+    cursor_store = QueryCursorStore(cursor_file)
+    sizing_results: list[dict] = []
+    demands: list[int | None] = []
+    incremental_payloads: list[dict] = []
+    for query in planned:
+        cursor = None if include_seen else cursor_store.get(query.payload)
+        incremental_payload = prepare_incremental_payload(query.payload, cursor)
+        incremental_payloads.append(incremental_payload)
+        if not supports_credit_free_count(incremental_payload):
+            demands.append(None)
+            sizing_results.append(
+                {
+                    "name": query.name,
+                    "total_results": None,
+                    "cursor": cursor.discovered_at if cursor else None,
+                    "error": "Free sizing skipped because preview mode is unavailable for company filters.",
+                }
+            )
+            continue
+        count_payload = build_free_count_payload(incremental_payload)
+        try:
+            count_response = await client.search_jobs(count_payload)
+            demand = total_results_from_response(count_response)
+            demands.append(demand)
+            sizing_results.append(
+                {
+                    "name": query.name,
+                    "total_results": demand,
+                    "cursor": cursor.discovered_at if cursor else None,
+                    "error": None,
+                }
+            )
+        except Exception as exc:
+            demands.append(None)
+            sizing_results.append(
+                {
+                    "name": query.name,
+                    "total_results": None,
+                    "cursor": cursor.discovered_at if cursor else None,
+                    "error": str(exc) or repr(exc),
+                }
+            )
+            print(f"Free sizing failed for {query.name!r}; using a conservative allocation.")
+        await asyncio.sleep(0.3)
+
+    allocations = allocate_credit_budget(demands, credit_budget)
+    for sizing, allocation in zip(sizing_results, allocations):
+        sizing["allocated_credits"] = allocation
+    plan_payload["credit_allocation"] = {
+        "method": "free-count-water-fill",
+        "budget": credit_budget,
+        "allocated": sum(allocations),
+        "queries": sizing_results,
+    }
+    plan_payload["queries"] = [
+        {
+            "name": query.name,
+            "rationale": query.rationale,
+            "payload": {**payload, "limit": allocation},
+        }
+        for query, payload, allocation in zip(planned, incremental_payloads, allocations)
+    ]
+    write_json(plan_output, plan_payload)
+
+    run_seen_ids: set[str] = set()
+    run_provider_items: list[dict] = []
+    cursor_batches: list[tuple[dict, list[dict]]] = []
     responses: list[dict] = []
     provider_record_count = 0
     pre_filter_jobs = []
     filtered_jobs = []
-    for query in planned:
-        payload = dict(query.payload)
-        if seen_ids:
-            payload["job_id_not"] = sorted(seen_ids)
-        print(f"Fetching {query.name!r}, up to {query.limit} job(s).")
+    for query, incremental_payload, allocation in zip(planned, incremental_payloads, allocations):
+        if allocation <= 0:
+            print(f"Skipping {query.name!r}; the free count found no matching jobs.")
+            continue
+        cursor = None if include_seen else cursor_store.get(query.payload)
+        payload = prepare_incremental_payload(
+            incremental_payload,
+            cursor,
+            additional_excluded_ids=sorted(run_seen_ids),
+        )
+        payload["limit"] = allocation
+        payload["include_total_results"] = False
+        payload.pop("blur_company_data", None)
+        print(f"Fetching {query.name!r}, up to {allocation} job(s).")
         try:
             response = await client.search_jobs(payload)
         except Exception as exc:
@@ -256,11 +357,21 @@ async def main() -> None:
                 },
             )
             print(f"Query {query.name!r} failed and was skipped: {type(exc).__name__}: {error_message}")
+            await asyncio.sleep(0.3)
             continue
+        await asyncio.sleep(0.3)
         responses.append(
             {"name": query.name, "rationale": query.rationale, "query": payload, "response": response}
         )
         response_items = extract_job_items(response)
+        checkpoint_items = list(response_items)
+        if len(response_items) < allocation:
+            # This query drained after excluding jobs returned by earlier queries.
+            # Including those earlier items lets an overlapping query advance too;
+            # their IDs are retained only if they share its final cursor boundary.
+            checkpoint_items.extend(run_provider_items)
+        cursor_batches.append((query.payload, checkpoint_items))
+        run_provider_items.extend(response_items)
         provider_record_count += len(response_items)
         pre_filter_jobs.extend(
             raw_jobs_from_theirstack_response(response, config=config, apply_filters=False)
@@ -268,7 +379,7 @@ async def main() -> None:
         filtered_jobs.extend(
             raw_jobs_from_theirstack_response(response, config=config, apply_filters=True)
         )
-        seen_ids.update(collect_job_ids(response))
+        run_seen_ids.update(collect_job_ids(response))
         write_json(
             raw_output,
             {
@@ -387,7 +498,7 @@ async def main() -> None:
             query_plan=plan_payload,
             output_paths=output_paths,
             options=ScoutRunOptions(
-                jobs_requested=int(args.credit_budget or plan_payload.get("total_credit_ceiling") or 0),
+                jobs_requested=credit_budget,
                 provider_records=provider_record_count,
                 raw_jobs_count=len(pre_filter_jobs),
                 filtered_jobs_count=len(filtered_jobs),
@@ -401,10 +512,11 @@ async def main() -> None:
             ),
         )
     if not args.no_mark_shown:
-        for response_payload in responses:
-            response = response_payload.get("response")
-            if isinstance(response, dict):
-                update_seen_jobs(seen_file, response)
+        cursor_changed = False
+        for query_payload, response_items in cursor_batches:
+            cursor_changed = cursor_store.update_from_items(query_payload, response_items) or cursor_changed
+        if cursor_changed:
+            cursor_store.save()
 
     print(
         f"Pipeline complete: {provider_record_count} provider records, "
@@ -438,6 +550,7 @@ async def main() -> None:
     if embedding_enabled:
         print(f"Top embedding report: {report_output}")
     print(f"Ledger run saved: {run.id}")
+    print(f"Query cursor state: {cursor_file}")
 
 
 if __name__ == "__main__":

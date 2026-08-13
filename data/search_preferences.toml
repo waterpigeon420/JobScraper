@@ -82,17 +82,17 @@ model = "deepseek-v4-flash"
 model = "deepseek-v4-flash"
 
 [theirstack]
-posted_at_max_age_days = 3
+posted_at_max_age_days = 7
 country_codes = ["CA"]
 excluded_country_codes = ["US"]
 location_patterns = []
+# Omit `remote` to include both remote and non-remote Canadian jobs.
 technology_keywords = []
-technology_slugs = []
 property_exists_and = ["final_url"]
 job_description_pattern_not = [
-  "\\b(?:7|8|10)\\+?\\s*(?:years|yrs)\\b",
-  "\\b(?:7|8|10)\\s*(?:or|\\+)\\s*more\\s*(?:years|yrs)\\b",
-  "\\b(?:seven|eight|ten)\\+?\\s*(?:years|yrs)\\b",
+  "(?i)\\b(?:[5-9]|[1-9][0-9])\\+?\\s*(?:years|yrs)\\b",
+  "(?i)\\b(?:[5-9]|[1-9][0-9])\\s+or\\s+more\\s+(?:years|yrs)\\b",
+  "(?i)\\b(?:five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\\s*(?:\\+|or\\s+more)?\\s*(?:years|yrs)\\b",
 ]
 blocked_domains = [
   "bebee.com",

@@ -60,7 +60,7 @@ python -m app.scripts.daily_scout --config ../data/search_preferences.toml --pla
 Fetch, evaluate, and store jobs:
 
 ```bash
-python -m app.scripts.daily_scout --config ../data/search_preferences.toml --jobs 50 --max-results 15 --embed-score --llm-evaluate
+python -m app.scripts.daily_scout --config ../data/search_preferences.toml --jobs 150 --max-results 30 --embed-score --llm-evaluate
 ```
 
 `--jobs` is the maximum number of jobs TheirStack may return and therefore the

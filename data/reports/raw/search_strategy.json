@@ -1,88 +1,69 @@
 {
-  "created_at": "2026-07-20T13:03:24.183717",
+  "created_at": "2026-08-12T11:01:23.375527",
   "source": "DeepSeek analysis of configured candidate materials",
-  "profile_summary": "Recent electrical engineering graduate (June 2025) from University of Toronto with strong backend and ML engineering experience. Built production services in Node.js, Python, and Golang; deployed on Azure with Docker/Kubernetes; authored ICML workshop paper on grid-based ANN search. Proficient in PyTorch, SQL, observability tools, and CI/CD. Seeking early-career roles in software engineering, data science, or ML engineering in Toronto or remote Canada.",
+  "profile_summary": "Early-career software engineer and ML researcher graduating from University of Toronto (BASc Electrical Engineering) with backend development, platform engineering, and deep learning research experience. Proficient in Python, Go, SQL, cloud (Azure/AWS), and container orchestration, with a first-authored ICML workshop paper on ANN search.",
   "roles": {
     "primary": [
       "software engineer",
       "data analyst",
-      "backend engineer",
-      "machine learning engineer"
+      "Software Engineer (Backend)",
+      "Platform Engineer",
+      "Data Engineer"
     ],
     "secondary": [
-      "platform engineer",
-      "data engineer",
-      "ML engineer",
-      "research engineer",
-      "Python developer",
-      "Golang developer"
+      "Data Analyst",
+      "Machine Learning Engineer",
+      "DevOps Engineer"
     ],
     "reach": [
-      "applied scientist",
-      "AI engineer",
-      "research scientist",
-      "machine learning researcher"
+      "Research Engineer",
+      "Applied Scientist"
     ]
   },
   "keywords": {
     "positive": [
       "python",
       "golang",
-      "pytorch",
       "sql",
       "rest api",
-      "docker",
-      "kubernetes",
+      "node.js",
+      "react",
       "azure",
-      "fastapi",
-      "postgresql",
+      "aws",
+      "kubernetes",
+      "docker",
       "prometheus",
       "grafana",
       "gitlab",
-      "ci/cd",
       "linux",
-      "machine learning",
-      "deep learning",
-      "data engineering",
-      "observability",
-      "openid",
-      "kubernetes service account",
-      "just-in-time",
+      "pytorch",
       "numpy",
       "scipy",
       "scikit-learn",
-      "cuda",
-      "backend",
-      "api",
-      "microservices",
-      "cloud"
+      "machine learning",
+      "deep learning",
+      "data pipeline",
+      "etl",
+      "observability",
+      "c++",
+      "c"
     ]
   },
   "technology_slugs": [
     "python",
     "golang",
+    "react",
     "pytorch",
-    "sql",
-    "docker",
     "kubernetes",
     "azure",
-    "fastapi",
-    "postgresql",
-    "prometheus",
-    "grafana",
-    "gitlab",
-    "linux",
-    "numpy",
-    "scipy",
-    "scikit-learn",
-    "cuda"
+    "docker",
+    "sql"
   ],
   "evidence": [
-    "Backend development in Node.js, Python, and Golang with REST APIs and cloud deployment",
-    "PEY platform engineer at PocketHealth: Go service, SQL, Docker, K8s, OpenID, Prometheus, Grafana",
-    "ML projects: PyTorch LSTM-CNN-Attention for soil nitrogen prediction, grid-based ANN search for faster attention",
-    "Capstone: real-time sensor pipeline with Java, EC2, S3, PyTorch inference, React frontend",
-    "User requested roles: software engineer and data analyst"
+    "Backend developer for EdTech startup using Node.js, Python, REST APIs, Azure MySQL, and Kubernetes",
+    "PEY Platform Engineer at PocketHealth architected Golang services, SQL transactions, Docker pipelines, and observability stack",
+    "Deep learning research for soil nitrogen prediction (LSTM-CNN-Attention) and ICML paper on grid-based ANN search",
+    "Capstone built AWS-based real-time inference pipeline with React frontend"
   ],
   "user_added_roles": [
     "software engineer",

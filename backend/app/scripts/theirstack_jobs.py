@@ -20,12 +20,12 @@ from pathlib import Path
 from app.services.theirstack_jobs import (
     TheirStackClient,
     build_theirstack_query,
-    load_seen_job_ids,
+    extract_job_items,
     raw_jobs_from_theirstack_response,
-    update_seen_jobs,
     write_json,
     write_raw_jobs_csv,
 )
+from app.services.theirstack_incremental import QueryCursorStore, prepare_incremental_payload
 
 
 def find_repo_root(start: Path | None = None) -> Path:
@@ -59,8 +59,18 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--max-results", type=int, default=None, help="Maximum jobs to display in evaluated output. Raw jobs output is not capped.")
     parser.add_argument("--llm-evaluate", action="store_true", help="Evaluate review jobs with DeepSeek.")
     parser.add_argument("--llm-evaluate-limit", type=int, default=None, help="Optional safety cap for DeepSeek evaluations.")
-    parser.add_argument("--seen-file", type=Path, default=Path("../data/reports/state/seen_jobs.json"))
-    parser.add_argument("--ignore-seen", action="store_true", help="Do not send job_id_not from prior TheirStack fetches.")
+    parser.add_argument(
+        "--seen-file",
+        type=Path,
+        default=Path("../data/reports/state/seen_jobs.json"),
+        help="Deprecated compatibility option; growing seen-ID files are no longer used.",
+    )
+    parser.add_argument(
+        "--cursor-file",
+        type=Path,
+        default=Path("../data/reports/state/query_cursors.json"),
+    )
+    parser.add_argument("--ignore-seen", action="store_true", help="Temporarily bypass the query's discovered-at cursor.")
     return parser.parse_args()
 
 
@@ -89,7 +99,7 @@ async def main() -> None:
     review_csv_output = resolve_path(args.review_csv_output) if args.review_csv_output else None
     evaluated_output = resolve_path(args.evaluated_output)
     evaluated_csv_output = resolve_path(args.evaluated_csv_output)
-    seen_file = resolve_path(args.seen_file)
+    cursor_file = resolve_path(args.cursor_file)
     config = load_report_config(config_path if config_path.exists() else None)
 
     if args.mode == "auth-check":
@@ -105,34 +115,40 @@ async def main() -> None:
         print(f"TheirStack auth check succeeded; parsed {len(jobs)} job(s).")
         return
 
-    excluded_job_ids = [] if args.ignore_seen else load_seen_job_ids(seen_file)
-    query = build_theirstack_query(config, limit=args.limit, excluded_job_ids=excluded_job_ids)
+    query = build_theirstack_query(config, limit=args.limit)
+    cursor_store = QueryCursorStore(cursor_file)
+    cursor = None if args.ignore_seen else cursor_store.get(query.payload)
+    request_payload = prepare_incremental_payload(query.payload, cursor)
 
     if args.mode == "plan":
         print("Planned TheirStack Jobs API request:")
-        print(json.dumps(query.payload, indent=2, ensure_ascii=True))
+        print(json.dumps(request_payload, indent=2, ensure_ascii=True))
         print("")
         print(f"Credit safety: this request can return up to {query.limit} job(s); TheirStack charges API credits per returned job.")
-        print(f"Duplicate safety: excluding {len(excluded_job_ids)} previously seen TheirStack job id(s).")
+        print(
+            "Duplicate safety: "
+            + (f"resuming from {cursor.discovered_at}." if cursor else "no cursor exists yet; this is a bounded backfill.")
+        )
         print("No API call was made.")
         return
 
     if args.mode == "fetch":
         print(f"Fetching up to {query.limit} TheirStack job(s). Returned jobs consume API credits.")
         client = TheirStackClient()
-        response = await client.search_jobs(query.payload)
+        response = await client.search_jobs(request_payload)
         jobs = raw_jobs_from_theirstack_response(response, config=config)
-        seen_payload = update_seen_jobs(seen_file, response)
         write_json(raw_output, {
             "repo_root": str(repo_root),
-            "query": query.payload,
+            "query": request_payload,
             "response": response,
         })
         write_raw_jobs_csv(csv_output, jobs)
+        if cursor_store.update_from_items(query.payload, extract_job_items(response)):
+            cursor_store.save()
         print(f"Fetched response and parsed {len(jobs)} job(s).")
         print(f"Wrote raw response: {raw_output}")
         print(f"Wrote jobs CSV: {csv_output}")
-        print(f"Updated seen-job history: {seen_file} ({len(seen_payload.get('job_ids', []))} job id(s))")
+        print(f"Updated query cursor: {cursor_file}")
         return
 
     if args.mode == "review":
