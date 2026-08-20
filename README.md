@@ -21,7 +21,8 @@ Set up the backend:
 cd backend
 python -m venv .venv
 source .venv/Scripts/activate
-pip install -e ".[dev]"
+python -m pip install --upgrade pip
+python -m pip install -r requirements-gpu.txt
 alembic upgrade head
 ```
 
@@ -33,7 +34,13 @@ Copy `.env.example` to `.env`, then set:
 ```env
 DEEPSEEK_API_KEY=
 THEIRSTACK_API_KEY=
+HF_TOKEN=hf_your_token_here
 ```
+
+`requirements-gpu.txt` installs the CUDA 12.8 PyTorch wheel. The embedding
+runtime automatically uses CUDA when an NVIDIA GPU is available; otherwise it
+falls back to CPU. On a machine without an NVIDIA GPU, install the project
+normally with `python -m pip install -e ".[dev]"`.
 
 Configure candidate documents and hard constraints in
 `data/search_preferences.toml`. Put resumes in `[materials].resume_paths` and

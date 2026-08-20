@@ -2,7 +2,10 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 import re
+import tempfile
+import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -834,5 +837,43 @@ def make_review_excerpt(description: str, limit: int = 420) -> str:
 
 
 def write_json(path: Path, payload: Any) -> None:
+    """Atomically save JSON while tolerating short-lived Windows file locks."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, indent=2, ensure_ascii=True), encoding="utf-8")
+    content = json.dumps(payload, indent=2, ensure_ascii=True)
+    temporary_path: Path | None = None
+
+    try:
+        # Keep the temporary file beside the destination so os.replace() is an
+        # atomic same-volume operation. Unlike opening the report in "w" mode,
+        # this never truncates a previously successful report before the new
+        # payload is safely on disk.
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            dir=path.parent,
+            prefix=f".{path.name}.",
+            suffix=".tmp",
+            delete=False,
+        ) as temporary_file:
+            temporary_path = Path(temporary_file.name)
+            temporary_file.write(content)
+            temporary_file.flush()
+            os.fsync(temporary_file.fileno())
+
+        for attempt in range(6):
+            try:
+                os.replace(temporary_path, path)
+                return
+            except OSError:
+                if attempt == 5:
+                    raise
+                # Antivirus and indexing tools can briefly hold a report open
+                # on Windows. Retry the final atomic swap without re-fetching
+                # jobs or exposing a partially written JSON document.
+                time.sleep(0.15 * (2**attempt))
+    finally:
+        if temporary_path is not None:
+            try:
+                temporary_path.unlink()
+            except FileNotFoundError:
+                pass

@@ -635,6 +635,27 @@ def cosine_similarity(a: list[float], b: list[float]) -> float:
     return dot / (norm_a * norm_b)
 
 
+def embedding_device() -> str:
+    """Choose the configured embedding device without requiring CUDA."""
+    from app.config import get_settings
+
+    configured_device = get_settings().embedding_device.strip().lower() or "auto"
+    if configured_device == "cpu":
+        return "cpu"
+
+    try:
+        import torch
+
+        if torch.cuda.is_available():
+            return "cuda" if configured_device == "auto" else configured_device
+    except ImportError:
+        pass
+
+    # A CUDA wheel can still be installed on a machine without an accessible
+    # NVIDIA driver. CPU fallback keeps the scout usable in that situation.
+    return "cpu"
+
+
 def embed_texts_cached(
     repo_root: Path,
     model_name: str,
@@ -656,9 +677,20 @@ def embed_texts_cached(
 
     if missing_texts:
         from sentence_transformers import SentenceTransformer
+        from app.config import get_settings
 
-        model = SentenceTransformer(model_name)
-        vectors = model.encode(missing_texts, show_progress_bar=False).tolist()
+        settings = get_settings()
+        model = SentenceTransformer(
+            model_name,
+            device=embedding_device(),
+            token=settings.hf_token or None,
+        )
+        vectors = model.encode(
+            missing_texts,
+            batch_size=settings.embedding_batch_size,
+            convert_to_numpy=True,
+            show_progress_bar=False,
+        ).tolist()
         for key, vector in zip(missing_keys, vectors):
             cache["items"][key] = {"model": model_name, "embedding": vector}
             embeddings[key] = vector

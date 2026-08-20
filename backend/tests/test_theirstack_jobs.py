@@ -9,9 +9,22 @@ from app.services.theirstack_jobs import (
     format_discard_report,
     raw_jobs_from_theirstack_response,
     should_skip_theirstack_item,
+    write_json,
     write_raw_jobs_csv,
 )
 from app.services.job_review_reports import experience_years_penalty
+
+
+def test_write_json_replaces_existing_report_without_leaving_temp_files(tmp_path) -> None:
+    report_path = tmp_path / "api_response.json"
+    report_path.write_text('{"previous": true}', encoding="utf-8")
+
+    write_json(report_path, {"current": ["safe", "complete"]})
+
+    assert report_path.read_text(encoding="utf-8") == (
+        '{\n  "current": [\n    "safe",\n    "complete"\n  ]\n}'
+    )
+    assert list(tmp_path.glob(".api_response.json.*.tmp")) == []
 
 
 def test_build_theirstack_query_uses_filters_and_limit() -> None:

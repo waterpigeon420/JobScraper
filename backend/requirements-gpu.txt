@@ -1,0 +1,5 @@
+# NVIDIA GPU setup for Windows/Linux. CUDA 12.8 wheels bundle the CUDA runtime;
+# a compatible, current NVIDIA driver is still required.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+-e .[dev]

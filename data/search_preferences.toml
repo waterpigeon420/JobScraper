@@ -12,10 +12,17 @@ resume_paths = [
   "data/materials/backend_resume.pdf",
   "data/materials/ml_resume.pdf",
   "data/materials/research_resume.pdf",
+  "data/materials/VidhanPurohit_9Story_SoftwareDeveloper.pdf",
+  "data/materials/VidhanPurohit_Autodesk_SDE.pdf",
+  "data/materials/VidhanPurohit_BMO_AIPlatform.pdf",
+  "data/materials/VidhanPurohit_Providius_MLEngineer.pdf",
+  "data/materials/VidhanPurohit_QuadReal_DataEngineer.pdf",
 ]
 context_paths = [
   "data/materials/experience_notes.md",
   "data/materials/Transcript.pdf",
+  "data/materials/VidhanPurohit_9Story_CoverLetter.pdf",
+  "data/materials/2607.01283v1 (1).pdf",
 ]
 
 [search_overrides]
@@ -110,6 +117,8 @@ blocked_title_terms = [
   "manager",
   "architect",
   "director",
+  "student",
+  "co-op"
 ]
 senior_title_allowlist = [
 

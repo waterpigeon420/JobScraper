@@ -1,23 +1,26 @@
 {
-  "created_at": "2026-08-12T11:01:23.375527",
+  "created_at": "2026-08-20T13:19:06.148994",
   "source": "DeepSeek analysis of configured candidate materials",
-  "profile_summary": "Early-career software engineer and ML researcher graduating from University of Toronto (BASc Electrical Engineering) with backend development, platform engineering, and deep learning research experience. Proficient in Python, Go, SQL, cloud (Azure/AWS), and container orchestration, with a first-authored ICML workshop paper on ANN search.",
+  "profile_summary": "Final-year Electrical Engineering student at University of Toronto (graduating June 2025) with backend development experience in Node.js and Python, a 12-month PEY platform engineering role at PocketHealth using Golang, Kubernetes, and Azure, and advanced ML research including an ICML workshop submission. Combines full-stack project work with strong systems and data engineering foundations, suited for backend, platform, and data-focused early-career roles.",
   "roles": {
     "primary": [
       "software engineer",
       "data analyst",
-      "Software Engineer (Backend)",
-      "Platform Engineer",
-      "Data Engineer"
+      "Backend Engineer",
+      "Backend Developer",
+      "Platform Engineer"
     ],
     "secondary": [
-      "Data Analyst",
       "Machine Learning Engineer",
+      "Data Engineer",
+      "Data Analyst",
+      "Full Stack Developer",
       "DevOps Engineer"
     ],
     "reach": [
+      "Applied Scientist",
       "Research Engineer",
-      "Applied Scientist"
+      "ML Research Engineer"
     ]
   },
   "keywords": {
@@ -26,44 +29,56 @@
       "golang",
       "sql",
       "rest api",
-      "node.js",
-      "react",
-      "azure",
-      "aws",
+      "fastapi",
+      "postgresql",
+      "mysql",
       "kubernetes",
       "docker",
+      "azure",
       "prometheus",
       "grafana",
-      "gitlab",
-      "linux",
       "pytorch",
-      "numpy",
-      "scipy",
-      "scikit-learn",
       "machine learning",
       "deep learning",
-      "data pipeline",
-      "etl",
-      "observability",
-      "c++",
-      "c"
+      "numpy",
+      "scikit-learn",
+      "pandas",
+      "data analysis",
+      "data engineering",
+      "linux",
+      "git",
+      "ci/cd",
+      "microservices",
+      "backend",
+      "full stack",
+      "new grad",
+      "entry level",
+      "react",
+      "node.js"
     ]
   },
   "technology_slugs": [
     "python",
     "golang",
-    "react",
     "pytorch",
     "kubernetes",
-    "azure",
     "docker",
-    "sql"
+    "azure",
+    "react",
+    "sql",
+    "postgresql",
+    "fastapi",
+    "prometheus",
+    "grafana",
+    "numpy",
+    "scikit-learn",
+    "node.js",
+    "aws"
   ],
   "evidence": [
-    "Backend developer for EdTech startup using Node.js, Python, REST APIs, Azure MySQL, and Kubernetes",
-    "PEY Platform Engineer at PocketHealth architected Golang services, SQL transactions, Docker pipelines, and observability stack",
-    "Deep learning research for soil nitrogen prediction (LSTM-CNN-Attention) and ICML paper on grid-based ANN search",
-    "Capstone built AWS-based real-time inference pipeline with React frontend"
+    "Resume lists backend services in Node.js and Python, platform engineering in Golang/Kubernetes/Azure, and ML projects using PyTorch and scikit-learn.",
+    "ICML workshop submission demonstrates research capability in ANN and GPU programming.",
+    "First-place Hatchery UofT project shows practical ML/engineering impact."
   ],
   "user_added_roles": [
     "software engineer",

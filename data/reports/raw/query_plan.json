@@ -1,24 +1,27 @@
 {
-  "created_at": "2026-08-12T11:01:23.375527",
+  "created_at": "2026-08-20T13:19:06.148994",
   "total_credit_ceiling": 150,
   "generated_strategy": {
-    "profile_summary": "Early-career software engineer and ML researcher graduating from University of Toronto (BASc Electrical Engineering) with backend development, platform engineering, and deep learning research experience. Proficient in Python, Go, SQL, cloud (Azure/AWS), and container orchestration, with a first-authored ICML workshop paper on ANN search.",
+    "profile_summary": "Final-year Electrical Engineering student at University of Toronto (graduating June 2025) with backend development experience in Node.js and Python, a 12-month PEY platform engineering role at PocketHealth using Golang, Kubernetes, and Azure, and advanced ML research including an ICML workshop submission. Combines full-stack project work with strong systems and data engineering foundations, suited for backend, platform, and data-focused early-career roles.",
     "roles": {
       "primary": [
         "software engineer",
         "data analyst",
-        "Software Engineer (Backend)",
-        "Platform Engineer",
-        "Data Engineer"
+        "Backend Engineer",
+        "Backend Developer",
+        "Platform Engineer"
       ],
       "secondary": [
-        "Data Analyst",
         "Machine Learning Engineer",
+        "Data Engineer",
+        "Data Analyst",
+        "Full Stack Developer",
         "DevOps Engineer"
       ],
       "reach": [
+        "Applied Scientist",
         "Research Engineer",
-        "Applied Scientist"
+        "ML Research Engineer"
       ]
     },
     "keywords": {
@@ -27,44 +30,56 @@
         "golang",
         "sql",
         "rest api",
-        "node.js",
-        "react",
-        "azure",
-        "aws",
+        "fastapi",
+        "postgresql",
+        "mysql",
         "kubernetes",
         "docker",
+        "azure",
         "prometheus",
         "grafana",
-        "gitlab",
-        "linux",
         "pytorch",
-        "numpy",
-        "scipy",
-        "scikit-learn",
         "machine learning",
         "deep learning",
-        "data pipeline",
-        "etl",
-        "observability",
-        "c++",
-        "c"
+        "numpy",
+        "scikit-learn",
+        "pandas",
+        "data analysis",
+        "data engineering",
+        "linux",
+        "git",
+        "ci/cd",
+        "microservices",
+        "backend",
+        "full stack",
+        "new grad",
+        "entry level",
+        "react",
+        "node.js"
       ]
     },
     "technology_slugs": [
       "python",
       "golang",
-      "react",
       "pytorch",
       "kubernetes",
-      "azure",
       "docker",
-      "sql"
+      "azure",
+      "react",
+      "sql",
+      "postgresql",
+      "fastapi",
+      "prometheus",
+      "grafana",
+      "numpy",
+      "scikit-learn",
+      "node.js",
+      "aws"
     ],
     "evidence": [
-      "Backend developer for EdTech startup using Node.js, Python, REST APIs, Azure MySQL, and Kubernetes",
-      "PEY Platform Engineer at PocketHealth architected Golang services, SQL transactions, Docker pipelines, and observability stack",
-      "Deep learning research for soil nitrogen prediction (LSTM-CNN-Attention) and ICML paper on grid-based ANN search",
-      "Capstone built AWS-based real-time inference pipeline with React frontend"
+      "Resume lists backend services in Node.js and Python, platform engineering in Golang/Kubernetes/Azure, and ML projects using PyTorch and scikit-learn.",
+      "ICML workshop submission demonstrates research capability in ANN and GPU programming.",
+      "First-place Hatchery UofT project shows practical ML/engineering impact."
     ],
     "user_added_roles": [
       "software engineer",
@@ -73,102 +88,35 @@
   },
   "queries": [
     {
-      "name": "Backend Software Engineer (New Grad)",
-      "rationale": "Targets core backend development roles using demonstrated Python/Go/REST/SQL skills and early-career title modifiers.",
+      "name": "Backend / Software Engineer",
+      "rationale": "Targets core backend and software engineering roles matching Node.js/Python and REST API experience from Priden Paathshaala and PocketHealth.",
       "payload": {
-        "job_description_contains_or": [
-          "python",
-          "golang",
-          "rest api",
-          "sql",
-          "node.js",
-          "azure"
-        ],
-        "job_location_pattern_or": [
-          "Toronto",
-          "Mississauga",
-          "Ontario",
-          "Remote"
-        ],
-        "job_country_code_or": [
-          "CA"
-        ],
         "job_title_or": [
           "software engineer",
           "data analyst",
-          "backend developer",
-          "back end developer",
-          "full stack developer",
-          "junior software engineer",
-          "entry level software engineer"
+          "Backend Developer",
+          "Backend Engineer",
+          "Junior Software Engineer",
+          "New Graduate Software Engineer",
+          "Python Developer",
+          "Golang Developer",
+          "Entry Level Software Engineer"
         ],
-        "limit": 55,
-        "posted_at_max_age_days": 7,
-        "job_title_not": [
-          "sr",
-          "sr.",
-          "senior",
-          "staff",
-          "principal",
-          "lead",
-          "manager",
-          "architect",
-          "director"
-        ],
-        "job_description_pattern_not": [
-          "(?i)\\b(?:[5-9]|[1-9][0-9])\\+?\\s*(?:years|yrs)\\b",
-          "(?i)\\b(?:[5-9]|[1-9][0-9])\\s+or\\s+more\\s+(?:years|yrs)\\b",
-          "(?i)\\b(?:five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\\s*(?:\\+|or\\s+more)?\\s*(?:years|yrs)\\b"
-        ],
-        "url_domain_not": [
-          "bebee.com",
-          "jooble.org",
-          "jobrapido.com",
-          "talent.com"
-        ],
-        "property_exists_and": [
-          "final_url"
-        ],
-        "include_total_results": false,
-        "order_by": [
-          {
-            "field": "discovered_at",
-            "desc": false
-          }
-        ]
-      }
-    },
-    {
-      "name": "Platform Engineer / DevOps (Cloud Infrastructure)",
-      "rationale": "Captures platform and infrastructure roles leveraging Kubernetes, Docker, Azure, and observability stack from PEY internship.",
-      "payload": {
         "job_description_contains_or": [
-          "kubernetes",
-          "docker",
-          "azure",
-          "terraform",
-          "prometheus",
-          "grafana",
-          "ci/cd",
-          "linux"
-        ],
-        "job_location_pattern_or": [
-          "Toronto",
-          "Mississauga",
-          "Ontario",
-          "Remote"
+          "Python",
+          "Golang",
+          "REST API",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker",
+          "Kubernetes",
+          "microservices",
+          "software development"
         ],
         "job_country_code_or": [
           "CA"
         ],
-        "job_title_or": [
-          "platform engineer",
-          "devops engineer",
-          "cloud engineer",
-          "site reliability engineer",
-          "infrastructure engineer"
-        ],
-        "limit": 11,
+        "limit": 38,
         "posted_at_max_age_days": 7,
         "job_title_not": [
           "sr",
@@ -179,7 +127,9 @@
           "lead",
           "manager",
           "architect",
-          "director"
+          "director",
+          "student",
+          "co-op"
         ],
         "job_description_pattern_not": [
           "(?i)\\b(?:[5-9]|[1-9][0-9])\\+?\\s*(?:years|yrs)\\b",
@@ -205,35 +155,167 @@
       }
     },
     {
-      "name": "Data Engineer / Data Analyst (SQL-Python)",
-      "rationale": "Covers data-focused roles using SQL, Python, and pipeline skills; also includes user-requested data analyst titles.",
+      "name": "Platform / Cloud Engineer",
+      "rationale": "Focuses on platform engineering, DevOps, and cloud infrastructure roles leveraging Kubernetes, Azure, and observability from the PocketHealth PEY role.",
       "payload": {
+        "job_title_or": [
+          "Platform Engineer",
+          "DevOps Engineer",
+          "Cloud Engineer",
+          "Infrastructure Engineer",
+          "Site Reliability Engineer",
+          "Systems Engineer",
+          "Cloud Developer"
+        ],
         "job_description_contains_or": [
-          "sql",
-          "python",
-          "etl",
+          "Kubernetes",
+          "Docker",
+          "Azure",
+          "Prometheus",
+          "Grafana",
+          "CI/CD",
+          "Linux",
+          "cloud",
+          "observability",
+          "infrastructure"
+        ],
+        "job_country_code_or": [
+          "CA"
+        ],
+        "limit": 38,
+        "posted_at_max_age_days": 7,
+        "job_title_not": [
+          "sr",
+          "sr.",
+          "senior",
+          "staff",
+          "principal",
+          "lead",
+          "manager",
+          "architect",
+          "director",
+          "student",
+          "co-op"
+        ],
+        "job_description_pattern_not": [
+          "(?i)\\b(?:[5-9]|[1-9][0-9])\\+?\\s*(?:years|yrs)\\b",
+          "(?i)\\b(?:[5-9]|[1-9][0-9])\\s+or\\s+more\\s+(?:years|yrs)\\b",
+          "(?i)\\b(?:five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\\s*(?:\\+|or\\s+more)?\\s*(?:years|yrs)\\b"
+        ],
+        "url_domain_not": [
+          "bebee.com",
+          "jooble.org",
+          "jobrapido.com",
+          "talent.com"
+        ],
+        "property_exists_and": [
+          "final_url"
+        ],
+        "include_total_results": false,
+        "order_by": [
+          {
+            "field": "discovered_at",
+            "desc": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "ML / AI Engineer",
+      "rationale": "Captures machine learning and AI roles aligned with PyTorch research and deep learning projects, including ICML work and soil prediction.",
+      "payload": {
+        "job_title_or": [
+          "Machine Learning Engineer",
+          "ML Engineer",
+          "AI Engineer",
+          "Deep Learning Engineer",
+          "Data Scientist",
+          "Applied Scientist",
+          "Research Engineer",
+          "Machine Learning Developer"
+        ],
+        "job_description_contains_or": [
+          "PyTorch",
+          "Python",
+          "Machine Learning",
+          "Deep Learning",
+          "NumPy",
+          "scikit-learn",
+          "Neural Network",
+          "Data Science",
+          "model training",
+          "GPU",
+          "CUDA"
+        ],
+        "job_country_code_or": [
+          "CA"
+        ],
+        "limit": 37,
+        "posted_at_max_age_days": 7,
+        "job_title_not": [
+          "sr",
+          "sr.",
+          "senior",
+          "staff",
+          "principal",
+          "lead",
+          "manager",
+          "architect",
+          "director",
+          "student",
+          "co-op"
+        ],
+        "job_description_pattern_not": [
+          "(?i)\\b(?:[5-9]|[1-9][0-9])\\+?\\s*(?:years|yrs)\\b",
+          "(?i)\\b(?:[5-9]|[1-9][0-9])\\s+or\\s+more\\s+(?:years|yrs)\\b",
+          "(?i)\\b(?:five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\\s*(?:\\+|or\\s+more)?\\s*(?:years|yrs)\\b"
+        ],
+        "url_domain_not": [
+          "bebee.com",
+          "jooble.org",
+          "jobrapido.com",
+          "talent.com"
+        ],
+        "property_exists_and": [
+          "final_url"
+        ],
+        "include_total_results": false,
+        "order_by": [
+          {
+            "field": "discovered_at",
+            "desc": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "Data Analyst / Engineer",
+      "rationale": "Addresses the user-requested data analyst role and data engineering positions using SQL, Python, and pipeline experience from backend and ML projects.",
+      "payload": {
+        "job_title_or": [
+          "Data Analyst",
+          "Data Engineer",
+          "Junior Data Analyst",
+          "Business Intelligence Analyst",
+          "Data Analytics Engineer",
+          "SQL Analyst"
+        ],
+        "job_description_contains_or": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "NumPy",
+          "data analysis",
+          "ETL",
           "data pipeline",
-          "pandas",
-          "numpy",
-          "data visualization"
-        ],
-        "job_location_pattern_or": [
-          "Toronto",
-          "Mississauga",
-          "Ontario",
-          "Remote"
+          "visualization",
+          "data reporting",
+          "PostgreSQL"
         ],
         "job_country_code_or": [
           "CA"
         ],
-        "job_title_or": [
-          "data engineer",
-          "data analyst",
-          "business intelligence analyst",
-          "analytics engineer",
-          "junior data analyst"
-        ],
-        "limit": 36,
+        "limit": 37,
         "posted_at_max_age_days": 7,
         "job_title_not": [
           "sr",
@@ -244,71 +326,9 @@
           "lead",
           "manager",
           "architect",
-          "director"
-        ],
-        "job_description_pattern_not": [
-          "(?i)\\b(?:[5-9]|[1-9][0-9])\\+?\\s*(?:years|yrs)\\b",
-          "(?i)\\b(?:[5-9]|[1-9][0-9])\\s+or\\s+more\\s+(?:years|yrs)\\b",
-          "(?i)\\b(?:five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\\s*(?:\\+|or\\s+more)?\\s*(?:years|yrs)\\b"
-        ],
-        "url_domain_not": [
-          "bebee.com",
-          "jooble.org",
-          "jobrapido.com",
-          "talent.com"
-        ],
-        "property_exists_and": [
-          "final_url"
-        ],
-        "include_total_results": false,
-        "order_by": [
-          {
-            "field": "discovered_at",
-            "desc": false
-          }
-        ]
-      }
-    },
-    {
-      "name": "Machine Learning Engineer / Data Scientist (PyTorch)",
-      "rationale": "Targets ML roles where PyTorch, deep learning, and scientific programming from research projects are applicable.",
-      "payload": {
-        "job_description_contains_or": [
-          "pytorch",
-          "deep learning",
-          "machine learning",
-          "python",
-          "tensorflow",
-          "scikit-learn"
-        ],
-        "job_location_pattern_or": [
-          "Toronto",
-          "Mississauga",
-          "Ontario",
-          "Remote"
-        ],
-        "job_country_code_or": [
-          "CA"
-        ],
-        "job_title_or": [
-          "machine learning engineer",
-          "ml engineer",
-          "data scientist",
-          "junior data scientist",
-          "applied scientist"
-        ],
-        "limit": 17,
-        "posted_at_max_age_days": 7,
-        "job_title_not": [
-          "sr",
-          "sr.",
-          "senior",
-          "staff",
-          "principal",
-          "lead",
-          "manager",
-          "architect",
-          "director"
+          "director",
+          "student",
+          "co-op"
         ],
         "job_description_pattern_not": [
           "(?i)\\b(?:[5-9]|[1-9][0-9])\\+?\\s*(?:years|yrs)\\b",
@@ -337,35 +357,35 @@
   "credit_allocation": {
     "method": "free-count-water-fill",
     "budget": 150,
-    "allocated": 119,
+    "allocated": 150,
     "queries": [
       {
-        "name": "Backend Software Engineer (New Grad)",
-        "total_results": 55,
+        "name": "Backend / Software Engineer",
+        "total_results": 75,
         "cursor": null,
         "error": null,
-        "allocated_credits": 55
+        "allocated_credits": 38
       },
       {
-        "name": "Platform Engineer / DevOps (Cloud Infrastructure)",
-        "total_results": 11,
+        "name": "Platform / Cloud Engineer",
+        "total_results": 46,
         "cursor": null,
         "error": null,
-        "allocated_credits": 11
+        "allocated_credits": 38
       },
       {
-        "name": "Data Engineer / Data Analyst (SQL-Python)",
-        "total_results": 36,
+        "name": "ML / AI Engineer",
+        "total_results": 43,
         "cursor": null,
         "error": null,
-        "allocated_credits": 36
+        "allocated_credits": 37
       },
       {
-        "name": "Machine Learning Engineer / Data Scientist (PyTorch)",
-        "total_results": 17,
+        "name": "Data Analyst / Engineer",
+        "total_results": 41,
         "cursor": null,
         "error": null,
-        "allocated_credits": 17
+        "allocated_credits": 37
       }
     ]
   }

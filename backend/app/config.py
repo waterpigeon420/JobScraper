@@ -25,6 +25,15 @@ class Settings(BaseSettings):
     # TheirStack
     theirstack_api_key: str = ""
 
+    # Hugging Face / local embeddings
+    # Used only when downloading a gated or private embedding model. Keep this
+    # value in .env; it is never written to the embedding cache or reports.
+    hf_token: str = ""
+    # "auto" uses CUDA when PyTorch can access an NVIDIA GPU and otherwise
+    # falls back to CPU. Set this to "cpu" to explicitly disable GPU use.
+    embedding_device: str = "auto"
+    embedding_batch_size: int = 32
+
     # Verification
     stale_job_days: int = 60
 
