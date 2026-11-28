@@ -36,6 +36,11 @@ chroma_data/
 data/models/*.joblib
 *.db
 
+# Personal materials (resumes, transcripts, notes) and generated run output
+data/materials/
+data/reports/
+data/cache/
+
 # Docker
 .docker/
 

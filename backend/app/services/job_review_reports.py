@@ -7,10 +7,10 @@ from pathlib import Path
 from app.scrapers.base import RawJob
 from app.services.deepseek_job_evaluator import JobFitEvaluation
 from app.services.fresh_report_service import (
-    cosine_similarity,
-    embed_texts_cached,
+    chunked_similarity,
+    normalize_similarity,
+    embed_profile_and_jobs,
     load_material_profile,
-    text_hash,
 )
 from app.services.theirstack_jobs import make_review_excerpt, sort_review_jobs
 
@@ -121,29 +121,21 @@ def score_raw_jobs_with_embeddings(
 
     embedding_config = config.get("embeddings", {})
     model_name = str(embedding_config.get("model") or "sentence-transformers/all-MiniLM-L6-v2")
-    profile_text = profile.text[:12000]
-    profile_key = f"profile:{text_hash(profile_text)}"
-    items = [(profile_key, profile_text)]
-    for job in jobs:
-        job_text = f"{job.title}\n{job.company}\n{job.location or ''}\n{(job.description or '')[:12000]}"
-        items.append((f"raw-job:{text_hash(job.source_url + job_text)}", job_text))
-
-    embeddings = embed_texts_cached(repo_root, model_name, items)
-    profile_embedding = embeddings.get(profile_key)
-    if not profile_embedding:
-        return [EmbeddedRawJob(job=job, similarity=None, score=None) for job in jobs]
+    profile_chunks, job_chunks, embeddings = embed_profile_and_jobs(
+        repo_root,
+        model_name,
+        profile,
+        [job.description or "" for job in jobs],
+    )
 
     scored = []
     max_allowed_years = int(config.get("experience", {}).get("hard_max_years") or 4)
-    for job in jobs:
-        job_text = f"{job.title}\n{job.company}\n{job.location or ''}\n{(job.description or '')[:12000]}"
-        job_key = f"raw-job:{text_hash(job.source_url + job_text)}"
-        job_embedding = embeddings.get(job_key)
-        if not job_embedding:
+    for job, chunks in zip(jobs, job_chunks):
+        similarity = chunked_similarity(chunks, profile_chunks, embeddings)
+        if similarity is None:
             scored.append(EmbeddedRawJob(job=job, similarity=None, score=None))
             continue
-        similarity = cosine_similarity(profile_embedding, job_embedding)
-        normalized = max(0.0, min(1.0, (similarity + 1.0) / 2.0))
+        normalized = normalize_similarity(similarity, embedding_config)
         penalty = experience_years_penalty(job.min_years_required, max_allowed_years)
         scored.append(
             EmbeddedRawJob(

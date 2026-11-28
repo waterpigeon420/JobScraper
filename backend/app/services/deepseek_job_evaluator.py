@@ -16,7 +16,7 @@ from app.services.fresh_report_service import MaterialProfile, load_material_pro
 from app.services.theirstack_jobs import make_review_excerpt, sort_review_jobs
 
 
-PROMPT_VERSION = "deepseek-job-evaluator-v1"
+PROMPT_VERSION = "deepseek-job-evaluator-v2"
 
 
 @dataclass
@@ -44,7 +44,7 @@ def stable_hash(text: str) -> str:
 
 
 def material_hash(profile: MaterialProfile) -> str:
-    return stable_hash(profile.text[:50000])
+    return stable_hash(profile.llm_text or profile.text)
 
 
 def job_hash(job: RawJob) -> str:
@@ -247,7 +247,7 @@ Human hard constraints:
 {json.dumps(hard_constraints, ensure_ascii=True)}
 
 Candidate materials:
-{profile.text[:14000]}
+{profile.llm_text or profile.text[:14000]}
 
 Job:
 Title: {job.title}

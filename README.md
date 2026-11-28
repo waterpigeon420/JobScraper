@@ -46,7 +46,31 @@ Configure candidate documents and hard constraints in
 `data/search_preferences.toml`. Put resumes in `[materials].resume_paths` and
 transcripts, project notes, or other context in `[materials].context_paths`.
 DeepSeek generates role families, technologies, and scoring keywords from these
-materials.
+materials. A missing or unreadable file prints a warning and is skipped.
+
+### How materials reach the models
+
+Tailored resumes mostly reword the same bullets, so the raw text of every file
+is far too long and repetitive for a prompt. Instead, the planner and the
+DeepSeek evaluator receive a compact, deduplicated profile:
+
+1. Context documents come first, each capped at `max_context_chars`
+   (default 20,000). `context_char_limits` overrides the cap per filename,
+   e.g. to keep only a paper's abstract and introduction.
+2. The first entry in `resume_paths` is included in full.
+3. Each later resume adds only the bullets that are not near-duplicates of
+   earlier ones (similarity below `resume_dedup_similarity`, default 0.6).
+   Matching ignores PDF line wrapping and spacing differences.
+
+```toml
+[materials]
+max_context_chars = 20000
+context_char_limits = { "paper.pdf" = 3000 }
+# resume_dedup_similarity = 0.6
+```
+
+Changing materials changes the profile hash, so the next run re-evaluates every
+job with DeepSeek once instead of using cached evaluations.
 
 Optional role overrides can supplement the generated strategy:
 
@@ -86,6 +110,37 @@ Each run:
 8. writes diagnostic CSV, JSON, and Markdown reports under `data/reports`.
 
 The seen-job state is updated only after the database transaction succeeds.
+
+### Embedding scores (`--embed-score`)
+
+The embedding model (`all-MiniLM-L6-v2`) only reads about 256 tokens per input,
+so whole resumes and job descriptions are never embedded directly:
+
+- The deduplicated profile is split into chunks of about 600 characters.
+- Each job description is split the same way, after removing images, links,
+  and boilerplate such as benefits, equal-opportunity statements, and salary text.
+- Each job chunk is matched to its most similar profile chunk. The job's
+  similarity is the average of its best 60% of chunk matches, so leftover
+  company-intro text does not drag the score down.
+- Similarity is mapped linearly from `similarity_floor` (0 points) to
+  `similarity_ceiling` (full `score_weight`) and added to the rule-based score.
+
+```toml
+[embeddings]
+score_weight = 12
+similarity_floor = 0.35
+similarity_ceiling = 0.65
+```
+
+Chunk embeddings are cached in `data/cache/embeddings.json`.
+
+### DeepSeek fit scores (`--llm-evaluate`)
+
+DeepSeek reads the deduplicated profile and up to 9,000 characters of each
+job description, then
+returns a fit score, tier, recommended action, suggested resume, reasons,
+watchouts, and missing evidence. Results are cached in
+`data/cache/deepseek_job_evaluations.json`.
 
 ## Start the review app
 

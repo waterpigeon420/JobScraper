@@ -513,7 +513,7 @@ Human hard constraints:
 {json.dumps(hard_constraints, ensure_ascii=True)}
 
 Candidate materials:
-{profile.text[:18000]}
+{profile.llm_text or profile.text[:18000]}
 """.strip()
 
     raw_plan = await _deepseek_json_chat(

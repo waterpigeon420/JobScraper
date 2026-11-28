@@ -6,7 +6,7 @@ import re
 import hashlib
 import tomllib
 import csv
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -175,10 +175,20 @@ def source_quality_for(source_name: str) -> float:
 
 
 @dataclass
+class MaterialDocument:
+    name: str
+    is_resume: bool
+    text: str
+
+
+@dataclass
 class MaterialProfile:
     text: str
     tokens: set[str]
     resume_tokens: dict[str, set[str]]
+    # Deduplicated, size-bounded text for LLM prompts (see build_llm_profile_text).
+    llm_text: str = ""
+    documents: list[MaterialDocument] = field(default_factory=list)
 
 
 @dataclass
@@ -262,6 +272,8 @@ def resolve_paths(paths: list[str], repo_root: Path) -> list[Path]:
             path = repo_root / path
         if path.exists():
             resolved.append(path)
+        else:
+            print(f"Warning: material file not found, skipping: {raw_path}")
     return resolved
 
 
@@ -297,15 +309,125 @@ def load_material_profile(config: dict[str, Any], repo_root: Path) -> MaterialPr
         }
     resume_tokens: dict[str, set[str]] = {}
     chunks = []
+    documents: list[MaterialDocument] = []
     for path in paths:
         text = read_material(path)
         if not text.strip():
+            print(f"Warning: no readable text in material file: {path.name}")
             continue
         chunks.append(f"DOCUMENT: {path.name}\n{text}")
-        if path in resume_path_set:
+        is_resume = path in resume_path_set
+        documents.append(MaterialDocument(name=path.name, is_resume=is_resume, text=text))
+        if is_resume:
             resume_tokens[path.name] = tokenize(text)
     full_text = "\n\n".join(chunks)
-    return MaterialProfile(text=full_text, tokens=tokenize(full_text), resume_tokens=resume_tokens)
+    return MaterialProfile(
+        text=full_text,
+        tokens=tokenize(full_text),
+        resume_tokens=resume_tokens,
+        llm_text=build_llm_profile_text(documents, materials_config),
+        documents=documents,
+    )
+
+
+BULLET_CHARS = "-*•·●▪◦"
+CID_GLYPH = re.compile(r"\(cid:\d+\)")
+
+
+def clean_pdf_text(text: str) -> str:
+    """Remove pdfplumber glyph placeholders like '(cid:21)'."""
+    return CID_GLYPH.sub("-", text)
+
+
+def split_resume_items(text: str) -> list[str]:
+    """Rejoin PDF-wrapped lines into whole bullets or headings."""
+    items: list[str] = []
+    for raw in clean_pdf_text(text).splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        starts_bullet = line[0] in BULLET_CHARS
+        # Continuation lines of a wrapped bullet start lowercase or with punctuation.
+        continues = bool(items) and not starts_bullet and (line[0].islower() or line[0] in ",.;:)&/")
+        if continues:
+            items[-1] = f"{items[-1]} {line}"
+        else:
+            items.append(line)
+    return items
+
+
+def _dedup_key(item: str) -> str:
+    item = item.lstrip(BULLET_CHARS + " ")
+    # Drop all whitespace: some PDFs lose inter-word spaces.
+    return re.sub(r"[^a-z0-9+#]", "", item.lower())
+
+
+def _trigrams(key: str) -> set[str]:
+    return {key[i : i + 3] for i in range(max(1, len(key) - 2))}
+
+
+def _is_near_duplicate(key: str, seen: list[tuple[str, set[str]]], threshold: float) -> bool:
+    from difflib import SequenceMatcher
+
+    grams = _trigrams(key)
+    for other, other_grams in seen:
+        if not other or abs(len(key) - len(other)) > max(len(key), len(other)) * (1 - threshold):
+            continue
+        # Cheap prefilter: reworded near-duplicates share many trigrams.
+        overlap = len(grams & other_grams) / max(1, min(len(grams), len(other_grams)))
+        if overlap < threshold * 0.8:
+            continue
+        matcher = SequenceMatcher(None, key, other, autojunk=False)
+        if matcher.real_quick_ratio() >= threshold and matcher.quick_ratio() >= threshold and matcher.ratio() >= threshold:
+            return True
+    return False
+
+
+def build_llm_profile_text(documents: list[MaterialDocument], materials_config: dict[str, Any]) -> str:
+    """Build a compact candidate profile that fits in an LLM prompt.
+
+    Context documents (notes, transcript, papers) come first, each capped at a
+    configurable length. The first resume is included in full; later resumes
+    contribute only bullets that are not near-duplicates of earlier ones,
+    since tailored variants mostly reword the same bullets.
+    """
+    default_limit = int(materials_config.get("max_context_chars", 20000))
+    limits = {str(k): int(v) for k, v in (materials_config.get("context_char_limits") or {}).items()}
+    threshold = float(materials_config.get("resume_dedup_similarity", 0.6))
+
+    sections: list[str] = []
+    for doc in documents:
+        if doc.is_resume:
+            continue
+        limit = limits.get(doc.name, default_limit)
+        text = clean_pdf_text(doc.text).strip()
+        if len(text) > limit:
+            text = text[:limit].rstrip() + "\n[...truncated]"
+        sections.append(f"CONTEXT DOCUMENT: {doc.name}\n{text}")
+
+    seen: list[tuple[str, set[str]]] = []
+    first_resume = True
+    for doc in documents:
+        if not doc.is_resume:
+            continue
+        kept: list[str] = []
+        for item in split_resume_items(doc.text):
+            key = _dedup_key(item)
+            if len(key) < 4 or _is_near_duplicate(key, seen, threshold):
+                continue
+            seen.append((key, _trigrams(key)))
+            kept.append(item)
+        if first_resume:
+            sections.append(f"BASE RESUME: {doc.name}\n" + "\n".join(kept))
+            first_resume = False
+        elif kept:
+            sections.append(
+                f"RESUME VARIANT: {doc.name} (only content not in earlier resumes)\n" + "\n".join(kept)
+            )
+        else:
+            sections.append(f"RESUME VARIANT: {doc.name} (no content beyond earlier resumes)")
+
+    return "\n\n".join(sections)
 
 
 def term_matches(text: str, term: str) -> bool:
@@ -680,9 +802,11 @@ def embed_texts_cached(
         from app.config import get_settings
 
         settings = get_settings()
+        device = embedding_device()
+        print(f"Embedding inference: model={model_name}, device={device}")
         model = SentenceTransformer(
             model_name,
-            device=embedding_device(),
+            device=device,
             token=settings.hf_token or None,
         )
         vectors = model.encode(
@@ -697,6 +821,123 @@ def embed_texts_cached(
         save_embedding_cache(repo_root, cache)
 
     return embeddings
+
+
+# all-MiniLM-L6-v2 truncates input at 256 word pieces (~1000 chars), so every
+# embedded chunk stays well under that.
+EMBED_CHUNK_CHARS = 600
+
+BOILERPLATE_PATTERNS = re.compile(
+    r"equal opportunity|equal employment|accommodation|disabilit|benefits|dental|pension|"
+    r"paid time off|vacation|salary range|base salary|compensation|perks|wellness|"
+    r"background check|privacy (?:policy|notice)|e-verify|affirmative action|"
+    r"we are an? .{0,30}employer|applicants? (?:will|must)|by applying",
+    re.IGNORECASE,
+)
+
+
+def _pack(pieces: list[str], limit: int = EMBED_CHUNK_CHARS) -> list[str]:
+    chunks: list[str] = []
+    current = ""
+    for piece in pieces:
+        piece = piece.strip()
+        if not piece:
+            continue
+        while len(piece) > limit:
+            if current:
+                chunks.append(current)
+                current = ""
+            chunks.append(piece[:limit])
+            piece = piece[limit:]
+        if current and len(current) + 1 + len(piece) > limit:
+            chunks.append(current)
+            current = piece
+        else:
+            current = f"{current} {piece}".strip()
+    if current:
+        chunks.append(current)
+    return chunks
+
+
+def profile_embedding_chunks(profile: MaterialProfile) -> list[str]:
+    """Chunk the deduplicated LLM profile, keeping chunks inside one document."""
+    source = profile.llm_text or profile.text
+    chunks: list[str] = []
+    for section in re.split(r"\n\s*\n", source):
+        lines = section.splitlines()
+        if lines and re.match(r"^(CONTEXT DOCUMENT|BASE RESUME|RESUME VARIANT|DOCUMENT):", lines[0]):
+            lines = lines[1:]
+        chunks.extend(_pack(lines))
+    return [chunk for chunk in chunks if len(chunk) >= 40]
+
+
+def job_embedding_chunks(description: str) -> list[str]:
+    """Split a job description into substantive chunks, dropping boilerplate."""
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", description or "")  # markdown images, incl. base64
+    text = re.sub(r"https?://\S+", " ", text)
+    text = re.sub(r"[*#_`]+", " ", text)
+    pieces = re.split(r"(?<=[.!?;])\s+|\s+-\s+|\s+•\s+", text)
+    chunks = _pack(pieces)
+    substantive = [chunk for chunk in chunks if len(chunk) >= 60 and not BOILERPLATE_PATTERNS.search(chunk)]
+    return substantive or chunks[:1]
+
+
+def chunked_similarity(
+    job_chunks: list[str],
+    profile_chunks: list[str],
+    embeddings: dict[str, list[float]],
+    top_fraction: float = 0.6,
+) -> float | None:
+    """For each job chunk, find its best-matching profile chunk; average the best ones.
+
+    Averaging only the top fraction keeps unfiltered company-intro chunks from
+    diluting the score while still rewarding coverage of many requirements.
+    """
+    import numpy as np
+
+    job_vectors = [embeddings[chunk_key(c)] for c in job_chunks if chunk_key(c) in embeddings]
+    profile_vectors = [embeddings[chunk_key(c)] for c in profile_chunks if chunk_key(c) in embeddings]
+    if not job_vectors or not profile_vectors:
+        return None
+    jobs = np.asarray(job_vectors, dtype=float)
+    profile = np.asarray(profile_vectors, dtype=float)
+    jobs /= np.linalg.norm(jobs, axis=1, keepdims=True).clip(min=1e-9)
+    profile /= np.linalg.norm(profile, axis=1, keepdims=True).clip(min=1e-9)
+    best = np.sort((jobs @ profile.T).max(axis=1))[::-1]
+    keep = max(min(3, len(best)), math.ceil(len(best) * top_fraction))
+    return float(best[:keep].mean())
+
+
+def normalize_similarity(similarity: float, embedding_config: dict[str, Any]) -> float:
+    """Map chunked similarity onto 0..1 using a fixed, configurable range.
+
+    Chunked MiniLM similarities for real jobs land roughly in 0.3-0.65, so the
+    old (sim + 1) / 2 mapping compressed every job into a ~2-point band.
+    """
+    floor = float(embedding_config.get("similarity_floor", 0.35))
+    ceiling = float(embedding_config.get("similarity_ceiling", 0.65))
+    if ceiling <= floor:
+        return max(0.0, min(1.0, (similarity + 1.0) / 2.0))
+    return max(0.0, min(1.0, (similarity - floor) / (ceiling - floor)))
+
+
+def chunk_key(chunk: str) -> str:
+    return f"chunk:{text_hash(chunk)}"
+
+
+def embed_profile_and_jobs(
+    repo_root: Path,
+    model_name: str,
+    profile: MaterialProfile,
+    descriptions: list[str],
+) -> tuple[list[str], list[list[str]], dict[str, list[float]]]:
+    profile_chunks = profile_embedding_chunks(profile)
+    job_chunks = [job_embedding_chunks(description) for description in descriptions]
+    unique: dict[str, str] = {}
+    for chunk in [*profile_chunks, *(c for chunks in job_chunks for c in chunks)]:
+        unique.setdefault(chunk_key(chunk), chunk)
+    embeddings = embed_texts_cached(repo_root, model_name, list(unique.items()))
+    return profile_chunks, job_chunks, embeddings
 
 
 def apply_embedding_scores(
@@ -714,31 +955,21 @@ def apply_embedding_scores(
     score_weight = float(embedding_config.get("score_weight", 12))
 
     candidates = sorted(matches, key=lambda match: match.score, reverse=True)[:candidate_limit]
-    profile_text = profile.text[:12000]
-    profile_key = f"profile:{text_hash(profile_text)}"
-
-    items = [(profile_key, profile_text)]
-    for match in candidates:
-        job = match.job
-        job_text = f"{job.title}\n{job.company}\n{job.location or ''}\n{(job.description_text or '')[:12000]}"
-        items.append((f"job:{job.id}:{text_hash(job_text)}", job_text))
-
-    embeddings = embed_texts_cached(repo_root, model_name, items)
-    profile_embedding = embeddings.get(profile_key)
-    if not profile_embedding:
-        return matches
+    profile_chunks, job_chunks, embeddings = embed_profile_and_jobs(
+        repo_root,
+        model_name,
+        profile,
+        [match.job.description_text or "" for match in candidates],
+    )
 
     boosted_by_id: dict[Any, FreshJobMatch] = {}
-    for match in candidates:
+    for match, chunks in zip(candidates, job_chunks):
         job = match.job
-        job_text = f"{job.title}\n{job.company}\n{job.location or ''}\n{(job.description_text or '')[:12000]}"
-        job_key = f"job:{job.id}:{text_hash(job_text)}"
-        job_embedding = embeddings.get(job_key)
-        if not job_embedding:
+        similarity = chunked_similarity(chunks, profile_chunks, embeddings)
+        if similarity is None:
             continue
-        similarity = cosine_similarity(profile_embedding, job_embedding)
         match.embedding_similarity = round(similarity, 3)
-        normalized = max(0.0, min(1.0, (similarity + 1.0) / 2.0))
+        normalized = normalize_similarity(similarity, embedding_config)
         match.score = round(max(0.0, min(100.0, match.score + normalized * score_weight)), 1)
         match.reasons = [f"semantic fit: {match.embedding_similarity:.3f}", *match.reasons][:5]
         boosted_by_id[job.id] = match

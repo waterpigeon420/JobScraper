@@ -9,21 +9,30 @@ exclude_previously_shown = true
 [materials]
 # Relative paths are resolved from the repo root.
 resume_paths = [
-  "data/materials/backend_resume.pdf",
-  "data/materials/ml_resume.pdf",
   "data/materials/research_resume.pdf",
-  "data/materials/VidhanPurohit_9Story_SoftwareDeveloper.pdf",
-  "data/materials/VidhanPurohit_Autodesk_SDE.pdf",
+  "data/materials/VidhanPurohit_Beacon_ForwardDeployedEngineer (2).pdf",
   "data/materials/VidhanPurohit_BMO_AIPlatform.pdf",
+  "data/materials/VidhanPurohit_Citi_QRL_SoftwareEngineer.pdf",
+  "data/materials/VidhanPurohit_GreenShield_SoftwareEngineerIII.pdf",
+  "data/materials/VidhanPurohit_Intelerad_SoftwareDeveloper.pdf",
+  "data/materials/VidhanPurohit_MLSE_FullStackDeveloper.pdf",
   "data/materials/VidhanPurohit_Providius_MLEngineer.pdf",
   "data/materials/VidhanPurohit_QuadReal_DataEngineer.pdf",
+  "data/materials/VidhanPurohit_SOTI_SoftwareDeveloper.pdf",
+  "data/materials/VidhanPurohit_Sophos_SWE2_AgenticAI.pdf",
+  "data/materials/VidhanPurohit_Viggle_FullStackEngineer.pdf",
+  "data/materials/VidhanPurohit_Zafin_AIEngineer.pdf",
+  "data/materials/VidhanPurohit_Zafin_AIEngineer (2).pdf",
 ]
 context_paths = [
   "data/materials/experience_notes.md",
   "data/materials/Transcript.pdf",
-  "data/materials/VidhanPurohit_9Story_CoverLetter.pdf",
   "data/materials/2607.01283v1 (1).pdf",
 ]
+# Cap on each context document's length in LLM prompts (characters).
+max_context_chars = 20000
+# Per-file overrides by filename. The paper is long; its abstract and intro are enough.
+context_char_limits = { "2607.01283v1 (1).pdf" = 3000 }
 
 [search_overrides]
 additional_roles = [
@@ -79,6 +88,9 @@ phrases = [
 # Optional semantic score boost settings. Enable for a run with daily_scout --embed-score.
 model = "sentence-transformers/all-MiniLM-L6-v2"
 score_weight = 12
+# Chunked similarity range mapped to 0..score_weight (below floor = 0, above ceiling = full).
+similarity_floor = 0.35
+similarity_ceiling = 0.65
 
 [planner]
 # DeepSeek plans TheirStack searches. It does not rerank job results.
